@@ -1730,6 +1730,228 @@ main {
 .mc-sched-row.past .mc-sched-badge { background: #dcfce7; color: #15803d; }
 .mc-sched-row.future .mc-sched-badge { background: #eef5ff; color: #0066ff; }
 
+/* MATERIAL DIDÁTICO (GOOGLE DRIVE SYNC) */
+.btn.material-btn {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+}
+
+.drive-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: var(--glass-strong);
+  border: 1.5px solid #ffffff;
+  border-radius: 18px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.drive-breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.drive-crumb {
+  background: var(--blue-soft);
+  color: var(--blue);
+  border: 0;
+  border-radius: 10px;
+  padding: 6px 11px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.drive-crumb:hover {
+  background: var(--blue);
+  color: #ffffff;
+}
+
+.drive-crumb.active {
+  background: var(--navy);
+  color: #ffffff;
+  cursor: default;
+}
+
+.drive-sync-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.drive-section-label {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 18px 0 10px;
+}
+
+.drive-folders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.drive-folder-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--glass-strong);
+  border: 1.5px solid #ffffff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+  text-align: left;
+}
+
+.drive-folder-card:hover {
+  transform: translateY(-2px);
+  border-color: #93c5fd;
+  box-shadow: 0 12px 24px rgba(15, 35, 60, 0.12);
+}
+
+.drive-folder-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.drive-folder-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.drive-folder-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.drive-folder-meta {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.drive-files-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+}
+
+.drive-file-card {
+  background: var(--glass-strong);
+  border: 1.5px solid #ffffff;
+  border-radius: 18px;
+  padding: 15px 16px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.drive-file-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 26px rgba(15, 35, 60, 0.12);
+}
+
+.drive-file-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.drive-file-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.drive-file-name {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  margin: 0 0 4px;
+}
+
+.drive-file-meta {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.drive-file-actions {
+  display: flex;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.drive-action-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.drive-action-btn.view {
+  background: #f1f5f9;
+  color: var(--navy);
+}
+
+.drive-action-btn.view:hover {
+  background: #e2e8f0;
+}
+
+.drive-action-btn.download {
+  background: var(--emerald-soft);
+  color: #047857;
+}
+
+.drive-action-btn.download:hover {
+  background: var(--emerald);
+  color: #ffffff;
+}
+
 </style>
 </head>
 <body>
@@ -1852,6 +2074,7 @@ main {
         <button class="btn aniv-btn" id="openAnivBtn">🎂 Aniversariantes</button>
         <button class="btn matriz-btn" id="openMatrizBtn">📚 Disciplinas</button>
         <button class="btn le-btn" id="openLeBtn">🔗 Links Enforment</button>
+	<button type="button" class="btn material-btn" id="openMaterialBtn">📁 Material Didático</button>
       </div>
       <div class="right-controls">
         <input class="search" id="q" type="search" list="disciplinasList" autocomplete="off" placeholder="Buscar disciplina, professor ou local...">
@@ -1975,6 +2198,33 @@ main {
 
     <div id="leContent"></div>
   </div>
+
+	<section id="materialView" class="hidden">
+  <div class="estagio-header-bar">
+    <div class="estagio-title-box">
+      <h2>📁 Material Didático — Turma 7</h2>
+      <p>Repositório sincronizado automaticamente com o Google Drive da turma. Navegue pelas pastas ou baixe os arquivos.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a class="btn estagio-btn" href="https://drive.google.com/drive/folders/1hS7a7d04kZ6esgwmRYUqkwiKq4WsGf1-?usp=sharing" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">↗ Abrir no Google Drive</a>
+      <button type="button" class="btn back-btn" id="backFromMaterialBtn">← Voltar ao Cronograma</button>
+    </div>
+  </div>
+
+  <div class="drive-toolbar">
+    <div class="drive-breadcrumbs" id="driveBreadcrumbs"></div>
+    <div class="drive-sync-status">
+      <span id="driveSyncLabel">Sincronizado</span>
+      <button type="button" class="btn" id="refreshDriveBtn" style="padding:7px 12px;font-size:12px;">🔄 Atualizar</button>
+    </div>
+  </div>
+
+  <div class="estagio-filters">
+    <input type="search" id="driveSearch" class="search" placeholder="Buscar pasta ou arquivo nesta pasta ou em todo o repositório...">
+  </div>
+
+  <div id="driveContent"></div>
+</section>
 
   <div class="foot">ACADEPOL · Cronograma de Aulas · Turma 7E - PCSP-IP23, Boa Aula Pessoal!!!</div>
 </main>
@@ -2785,6 +3035,7 @@ function setDashboardVisible(visible) {
 function openEstagioView(filterDate = "ALL", filterTime = "ALL") {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
+  if (typeof materialView !== "undefined" && materialView) materialView.classList.add("hidden");
   setDashboardVisible(false);
   mainView.classList.add("hidden");
   if (typeof anivView !== "undefined" && anivView) anivView.classList.add("hidden");
@@ -3003,6 +3254,7 @@ function getTodayDDMM() {
 function openAnivView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
+  if (typeof materialView !== "undefined" && materialView) materialView.classList.add("hidden");
   setDashboardVisible(false);
   mainView.classList.add("hidden");
   estagioView.classList.add("hidden");
@@ -3442,6 +3694,7 @@ const matrizView = document.getElementById("matrizView");
 
 function openMatrizView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
+  if (typeof materialView !== "undefined" && materialView) materialView.classList.add("hidden");
   setDashboardVisible(false);
   mainView.classList.add("hidden");
   if (estagioView) estagioView.classList.add("hidden");
@@ -3855,6 +4108,7 @@ function openLeView() {
   if (typeof estagioView !== "undefined" && estagioView) estagioView.classList.add("hidden");
   if (typeof anivView !== "undefined" && anivView) anivView.classList.add("hidden");
   if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
+  if (typeof materialView !== "undefined" && materialView) materialView.classList.add("hidden");
   leView.classList.remove("hidden");
   renderLawEnforcement();
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -3920,6 +4174,415 @@ document.getElementById("openLeBtn").addEventListener("click", openLeView);
 document.getElementById("backFromLeBtn").addEventListener("click", closeLeView);
 document.getElementById("leCategoryFilter").addEventListener("change", renderLawEnforcement);
 document.getElementById("leSearch").addEventListener("input", renderLawEnforcement);
+
+// === CONFIGURAÇÃO DE SINCRONIZAÇÃO GOOGLE DRIVE ===
+const DRIVE_FOLDER_ID = "1hS7a7d04kZ6esgwmRYUqkwiKq4WsGf1-";
+// Cole aqui a URL gerada no Google Apps Script (Passo 1) para sincronização completa de subpastas:
+const DRIVE_APPS_SCRIPT_URL = ""; 
+
+const materialView = document.getElementById("materialView");
+let driveRootTree = null;
+let drivePathStack = [];
+
+function openMaterialView() {
+  setDashboardVisible(false);
+  mainView.classList.add("hidden");
+  if (typeof estagioView !== "undefined" && estagioView) estagioView.classList.add("hidden");
+  if (typeof anivView !== "undefined" && anivView) anivView.classList.add("hidden");
+  if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
+  if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
+  materialView.classList.remove("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+
+  if (!driveRootTree) {
+    fetchDriveStructure();
+  } else {
+    renderDriveView();
+  }
+}
+
+function closeMaterialView() {
+  setDashboardVisible(true);
+  materialView.classList.add("hidden");
+  mainView.classList.remove("hidden");
+}
+
+async function fetchDriveStructure(forceRefresh = false) {
+  const container = document.getElementById("driveContent");
+  const syncLabel = document.getElementById("driveSyncLabel");
+
+  if (!DRIVE_APPS_SCRIPT_URL) {
+    syncLabel.textContent = "Modo Espelho Direto (Google Drive)";
+    renderDriveFallbackEmbed();
+    return;
+  }
+
+  syncLabel.textContent = "⏳ Sincronizando...";
+  container.innerHTML = `<div class="empty"><strong>Sincronizando com o Google Drive...</strong>Carregando estrutura atualizada de pastas e arquivos da turma.</div>`;
+
+  try {
+    const url = forceRefresh ? `${DRIVE_APPS_SCRIPT_URL}?t=${Date.now()}` : DRIVE_APPS_SCRIPT_URL;
+    const response = await fetch(url);
+    if (!response.ok) throw new Error("Falha na resposta do servidor");
+    driveRootTree = await response.json();
+    drivePathStack = [driveRootTree];
+    const nowTime = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+    syncLabel.textContent = `✅ Sincronizado às ${nowTime}`;
+    renderDriveView();
+  } catch (err) {
+    console.error(err);
+    syncLabel.textContent = "⚠️ Modo Alternativo Ativo";
+    renderDriveFallbackEmbed();
+  }
+}
+
+function renderDriveFallbackEmbed() {
+  const container = document.getElementById("driveContent");
+  container.innerHTML = `
+    <div style="background:var(--glass-strong);border:1.5px solid #fff;border-radius:20px;padding:12px;box-shadow:var(--shadow-card);">
+      <iframe 
+        src="https://drive.google.com/embeddedfolderview?id=${DRIVE_FOLDER_ID}#grid" 
+        style="width:100%;height:620px;border:0;border-radius:14px;background:#fff;"
+        title="Material Didático Google Drive">
+      </iframe>
+    </div>
+  `;
+}
+
+function getFileIcon(mimeType, fileName) {
+  const ext = (fileName.split(".").pop() || "").toLowerCase();
+  if (mimeType.includes("pdf") || ext === "pdf") return "📕";
+  if (mimeType.includes("presentation") || ["ppt", "pptx"].includes(ext)) return "📊";
+  if (mimeType.includes("spreadsheet") || ["xls", "xlsx", "csv"].includes(ext)) return "📗";
+  if (mimeType.includes("document") || ["doc", "docx"].includes(ext)) return "📘";
+  if (mimeType.includes("image") || ["jpg", "jpeg", "png", "webp"].includes(ext)) return "🖼️";
+  if (mimeType.includes("video") || ["mp4", "mkv", "mov"].includes(ext)) return "🎬";
+  if (["zip", "rar", "7z"].includes(ext)) return "🗜️";
+  return "📄";
+}
+
+function searchTreeRecursive(node, query, results = { folders: [], files: [] }) {
+  node.folders.forEach(f => {
+    if (f.name.toLowerCase().includes(query)) results.folders.push(f);
+    searchTreeRecursive(f, query, results);
+  });
+  node.files.forEach(file => {
+    if (file.name.toLowerCase().includes(query)) results.files.push(file);
+  });
+  return results;
+}
+
+function renderDriveView() {
+  if (!driveRootTree) return;
+  const currentFolder = drivePathStack[drivePathStack.length - 1];
+  const query = document.getElementById("driveSearch").value.trim().toLowerCase();
+  const breadContainer = document.getElementById("driveBreadcrumbs");
+  const container = document.getElementById("driveContent");
+
+  // Renderizar Breadcrumbs (Caminho das Pastas)
+  breadContainer.innerHTML = drivePathStack.map((folder, index) => {
+    const isLast = index === drivePathStack.length - 1;
+    const label = index === 0 ? "🏠 Início (Material Didático)" : escapeHtml(folder.name);
+    return `
+      ${index > 0 ? '<span style="color:#94a3b8;">›</span>' : ""}
+      <button type="button" class="drive-crumb ${isLast ? "active" : ""}" data-crumb-idx="${index}">
+        ${label}
+      </button>
+    `;
+  }).join("");
+
+  breadContainer.querySelectorAll(".drive-crumb:not(.active)").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const idx = parseInt(btn.getAttribute("data-crumb-idx"), 10);
+      drivePathStack = drivePathStack.slice(0, idx + 1);
+      document.getElementById("driveSearch").value = "";
+      renderDriveView();
+    });
+  });
+
+  // Filtragem por busca global ou pasta atual
+  let displayFolders = currentFolder.folders || [];
+  let displayFiles = currentFolder.files || [];
+
+  if (query) {
+    const found = searchTreeRecursive(driveRootTree, query);
+    displayFolders = found.folders;
+    displayFiles = found.files;
+  }
+
+  if (!displayFolders.length && !displayFiles.length) {
+    container.innerHTML = `<div class="empty"><strong>Pasta vazia ou nenhum arquivo encontrado</strong>Nenhum material correspondente foi localizado.</div>`;
+    return;
+  }
+
+  let html = "";
+
+  if (displayFolders.length) {
+    html += `<div class="drive-section-label">Pastas (${displayFolders.length})</div>`;
+    html += `<div class="drive-folders-grid">` + displayFolders.map((f, i) => `
+      <button type="button" class="drive-folder-card" data-folder-idx="${i}">
+        <span class="drive-folder-icon">📁</span>
+        <div class="drive-folder-info">
+          <div class="drive-folder-name" title="${escapeHtml(f.name)}">${escapeHtml(f.name)}</div>
+          <div class="drive-folder-meta">${f.folders.length} subpasta(s) · ${f.files.length} arquivo(s)</div>
+        </div>
+      </button>
+    `).join("") + `</div>`;
+  }
+
+  if (displayFiles.length) {
+    html += `<div class="drive-section-label">Arquivos (${displayFiles.length})</div>`;
+    html += `<div class="drive-files-grid">` + displayFiles.map(file => `
+      <div class="drive-file-card">
+        <div class="drive-file-top">
+          <div class="drive-file-icon">${getFileIcon(file.mimeType, file.name)}</div>
+          <div style="min-width:0;flex:1;">
+            <h4 class="drive-file-name" title="${escapeHtml(file.name)}">${escapeHtml(file.name)}</h4>
+            <div class="drive-file-meta">${escapeHtml(file.size)} · Atualizado em ${escapeHtml(file.updated)}</div>
+          </div>
+        </div>
+        <div class="drive-file-actions">
+          <a class="drive-action-btn view" href="${file.viewUrl}" target="_blank" rel="noopener noreferrer">👁️ Visualizar</a>
+          <a class="drive-action-btn download" href="${file.downloadUrl}" target="_blank" rel="noopener noreferrer">⬇️ Baixar</a>
+        </div>
+      </div>
+    `).join("") + `</div>`;
+  }
+
+  container.innerHTML = html;
+
+  container.querySelectorAll(".drive-folder-card").forEach(card => {
+    card.addEventListener("click", () => {
+      const idx = parseInt(card.getAttribute("data-folder-idx"), 10);
+      const selectedFolder = displayFolders[idx];
+      if (query) {
+        drivePathStack = [driveRootTree, selectedFolder];
+        document.getElementById("driveSearch").value = "";
+      } else {
+        drivePathStack.push(selectedFolder);
+      }
+      renderDriveView();
+    });
+  });
+}
+
+document.getElementById("openMaterialBtn").addEventListener("click", openMaterialView);
+document.getElementById("backFromMaterialBtn").addEventListener("click", closeMaterialView);
+document.getElementById("refreshDriveBtn").addEventListener("click", () => fetchDriveStructure(true));
+document.getElementById("driveSearch").addEventListener("input", renderDriveView);
+
+</script>
+<style>
+  .cpf-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 10000;
+  }
+  .cpf-modal-card {
+    width: 100%;
+    max-width: 400px;
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.28);
+    border: 1.5px solid #e2e8f0;
+  }
+  .cpf-modal-card h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    font-weight: 800;
+    color: #0f233c;
+  }
+  .cpf-modal-card p {
+    margin: 0 0 14px;
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.45;
+  }
+  .cpf-modal-input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 13px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0f172a;
+    outline: none;
+    margin-bottom: 10px;
+  }
+  .cpf-modal-input:focus {
+    border-color: #0066ff;
+    box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.14);
+  }
+  .cpf-modal-error {
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 700;
+    min-height: 18px;
+    margin-bottom: 10px;
+  }
+  .cpf-modal-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+</style>
+
+<div id="cpfAuthModal" class="cpf-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cpfModalTitle">
+  <div class="cpf-modal-card">
+    <h3 id="cpfModalTitle">🔒 Acesso Restrito — Material Didático</h3>
+    <p>Digite o CPF de um aluno autorizado da Turma 7 para liberar o acesso.</p>
+    <input type="text" id="cpfAuthInput" class="cpf-modal-input" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00">
+    <div id="cpfAuthError" class="cpf-modal-error"></div>
+    <div class="cpf-modal-actions">
+      <button type="button" class="btn back-btn" id="cpfCancelBtn">Cancelar</button>
+      <button type="button" class="btn primary" id="cpfConfirmBtn">Entrar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const ALLOWED_CPF_HASHES = new Set([
+    "45696541421b3d58d131ad956f90181cbfd291b867623485a1d88859c2a97e3f",
+    "72365be8421adbdac456f509194262703607f7f8770debb07c6d50c7e41b2cee",
+    "98e8e804b1b4e7fc846198f0054e11343e7b0093229b3ca761e08aaa80f1312d",
+    "6e896d07e60ed5ea4fb4007a09ef400660b2d10c2ab1198a239edc7755209980",
+    "8999745ae171d84d996279795e9a56b560e9b6f3afd8890ce28dad29db20920b",
+    "bc80a40cfcb7759486cf8e3494d174db06c9bcb8a24018be9eaa9d2c915b9f20",
+    "27f43968bf4353cfd49a73f907f2d6a672b8d110ab9d1ae682f6fcee6acdd505",
+    "a814516ca2204962508cf0433ec58f29146328705f42912655331eb998487f5f",
+    "0b2a5486ac10855fe192828b06226824ce7e4dbb9cc55f7251c340dcd248a7d9",
+    "2b884159faef15d797094330a3698135f84d8b63289bc61f7fadc7bbb493b769",
+    "65afae74b179ef4e2f683d17a657c016b65f3a4a6bcef72cafb618f88cc1f56a",
+    "e7cb8c0c9aab8b244cbb467c3694a3d1b5bb6c43aa6b90b4c04e4bcac008f659",
+    "5550b02ebac5ccaf622059780f5e37d72cfbbc56eadd345cccd85e246913dd7d",
+    "5f0641b8b6f277dd29e4a01d24643b031f681582d5680348673569cac25cff2f",
+    "5646e0f43f1d7c79559f77135fc2595b7b6b95f32da22123d2ae4ba884cf1227",
+    "a5032bd3a6ae92470eda8828ae82dc43100deed8ac3c0323ab4e0ccd444849a5",
+    "42f0fe204a4691b35dac1448e8c19ccb867b2d368e9823e9d147594705ac31e3",
+    "12ad2b191f46283173cdfcade082e71b23e0997e803860992e8000bb254e2d47",
+    "b9fdff2e3e4e27604f9cd2a7767db1d2f9e5ba51bf9976f9b9895a1d75b1ee6c",
+    "e76e64abbd9bb80127fb4582f6fc92a0e1c4df62c2a090c2c524a2a6c138bc50",
+    "ebad65c834509b0a482af8e456e56ff302cbc84aec88135cbd9a9b35d82660a8",
+    "5c8e845b1345da6c90a243191eb1d328ce438c138f1d28415148e725d8b0b823",
+    "51584bcf52a6dc1d888fedd1a6022d00a783543cd8a766fd4bbfbd98abd2af57",
+    "1554985695bd100e45c1f30163a12b0b655baca42228035dda43eb4e5ef1985d",
+    "fdd1b69c1bf876014d0194a873d372bfd1b2059b1fea1c9027e28870de9e1034",
+    "8893b505b7ad45d94d4980e5b12a8436d6912a677305ae1c0243d8020c05e9db",
+    "40035c3db973da85adf636f537cc598b725453081428a5c80b78bcaeeb1f7799",
+    "c2face4c9bdc2e284be2a6e9b465eb231fb1e8aa7c7da89c887447be9bd2e61b",
+    "51a70047e91e5ac7aa80af09db33e3c72eed94bc4d026046a0e3beb3d86ae64a",
+    "9ad6639b9e490cd14207f6934c6d6211dbbd4baf11a442fbe3029ccedcfde53e",
+    "4f0bec173ff742dc0b862e9b800c499eee8bb8dca7d37155f0c3346acacf8e74",
+    "41fde54b46735d7eaac645fa0f837236a9408beff93e21aa8ab5fe6d4dbeb993",
+    "4a6b95c31a693443e5199491cea71fdaa67ff95a84e111ebc974d1631c6c8aec",
+    "84ac37436fe9d411e5f583c1970912421261202e1a9dcd9b5dec2d1fdcf666ee",
+    "51bc29cd973dcfd10eef85eebd5bd6b44dda5a5a16f7b2ac17e144d935b79ded",
+    "92f5f82ac03066e65861e4464c5cf77f628d936f5da44aff71c80a3d4aacdaa1",
+    "13b3c50b6462173c8c1047db25e9fa4727ec9916f19bf475e8dc0470c3774d28",
+    "e8df97debc4f4806d2a8ada0aae88018fecf4eb848c340856fbe9167f121efc4",
+    "4bbd68f421b2f13c8303eecde135d0822fffcdc1eccf0549c06a31326e2d8e28",
+    "2fe11f17f836d95526cd382916068299fbe8035b76e295ce3855a001015d178c",
+    "2371e1a49f3b7ba642e4524c09df52d9591cd0cb597308e175d21264063b3e33",
+    "622ec25373f83b75c0b587afe1a54278f1e657a3ffdefd954bb92f1a5f82180b",
+    "13a5d6a4dd0ceec85365ec58e8fecfefe1969ea3d026be285dfa0e685b91b3be",
+    "daa3122e15f575d4c814251819b0c13171512960dd3eee65c6bc00a86eb89b0c",
+    "317cfbda191cc2e0b545e53d1958d1c4994b055ae6105053ebf06bc3d8a41de9",
+    "b26f82802cc69c562299aa7b3aa107956467e3bed65a7b2f5f8abd8e6bf89757",
+    "d43358a310db7ec8f2546a90ebfb39c6598f010e63e17195afa9a3771c9cd443",
+    "1527196f0d2bf1ecdf328c004afbd4876a23d05f54d6a3f75d148aef163cab38",
+    "c7d9debf4f84c48eb3b52fdff2600a9147b2a7f40b6b454e7588a8ffee4d65eb",
+    "1c3af0baa67a7b37a12c9007554e9affca24228469a220b1ec6a217a22b90b83",
+    "6d549387c12f277633942550c169388d061451f13a6dcc13f30f3b674afc2e15",
+    "7ecb5a7e70a713459b44113fd8cd9067ad0740f08e950714dbfe9b7124fa3137",
+    "99a2c3342747fb677e6ade6957b6f96645f95e83c25508f43d57b7f5c71c17b9"
+  ]);
+
+  const SESSION_KEY = "turma7_material_cpf_ok";
+  const openBtn = document.getElementById("openMaterialBtn");
+  const modal = document.getElementById("cpfAuthModal");
+  const input = document.getElementById("cpfAuthInput");
+  const errorEl = document.getElementById("cpfAuthError");
+  const cancelBtn = document.getElementById("cpfCancelBtn");
+  const confirmBtn = document.getElementById("cpfConfirmBtn");
+
+  function onlyDigits(val) {
+    return (val || "").replace(/\D+/g, "");
+  }
+
+  async function sha256Hex(str) {
+    const data = new TextEncoder().encode(str);
+    const digest = await crypto.subtle.digest("SHA-256", data);
+    return Array.from(new Uint8Array(digest))
+      .map(b => b.toString(16).padStart(2, "0"))
+      .join("");
+  }
+
+  function closeModal() {
+    modal.classList.add("hidden");
+    errorEl.textContent = "";
+    input.value = "";
+  }
+
+  function openCpfModal() {
+    if (sessionStorage.getItem(SESSION_KEY) === "1") {
+      openMaterialView();
+      return;
+    }
+    errorEl.textContent = "";
+    input.value = "";
+    modal.classList.remove("hidden");
+    setTimeout(() => input.focus(), 50);
+  }
+
+  async function verifyCpf() {
+    const digits = onlyDigits(input.value);
+    if (!digits) {
+      errorEl.textContent = "Informe um CPF para continuar.";
+      input.focus();
+      return;
+    }
+    const hash = await sha256Hex(digits);
+    if (ALLOWED_CPF_HASHES.has(hash)) {
+      sessionStorage.setItem(SESSION_KEY, "1");
+      closeModal();
+      openMaterialView();
+    } else {
+      errorEl.textContent = "CPF não encontrado na lista de alunos autorizados.";
+      input.focus();
+    }
+  }
+
+  if (openBtn) {
+    openBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      openCpfModal();
+    }, true);
+  }
+
+  cancelBtn.addEventListener("click", closeModal);
+  confirmBtn.addEventListener("click", verifyCpf);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      verifyCpf();
+    } else if (e.key === "Escape") {
+      closeModal();
+    }
+  });
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+})();
 </script>
 </body>
 </html>
