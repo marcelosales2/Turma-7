@@ -1952,6 +1952,51 @@ main {
   color: #ffffff;
 }
 
+
+.provas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+.prova-card {
+  display: flex;
+  min-height: 150px;
+  overflow: hidden;
+  border: 1px solid #dbe5f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, .08);
+}
+.prova-date {
+  min-width: 112px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 20px 14px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(145deg, #0f766e, #0f4c81);
+}
+.prova-date strong { font-size: 1.65rem; line-height: 1; }
+.prova-date span { font-size: .88rem; font-weight: 700; }
+.prova-info { padding: 24px 20px; align-self: center; }
+.prova-category {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #0f766e;
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.prova-info h3 { margin: 0; color: #172033; font-size: 1.2rem; }
+@media (max-width: 520px) {
+  .prova-card { flex-direction: column; }
+  .prova-date { min-width: 0; }
+}
 </style>
 </head>
 <body>
@@ -2071,10 +2116,11 @@ main {
         <button class="btn primary" id="thisWeek">Semana atual</button>
         <button class="btn" id="nextWeek">Próxima semana →</button>
         <button class="btn estagio-btn" id="openEstagioBtn">📋 Estágio</button>
-        <button class="btn aniv-btn" id="openAnivBtn">🎂 Aniversariantes</button>
+        <button class="btn aniv-btn" id="openAnivBtn">🎂 Niver</button>
         <button class="btn matriz-btn" id="openMatrizBtn">📚 Disciplinas</button>
-        <button class="btn le-btn" id="openLeBtn">🔗 Links Enforment</button>
-	<button type="button" class="btn material-btn" id="openMaterialBtn">📁 Material Didático</button>
+        <button class="btn le-btn" id="openLeBtn">🔗 Links Enfor</button>
+	<button type="button" class="btn material-btn" id="openMaterialBtn">📁 Material</button>
+        <button type="button" class="btn material-btn" id="openProvasBtn">🗓️ Data das Provas</button>
       </div>
       <div class="right-controls">
         <input class="search" id="q" type="search" list="disciplinasList" autocomplete="off" placeholder="Buscar disciplina, professor ou local...">
@@ -2199,6 +2245,41 @@ main {
     <div id="leContent"></div>
   </div>
 
+  <!-- VISÃO DE DATAS DAS PROVAS -->
+  <section id="provasView" class="hidden">
+    <div class="estagio-header-bar">
+      <div class="estagio-title-box">
+        <h2>🗓️ Data das Provas</h2>
+        <p>Calendário de avaliações da Turma 7.</p>
+      </div>
+      <button type="button" class="btn back-btn" id="backFromProvasBtn">← Voltar ao Cronograma Principal</button>
+    </div>
+
+    <div class="provas-grid" aria-label="Calendário de provas">
+      <article class="prova-card">
+        <div class="prova-date"><strong>21/01</strong><span>9h - 12h</span></div>
+        <div class="prova-info">
+          <span class="prova-category">Prova de Condicionamento Físico</span>
+          <h3>Corrida</h3>
+        </div>
+      </article>
+      <article class="prova-card">
+        <div class="prova-date"><strong>26/01</strong><span>13h30 - 16h30</span></div>
+        <div class="prova-info">
+          <span class="prova-category">Prova de Condicionamento Físico</span>
+          <h3>Exercícios Localizados</h3>
+        </div>
+      </article>
+      <article class="prova-card">
+        <div class="prova-date"><strong>25/02</strong><span>9h - 12h</span></div>
+        <div class="prova-info">
+          <span class="prova-category">Defesa Pessoal Policial</span>
+          <h3>Defesa Pessoal</h3>
+        </div>
+      </article>
+    </div>
+  </section>
+
 	<section id="materialView" class="hidden">
   <div class="estagio-header-bar">
     <div class="estagio-title-box">
@@ -2275,7 +2356,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-C",
     "orgao": "DP/DDM",
     "local": "2º DP – Bom Retiro",
-    "address": "Rua Júlio Conceição, 274 - Bom Retiro, São Paulo - SP",
+    "address": "Rua Jaraguá, 383 - Bom Retiro, São Paulo - SP",
     "prof1": "Rosemeire Ibañez",
     "prof2": "",
     "prof3": "",
@@ -2287,7 +2368,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-D",
     "orgao": "DP/DDM",
     "local": "1ª DDM – Centro",
-    "address": "Rua Dr. Bittencourt Rodrigues, 200 - Sé, São Paulo - SP",
+    "address": "Rua Vieira Ravasco, 26 - Cambuci, São Paulo - SP",
     "prof1": "Thaís Marafanti",
     "prof2": "",
     "prof3": "",
@@ -2359,7 +2440,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-D",
     "orgao": "DP/DDM",
     "local": "10º DP – Penha",
-    "address": "Rua Alvinópolis, 1465 - Vila Beatriz, São Paulo - SP",
+    "address": "Avenida Airton Pretini, 69 - Penha, São Paulo - SP",
     "prof1": "Antonio Carlos Cândido de Araújo",
     "prof2": "",
     "prof3": "",
@@ -2419,7 +2500,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-C",
     "orgao": "DP/DDM",
     "local": "20º DP – Água Fria",
-    "address": "Rua Professor Lourival Gomes Machado, 364 - Santana, São Paulo - SP",
+    "address": "Rua São Zeferino, 34 - Água Fria, São Paulo - SP",
     "prof1": "Alexandre Berdarice",
     "prof2": "",
     "prof3": "",
@@ -2431,7 +2512,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-D",
     "orgao": "DP/DDM",
     "local": "56º DP – Vila Alpina",
-    "address": "Rua Costa Barros, 1971 - Vila Alpina, São Paulo - SP",
+    "address": "Rua Doutora Esmeralda Mendes Policene, 264 - Vila Alpina, São Paulo - SP",
     "prof1": "Carlos Renato Andrade Ferraz",
     "prof2": "",
     "prof3": "",
@@ -2479,7 +2560,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-B",
     "orgao": "DP/DDM",
     "local": "56º DP – Vila Alpina",
-    "address": "Rua Costa Barros, 1971 - Vila Alpina, São Paulo - SP",
+    "address": "Rua Doutora Esmeralda Mendes Policene, 264 - Vila Alpina, São Paulo - SP",
     "prof1": "Ricardo Vargas",
     "prof2": "",
     "prof3": "",
@@ -2491,7 +2572,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-C",
     "orgao": "DP/DDM",
     "local": "1ª DDM – Centro",
-    "address": "Rua Dr. Bittencourt Rodrigues, 200 - Sé, São Paulo - SP",
+    "address": "Rua Vieira Ravasco, 26 - Cambuci, São Paulo - SP",
     "prof1": "Juliana Godoy",
     "prof2": "",
     "prof3": "",
@@ -2503,7 +2584,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-D",
     "orgao": "DP/DDM",
     "local": "DDM – Osasco",
-    "address": "Rua Dante Batiston, 248 - Centro, Osasco - SP",
+    "address": "Rua Itabuna, 93 - Centro, Osasco - SP",
     "prof1": "Utimia Cristine Pinheiro",
     "prof2": "",
     "prof3": "",
@@ -2515,7 +2596,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-E",
     "orgao": "DP/DDM",
     "local": "1º DP – Carapicuíba",
-    "address": "Avenida Celeste, 180 - Centro, Carapicuíba - SP",
+    "address": "Avenida Ruy Barbosa, 1582 - Vila Santa Terezinha, Carapicuíba - SP",
     "prof1": "Leonardo Rocha Vieira",
     "prof2": "",
     "prof3": "",
@@ -2527,7 +2608,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-F",
     "orgao": "DP/DDM",
     "local": "DDM – Itapevi",
-    "address": "Rua Joaquim Nunes, 65 - Centro, Itapevi - SP",
+    "address": "Rodovia Engenheiro Renê Benedito Silva, 279 - Vila Boa Esperança, Itapevi - SP",
     "prof1": "Monica Gamboa",
     "prof2": "",
     "prof3": "",
@@ -2539,7 +2620,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-A",
     "orgao": "DP/DDM",
     "local": "73º DP – Jaçanã",
-    "address": "Avenida Edu Chaves, 1134 - Jaçanã, São Paulo - SP",
+    "address": "Avenida Paulo Lincoln do Valle Pontin, 744 - Jaçanã, São Paulo - SP",
     "prof1": "Tatiane Ferreira",
     "prof2": "",
     "prof3": "",
@@ -2551,7 +2632,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-B",
     "orgao": "DP/DDM",
     "local": "26º DP – Sacomã",
-    "address": "Rua Vergueiro, 6465 - Vila Firmiano Pinto, São Paulo - SP",
+    "address": "Avenida Padre Arlindo Vieira, 50 - Vila Vermelha, São Paulo - SP",
     "prof1": "José Vicente de Azevedo",
     "prof2": "",
     "prof3": "",
@@ -2563,7 +2644,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-C",
     "orgao": "DP/DDM",
     "local": "50º DP – Itaim Paulista",
-    "address": "Rua Tibúrcio de Sousa, 860 - Itaim Paulista, São Paulo - SP",
+    "address": "Rua Tibúrcio de Sousa, 760 - Itaim Paulista, São Paulo - SP",
     "prof1": "Márcio Marques Ramalho",
     "prof2": "",
     "prof3": "",
@@ -2575,7 +2656,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-D",
     "orgao": "DP/DDM",
     "local": "5º DP – Osasco",
-    "address": "Avenida dos Autonomistas, 2299 - Vila Yara, Osasco - SP",
+    "address": "Rua Melvin Jones, 152 - Centro, Osasco - SP",
     "prof1": "Marcelo Alves Nunes",
     "prof2": "",
     "prof3": "",
@@ -2587,7 +2668,7 @@ const ESTAGIO_DATA = [
     "group": "IP7-E",
     "orgao": "DP/DDM",
     "local": "DDM – Barueri",
-    "address": "Rua Henriqueta Mendes Guerra, 1130 - Centro, Barueri - SP",
+    "address": "Avenida Pastor Sebastião Davino dos Reis, 756 - Jardim Tupanci, Barueri - SP",
     "prof1": "Ana Paula Sabariego",
     "prof2": "",
     "prof3": "",
@@ -4366,6 +4447,29 @@ function renderDriveView() {
     });
   });
 }
+
+const provasView = document.getElementById("provasView");
+
+function openProvasView() {
+  setDashboardVisible(false);
+  mainView.classList.add("hidden");
+  if (typeof estagioView !== "undefined" && estagioView) estagioView.classList.add("hidden");
+  if (typeof anivView !== "undefined" && anivView) anivView.classList.add("hidden");
+  if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
+  if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
+  if (typeof materialView !== "undefined" && materialView) materialView.classList.add("hidden");
+  provasView.classList.remove("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function closeProvasView() {
+  setDashboardVisible(true);
+  provasView.classList.add("hidden");
+  mainView.classList.remove("hidden");
+}
+
+document.getElementById("openProvasBtn").addEventListener("click", openProvasView);
+document.getElementById("backFromProvasBtn").addEventListener("click", closeProvasView);
 
 document.getElementById("openMaterialBtn").addEventListener("click", openMaterialView);
 document.getElementById("backFromMaterialBtn").addEventListener("click", closeMaterialView);
