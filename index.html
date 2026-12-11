@@ -1997,6 +1997,25 @@ main {
   .prova-card { flex-direction: column; }
   .prova-date { min-width: 0; }
 }
+
+/* Quadro independente de atalhos rápidos logo abaixo da linha do tempo */
+.dashboard-quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid #cbd5e1;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px -6px rgba(15, 35, 60, 0.08);
+}
+
+.dashboard-quick-nav .btn {
+  padding: 9px 14px;
+  font-size: 12.5px;
+}
 </style>
 </head>
 <body>
@@ -2104,6 +2123,16 @@ main {
         <span class="milestone-pill" id="msEnd">Encerramento: 12/03/2027</span>
       </div>
     </div>
+
+    <!-- Quadro independente para os botões de acesso rápido -->
+    <div class="dashboard-quick-nav">
+      <button class="btn estagio-btn" id="openEstagioBtn">📋 Estágio</button>
+      <button class="btn aniv-btn" id="openAnivBtn">🎂 Aniversariantes</button>
+      <button class="btn matriz-btn" id="openMatrizBtn">📚 Disciplinas</button>
+      <button class="btn le-btn" id="openLeBtn">🔗 Links Enforcements</button>
+      <button type="button" class="btn material-btn" id="openMaterialBtn">📁 Material</button>
+      <button type="button" class="btn material-btn" id="openProvasBtn">🗓️ Datas das Provas</button>
+    </div>
   </section>
 </header>
 
@@ -2115,12 +2144,6 @@ main {
         <button class="btn" id="prevWeek">← Semana anterior</button>
         <button class="btn primary" id="thisWeek">Semana atual</button>
         <button class="btn" id="nextWeek">Próxima semana →</button>
-        <button class="btn estagio-btn" id="openEstagioBtn">📋 Estágio</button>
-        <button class="btn aniv-btn" id="openAnivBtn">🎂 Niver</button>
-        <button class="btn matriz-btn" id="openMatrizBtn">📚 Disciplinas</button>
-        <button class="btn le-btn" id="openLeBtn">🔗 Links Enfor</button>
-	<button type="button" class="btn material-btn" id="openMaterialBtn">📁 Material</button>
-        <button type="button" class="btn material-btn" id="openProvasBtn">🗓️ Datas das Provas</button>
       </div>
       <div class="right-controls">
         <input class="search" id="q" type="search" list="disciplinasList" autocomplete="off" placeholder="Buscar disciplina, professor ou local...">
