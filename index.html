@@ -1957,7 +1957,7 @@ main {
 /* Tarja automática para provas já aplicadas */
 .prova-card { position: relative; }
 .prova-card.prova-aplicada { border-color: #fecaca; }
-.prova-status-aplicado {
+.prova-status-aplicada {
   position: absolute;
   top: 15px;
   right: -37px;
@@ -1977,7 +1977,7 @@ main {
   pointer-events: none;
 }
 @media (max-width: 520px) {
-  .prova-status-aplicado { top: 14px; right: -39px; }
+  .prova-status-aplicada { top: 14px; right: -39px; }
 }
 
 .provas-grid {
@@ -4561,11 +4561,11 @@ function atualizarStatusProvas() {
     const aplicada = hoje > dataProva;
     card.classList.toggle("prova-aplicada", aplicada);
 
-    let tarja = card.querySelector(".prova-status-aplicado");
+    let tarja = card.querySelector(".prova-status-aplicada");
     if (aplicada && !tarja) {
       tarja = document.createElement("span");
-      tarja.className = "prova-status-aplicado";
-      tarja.textContent = "Aplicado";
+      tarja.className = "prova-status-aplicada";
+      tarja.textContent = "Aplicada";
       tarja.setAttribute("aria-label", "Prova aplicada");
       card.appendChild(tarja);
     } else if (!aplicada && tarja) {
