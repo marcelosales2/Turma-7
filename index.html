@@ -1953,6 +1953,33 @@ main {
 }
 
 
+
+/* Tarja automática para provas já aplicadas */
+.prova-card { position: relative; }
+.prova-card.prova-aplicada { border-color: #fecaca; }
+.prova-status-aplicado {
+  position: absolute;
+  top: 15px;
+  right: -37px;
+  z-index: 3;
+  width: 140px;
+  padding: 5px 0;
+  color: #ffffff;
+  background: #dc2626;
+  box-shadow: 0 4px 10px rgba(127, 29, 29, .28);
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(38deg);
+  pointer-events: none;
+}
+@media (max-width: 520px) {
+  .prova-status-aplicado { top: 14px; right: -39px; }
+}
+
 .provas-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -2000,6 +2027,18 @@ main {
 
 /* Quadro independente de atalhos rápidos logo abaixo da linha do tempo */
 .dashboard-quick-nav {
+.quick-update-badge{
+  margin-left:auto;
+  white-space:nowrap;
+  font-size:.92rem;
+  font-weight:700;
+  color:#475569;
+  padding:8px 12px;
+}
+@media(max-width:768px){
+ .quick-update-badge{width:100%;margin-left:0;text-align:right;padding-top:4px;}
+}
+
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2068,19 +2107,7 @@ main {
   </div>
 
   <hr class="header-divider" id="headerDivider">
-
-  <!-- EXECUTIVE DASHBOARD & TIMELINE INTEGRADO -->
-  <section class="raised-dashboard" id="executiveDashboard" aria-label="Painel Executivo de Progresso do CFP">
-    <div class="dash-top">
-      <div class="dash-title-group">
-        <div class="dash-icon">📊</div>
-        <div>
-          <h2>Progresso do CFP — Executive Dashboard &amp; Timeline</h2>
-          <p id="dashSubtitle">Cálculo automático das aulas e horas aplicadas até o dia anterior</p>
-        </div>
-      </div>
-      <div class="dash-ref-badge" id="dashCutoffBadge">Referência: até ontem</div>
-    </div>
+</div>
 
     <div class="kpi-grid">
       <div class="kpi-card kpi-emerald">
@@ -2132,6 +2159,7 @@ main {
       <button class="btn le-btn" id="openLeBtn">🔗 Links Enforcements</button>
       <button type="button" class="btn material-btn" id="openMaterialBtn">📁 Material</button>
       <button type="button" class="btn material-btn" id="openProvasBtn">🗓️ Datas das Provas</button>
+      <div id="dashCutoffBadge" class="quick-update-badge">Atualizado em: 11/12/2026 às 07:58</div>
     </div>
   </section>
 </header>
@@ -4506,6 +4534,46 @@ function renderDriveView() {
   });
 }
 
+
+function atualizarStatusProvas() {
+  const cards = document.querySelectorAll("#provasView .prova-card");
+  if (!cards.length) return;
+
+  const agora = new Date();
+  const hoje = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
+
+  cards.forEach((card) => {
+    const dateEl = card.querySelector(".prova-date strong");
+    if (!dateEl) return;
+
+    const match = dateEl.textContent.trim().match(/^(\d{1,2})\/(\d{1,2})(?:\/(\d{4}))?$/);
+    if (!match) return;
+
+    const dia = Number(match[1]);
+    const mes = Number(match[2]) - 1;
+    let ano = match[3] ? Number(match[3]) : agora.getFullYear();
+
+    // A agenda atravessa dezembro e o início do ano seguinte.
+    // Datas de janeiro a novembro, vistas em dezembro, pertencem ao próximo ano.
+    if (!match[3] && agora.getMonth() === 11 && mes < 11) ano += 1;
+
+    const dataProva = new Date(ano, mes, dia);
+    const aplicada = hoje > dataProva;
+    card.classList.toggle("prova-aplicada", aplicada);
+
+    let tarja = card.querySelector(".prova-status-aplicado");
+    if (aplicada && !tarja) {
+      tarja = document.createElement("span");
+      tarja.className = "prova-status-aplicado";
+      tarja.textContent = "Aplicado";
+      tarja.setAttribute("aria-label", "Prova aplicada");
+      card.appendChild(tarja);
+    } else if (!aplicada && tarja) {
+      tarja.remove();
+    }
+  });
+}
+
 const provasView = document.getElementById("provasView");
 
 function openProvasView() {
@@ -4517,6 +4585,7 @@ function openProvasView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof materialView !== "undefined" && materialView) materialView.classList.add("hidden");
   provasView.classList.remove("hidden");
+  atualizarStatusProvas();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -4526,6 +4595,7 @@ function closeProvasView() {
   mainView.classList.remove("hidden");
 }
 
+atualizarStatusProvas();
 document.getElementById("openProvasBtn").addEventListener("click", openProvasView);
 document.getElementById("backFromProvasBtn").addEventListener("click", closeProvasView);
 
