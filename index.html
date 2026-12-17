@@ -30,9 +30,7 @@
   --shadow-raised: 0 22px 48px -12px rgba(15, 35, 60, 0.16), 0 8px 20px -6px rgba(15, 35, 60, 0.08), inset 0 1px 0 rgba(255,255,255,0.95);
   --shadow-card: 0 10px 26px -6px rgba(15, 35, 60, 0.10), 0 3px 10px -2px rgba(15, 35, 60, 0.05), inset 0 1px 0 rgba(255,255,255,0.95);
 }
-
 * { box-sizing: border-box; }
-
 body {
   margin: 0;
   color: var(--ink);
@@ -49,7 +47,6 @@ body {
   background-attachment: fixed;
   position: relative;
 }
-
 body::before {
   content: "";
   position: fixed;
@@ -59,7 +56,6 @@ body::before {
   pointer-events: none;
   z-index: 0;
 }
-
 .wrap {
   width: 94%;
   max-width: 1760px;
@@ -67,7 +63,6 @@ body::before {
   position: relative;
   z-index: 1;
 }
-
 /* HEADER + DASHBOARD UNIFICADOS */
 header.site-header {
   margin: 18px auto 22px;
@@ -83,7 +78,6 @@ header.site-header {
   position: relative;
   z-index: 2;
 }
-
 header.site-header::after {
   content: "";
   position: absolute;
@@ -92,14 +86,12 @@ header.site-header::after {
   pointer-events: none;
   box-shadow: inset 0 0 0 1px rgba(0, 102, 255, 0.08);
 }
-
 .header-divider {
   height: 1px;
   background: linear-gradient(90deg, rgba(226, 232, 240, 0.2) 0%, #cbd5e1 50%, rgba(226, 232, 240, 0.2) 100%);
   margin: 18px 0 16px;
   border: 0;
 }
-
 .header-inner {
   display: flex;
   align-items: center;
@@ -107,13 +99,11 @@ header.site-header::after {
   gap: 18px;
   flex-wrap: wrap;
 }
-
 .title-with-crest {
   display: flex;
   align-items: center;
   gap: 16px;
 }
-
 .site-crest {
   width: 118px;
   height: 78px;
@@ -124,7 +114,6 @@ header.site-header::after {
   display: block;
   box-shadow: 0 6px 16px rgba(15, 35, 60, 0.18);
 }
-
 .eyebrow {
   font-size: 11px;
   color: var(--blue);
@@ -132,7 +121,6 @@ header.site-header::after {
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
-
 .title-copy h1 {
   font-size: clamp(24px, 2.6vw, 34px);
   font-weight: 800;
@@ -140,21 +128,18 @@ header.site-header::after {
   margin: 3px 0;
   color: var(--navy);
 }
-
 .title-copy .course {
   font-size: 14px;
   color: var(--ink-soft);
   font-weight: 600;
   margin: 0;
 }
-
 .header-badges {
   display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
 }
-
 .live-date-pill {
   background: #f1f5f9;
   color: var(--navy);
@@ -167,7 +152,6 @@ header.site-header::after {
   align-items: center;
   gap: 7px;
 }
-
 .live-dot {
   width: 8px;
   height: 8px;
@@ -175,7 +159,6 @@ header.site-header::after {
   background: var(--emerald);
   box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
 }
-
 .turma {
   background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
   color: #ffffff;
@@ -186,7 +169,6 @@ header.site-header::after {
   letter-spacing: 0.06em;
   box-shadow: 0 8px 18px rgba(15, 35, 60, 0.22);
 }
-
 main {
   width: 94%;
   max-width: 1760px;
@@ -194,12 +176,10 @@ main {
   position: relative;
   z-index: 1;
 }
-
 /* EXECUTIVE DASHBOARD + TIMELINE INTEGRADO */
 .raised-dashboard {
   position: relative;
 }
-
 .dash-top {
   display: flex;
   align-items: center;
@@ -210,13 +190,11 @@ main {
   padding-bottom: 14px;
   border-bottom: 1px solid #e2e8f0;
 }
-
 .dash-title-group {
   display: flex;
   align-items: center;
   gap: 12px;
 }
-
 .dash-icon {
   width: 34px;
   height: 34px;
@@ -229,7 +207,6 @@ main {
   box-shadow: 0 6px 12px rgba(0, 102, 255, 0.22);
   flex-shrink: 0;
 }
-
 .dash-title-group h2 {
   margin: 0 0 2px;
   font-size: 13.5px;
@@ -237,14 +214,12 @@ main {
   color: var(--navy);
   letter-spacing: -0.015em;
 }
-
 .dash-title-group p {
   margin: 0;
   font-size: 11px;
   color: var(--muted);
   font-weight: 500;
 }
-
 .dash-ref-badge {
   background: var(--blue-soft);
   color: var(--blue);
@@ -254,7 +229,6 @@ main {
   font-size: 11px;
   font-weight: 700;
 }
-
 /* KPI CARDS */
 .kpi-grid {
   display: grid;
@@ -262,7 +236,6 @@ main {
   gap: 14px;
   margin-bottom: 20px;
 }
-
 .kpi-card {
   background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
   border: 1.5px solid #e2e8f0;
@@ -273,13 +246,11 @@ main {
   overflow: hidden;
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-
 .kpi-card:hover {
   transform: translateY(-2px);
   border-color: #bfdbfe;
   box-shadow: 0 12px 24px rgba(15, 35, 60, 0.09);
 }
-
 .kpi-card::before {
   content: "";
   position: absolute;
@@ -289,11 +260,9 @@ main {
   height: 4px;
   background: var(--blue);
 }
-
 .kpi-card.kpi-emerald::before { background: var(--emerald); }
 .kpi-card.kpi-navy::before { background: var(--navy); }
 .kpi-card.kpi-amber::before { background: var(--amber); }
-
 .kpi-label {
   font-size: 10px;
   font-weight: 700;
@@ -305,7 +274,6 @@ main {
   align-items: center;
   justify-content: space-between;
 }
-
 .kpi-value {
   font-size: clamp(18px, 1.7vw, 22px);
   font-weight: 800;
@@ -314,13 +282,11 @@ main {
   line-height: 1.15;
   margin-bottom: 4px;
 }
-
 .kpi-sub {
   font-size: 11px;
   color: var(--ink-soft);
   font-weight: 600;
 }
-
 /* PROGRESS BAR & AUTO TIMELINE */
 .timeline-box {
   background: #f8fafc;
@@ -328,7 +294,6 @@ main {
   border-radius: 20px;
   padding: 16px 20px;
 }
-
 .timeline-header {
   display: flex;
   justify-content: space-between;
@@ -337,17 +302,14 @@ main {
   flex-wrap: wrap;
   margin-bottom: 10px;
 }
-
 .timeline-header span {
   font-size: 11px;
   font-weight: 700;
   color: var(--navy);
 }
-
 .timeline-header strong {
   color: var(--blue);
 }
-
 .progress-track {
   width: 100%;
   height: 14px;
@@ -357,7 +319,6 @@ main {
   position: relative;
   box-shadow: inset 0 2px 4px rgba(15, 23, 42, 0.08);
 }
-
 .progress-fill {
   height: 100%;
   width: 0%;
@@ -366,7 +327,6 @@ main {
   transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
   position: relative;
 }
-
 .timeline-milestones {
   display: flex;
   justify-content: space-between;
@@ -378,7 +338,6 @@ main {
   font-weight: 600;
   flex-wrap: wrap;
 }
-
 .milestone-pill {
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -386,14 +345,12 @@ main {
   padding: 5px 10px;
   color: var(--ink-soft);
 }
-
 .milestone-pill.current {
   background: var(--emerald-soft);
   border-color: #a7f3d0;
   color: #065f46;
   font-weight: 700;
 }
-
 /* WEEKBAR & CONTROLS */
 .weekbar {
   display: flex;
@@ -403,7 +360,6 @@ main {
   margin: 0 0 16px;
   flex-wrap: wrap;
 }
-
 .weekbuttons {
   display: flex;
   gap: 8px;
@@ -415,7 +371,6 @@ main {
   border-radius: 20px;
   box-shadow: var(--shadow-card);
 }
-
 .btn {
   font: inherit;
   font-size: 13px;
@@ -428,34 +383,28 @@ main {
   font-weight: 700;
   transition: all 0.16s ease;
 }
-
 .btn:hover {
   transform: translateY(-1px);
   filter: brightness(0.97);
 }
-
 .btn.primary {
   background: var(--emerald-soft);
   color: #047857;
 }
-
 .weekbuttons #prevWeek {
   background: #fee2e2;
   color: #b91c1c;
 }
-
 .btn.estagio-btn {
   background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(15, 35, 60, 0.2);
 }
-
 .btn.back-btn {
   background: #fef3c7;
   color: #92400e;
   border: 1px solid #fde68a;
 }
-
 .right-controls {
   display: flex;
   align-items: center;
@@ -465,7 +414,6 @@ main {
   justify-content: flex-end;
   min-width: 0;
 }
-
 .search {
   flex: 1 1 260px;
   width: auto;
@@ -484,12 +432,10 @@ main {
   outline: none;
   transition: border-color 0.16s ease, box-shadow 0.16s ease;
 }
-
 .search:focus {
   border-color: var(--blue);
   box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.12);
 }
-
 .datepick {
   display: inline-flex;
   align-items: center;
@@ -506,7 +452,6 @@ main {
   padding: 6px 12px;
   box-shadow: var(--shadow-card);
 }
-
 .datepick input {
   font: inherit;
   color: var(--blue);
@@ -516,7 +461,6 @@ main {
   font-weight: 700;
   cursor: pointer;
 }
-
 /* SCHEDULE COLUMNS & RAISED LESSON CARDS */
 .lessons {
   padding: 0;
@@ -525,11 +469,9 @@ main {
   gap: 14px;
   align-items: start;
 }
-
 .day-column {
   min-width: 0;
 }
-
 .day-heading {
   display: flex;
   justify-content: space-between;
@@ -548,7 +490,6 @@ main {
   box-shadow: var(--shadow-card);
   color: var(--navy);
 }
-
 .day-date {
   background: var(--blue-soft);
   color: var(--blue);
@@ -558,18 +499,15 @@ main {
   font-weight: 800;
   white-space: nowrap;
 }
-
 .day-heading.active {
   border-color: var(--blue);
   background: #ffffff;
   box-shadow: 0 10px 24px rgba(0, 102, 255, 0.14);
 }
-
 .day-heading.active .day-date {
   background: var(--blue);
   color: #ffffff;
 }
-
 .lesson {
   position: relative;
   display: block;
@@ -583,12 +521,10 @@ main {
   overflow: hidden;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
-
 .lesson:hover {
   transform: translateY(-2px);
   box-shadow: 0 16px 30px -8px rgba(15, 35, 60, 0.16);
 }
-
 .lesson:before {
   content: "";
   position: absolute;
@@ -599,10 +535,8 @@ main {
   background: var(--emerald);
   border-radius: 0 5px 5px 0;
 }
-
 .lesson:nth-child(3n):before { background: var(--blue); }
 .lesson:nth-child(4n):before { background: #0ea5e9; }
-
 .time {
   display: inline-block;
   background: #f1f5f9;
@@ -614,6 +548,9 @@ main {
   margin: 0 0 12px;
 }
 
+.lesson-aula-header{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:12px}
+.lesson-aula-header .time{margin-bottom:0}
+.lesson-aula-num{display:inline-flex;align-items:center;gap:4px;padding:5px 8px;background:#eef5ff;border:1px solid #c9ddff;border-radius:9px;color:#0756c5;font-size:12px;font-weight:800;white-space:nowrap}
 .lessonname {
   font-size: 14px;
   font-weight: 800;
@@ -622,7 +559,6 @@ main {
   color: var(--ink);
   overflow-wrap: anywhere;
 }
-
 .meta {
   display: flex;
   flex-direction: column;
@@ -632,14 +568,11 @@ main {
   line-height: 1.45;
   font-weight: 500;
 }
-
 .meta span { display: block; }
-
 .location-text {
   color: var(--crimson) !important;
   font-weight: 800;
 }
-
 .lesson-progress {
   margin: 2px 0 10px;
   padding-top: 8px;
@@ -648,7 +581,6 @@ main {
   flex-direction: column;
   gap: 5px;
 }
-
 .lp-row {
   display: flex;
   align-items: center;
@@ -658,7 +590,6 @@ main {
   font-weight: 700;
   flex-wrap: wrap;
 }
-
 .lp-done {
   background: var(--emerald-soft);
   color: #047857;
@@ -666,7 +597,6 @@ main {
   border-radius: 7px;
   border: 1px solid #a7f3d0;
 }
-
 .lp-rem {
   background: var(--blue-soft);
   color: var(--blue);
@@ -674,13 +604,11 @@ main {
   border-radius: 7px;
   border: 1px solid #cfe2ff;
 }
-
 .lp-rem.is-finished {
   background: #f1f5f9;
   color: var(--muted);
   border-color: #e2e8f0;
 }
-
 .lp-bar-track {
   width: 100%;
   height: 5px;
@@ -688,24 +616,20 @@ main {
   border-radius: 999px;
   overflow: hidden;
 }
-
 .lp-bar-fill {
   height: 100%;
   background: linear-gradient(90deg, var(--emerald) 0%, var(--blue) 100%);
   border-radius: 999px;
   transition: width 0.3s ease;
 }
-
 .lesson.is-estagio {
   cursor: pointer;
   border-color: #bfdbfe;
   background: linear-gradient(180deg, #ffffff 0%, #f0f7ff 100%);
 }
-
 .lesson.is-estagio:before {
   background: var(--navy) !important;
 }
-
 .estagio-badge {
   display: inline-block;
   margin-top: 6px;
@@ -717,7 +641,6 @@ main {
   border-radius: 10px;
   width: fit-content;
 }
-
 .empty {
   padding: 18px;
   text-align: center;
@@ -727,16 +650,13 @@ main {
   border-radius: 18px;
   font-weight: 600;
 }
-
 .empty strong {
   display: block;
   color: var(--navy);
   font-size: 15px;
   margin-bottom: 6px;
 }
-
 .hidden { display: none !important; }
-
 /* ESTÁGIO VIEW */
 .estagio-header-bar {
   display: flex;
@@ -751,27 +671,23 @@ main {
   padding: 18px 22px;
   box-shadow: var(--shadow-raised);
 }
-
 .estagio-title-box h2 {
   margin: 0 0 4px;
   font-size: 20px;
   font-weight: 800;
   color: var(--navy);
 }
-
 .estagio-title-box p {
   margin: 0;
   font-size: 13px;
   color: var(--ink-soft);
 }
-
 .group-rects {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
   gap: 12px;
   margin-bottom: 18px;
 }
-
 .group-rect {
   background: var(--glass-strong);
   border: 1.5px solid #ffffff;
@@ -784,7 +700,6 @@ main {
   position: relative;
   overflow: hidden;
 }
-
 .group-rect:before {
   content: "";
   position: absolute;
@@ -795,24 +710,20 @@ main {
   background: var(--blue);
   border-radius: 0 5px 5px 0;
 }
-
 .group-rect:hover {
   transform: translateY(-2px);
   border-color: #93c5fd;
 }
-
 .group-rect.active {
   background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
   color: #ffffff;
   border-color: var(--navy);
   box-shadow: 0 12px 24px rgba(15, 35, 60, 0.25);
 }
-
 .group-rect.active:before { background: var(--emerald); }
 .group-rect .gr-tag { font-size: 10.5px; font-weight: 800; text-transform: uppercase; opacity: 0.78; margin-bottom: 4px; display: block; }
 .group-rect .gr-name { font-size: 16.5px; font-weight: 800; display: block; margin-bottom: 4px; }
 .group-rect .gr-count { font-size: 12px; opacity: 0.85; display: block; }
-
 .estagio-filters {
   display: flex;
   gap: 10px;
@@ -820,13 +731,11 @@ main {
   align-items: center;
   margin-bottom: 16px;
 }
-
 .estagio-filters .search {
   margin: 0;
   flex: 1;
   max-width: none;
 }
-
 .estagio-date-select {
   border: 1.5px solid #ffffff;
   border-radius: 16px;
@@ -838,13 +747,11 @@ main {
   box-shadow: var(--shadow-card);
   cursor: pointer;
 }
-
 .estagio-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 14px;
 }
-
 .estagio-card {
   position: relative;
   background: var(--glass-strong);
@@ -853,7 +760,6 @@ main {
   padding: 16px 16px 16px 20px;
   box-shadow: var(--shadow-card);
 }
-
 .estagio-card:before {
   content: "";
   position: absolute;
@@ -864,7 +770,6 @@ main {
   background: var(--blue);
   border-radius: 0 5px 5px 0;
 }
-
 .estagio-card.full-turma:before { background: var(--emerald); }
 .ec-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
 .ec-date { background: var(--navy); color: #fff; font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 10px; }
@@ -890,7 +795,6 @@ main {
 }
 .ec-meta { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--ink-soft); }
 .ec-orgao { display: inline-block; background: var(--emerald-soft); color: #047857; font-weight: 800; font-size: 11px; padding: 3px 8px; border-radius: 8px; width: fit-content; }
-
 .foot {
   font-size: 12px;
   color: var(--ink-soft);
@@ -898,12 +802,10 @@ main {
   text-align: center;
   margin-top: 26px;
 }
-
 @media (max-width: 1250px) {
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lessons { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-
 @media (max-width: 760px) {
   header.site-header { margin: 10px auto 16px; padding: 15px 16px 18px; border-radius: 22px; }
   .site-crest { width: 84px; height: 56px; flex-basis: 84px; border-radius: 10px; }
@@ -918,27 +820,22 @@ main {
   .lessons { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .group-rects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-
 @media (max-width: 460px) {
   .kpi-grid { grid-template-columns: 1fr; }
   .lessons { grid-template-columns: 1fr; }
 }
-
-
 /* ANIVERSARIANTES VIEW & POPUP */
 .btn.aniv-btn {
   background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(13, 148, 136, 0.22);
 }
-
 /* LINKS ENFORCEMENT VIEW */
 .btn.le-btn {
   background: linear-gradient(135deg, #1d4ed8 0%, #1e3a8a 100%);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(29, 78, 216, 0.24);
 }
-
 .le-notice {
   background: #eff6ff;
   border: 1.5px solid #bfdbfe;
@@ -950,11 +847,9 @@ main {
   line-height: 1.5;
   color: var(--navy);
 }
-
 .le-notice strong {
   color: #1d4ed8;
 }
-
 .le-category-title {
   font-size: 16px;
   font-weight: 800;
@@ -966,13 +861,11 @@ main {
   align-items: center;
   gap: 8px;
 }
-
 .le-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 14px;
 }
-
 .le-card {
   position: relative;
   background: var(--glass-strong);
@@ -986,12 +879,10 @@ main {
   gap: 12px;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
-
 .le-card:hover {
   transform: translateY(-2px);
   box-shadow: 0 14px 28px -8px rgba(15, 35, 60, 0.15);
 }
-
 .le-card::before {
   content: "";
   position: absolute;
@@ -1002,21 +893,18 @@ main {
   background: var(--blue);
   border-radius: 0 5px 5px 0;
 }
-
 .le-card-header {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 8px;
 }
-
 .le-platform {
   font-size: 15.5px;
   font-weight: 800;
   color: var(--navy);
   margin: 0;
 }
-
 .le-system {
   font-size: 12.5px;
   font-weight: 700;
@@ -1026,21 +914,18 @@ main {
   border-radius: 8px;
   width: fit-content;
 }
-
 .le-desc {
   font-size: 12.5px;
   color: var(--ink-soft);
   line-height: 1.45;
   margin: 0;
 }
-
 .le-links-wrap {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 4px;
 }
-
 .le-link-btn {
   display: inline-flex;
   align-items: center;
@@ -1054,18 +939,15 @@ main {
   border-radius: 11px;
   transition: opacity 0.16s ease, transform 0.16s ease;
 }
-
 .le-link-btn:hover {
   opacity: 0.92;
   transform: translateY(-1px);
 }
-
 .aniv-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 14px;
 }
-
 .aniv-card {
   position: relative;
   background: var(--glass-strong);
@@ -1079,12 +961,10 @@ main {
   gap: 12px;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
-
 .aniv-card:hover {
   transform: translateY(-2px);
   box-shadow: 0 14px 28px -8px rgba(15, 35, 60, 0.14);
 }
-
 .aniv-card::before {
   content: "";
   position: absolute;
@@ -1095,25 +975,20 @@ main {
   background: #0d9488;
   border-radius: 0 5px 5px 0;
 }
-
 .aniv-card.is-today {
   background: linear-gradient(135deg, #ffffff 0%, #fef3c7 100%);
   border-color: #f59e0b;
   box-shadow: 0 12px 26px rgba(245, 158, 11, 0.22);
 }
-
 .aniv-card.is-today::before {
   background: var(--amber);
 }
-
 .aniv-card.is-month::before {
   background: var(--blue);
 }
-
 .aniv-info {
   min-width: 0;
 }
-
 .aniv-name {
   font-size: 15px;
   font-weight: 800;
@@ -1121,13 +996,11 @@ main {
   margin: 0 0 4px;
   overflow-wrap: anywhere;
 }
-
 .aniv-month-label {
   font-size: 11.5px;
   font-weight: 600;
   color: var(--ink-soft);
 }
-
 .aniv-date-badge {
   background: var(--blue-soft);
   color: var(--blue);
@@ -1138,12 +1011,10 @@ main {
   white-space: nowrap;
   flex-shrink: 0;
 }
-
 .aniv-card.is-today .aniv-date-badge {
   background: var(--amber);
   color: #ffffff;
 }
-
 .aniv-today-tag {
   display: inline-block;
   margin-top: 5px;
@@ -1155,7 +1026,6 @@ main {
   padding: 2px 8px;
   border-radius: 8px;
 }
-
 /* MODAL POP-UP ANIVERSARIANTE DO DIA */
 .bday-modal-overlay {
   position: fixed;
@@ -1170,7 +1040,6 @@ main {
   z-index: 9999;
   animation: fadeInOverlay 0.22s ease;
 }
-
 .bday-modal-card {
   background-color: #070b14;
   background-image:
@@ -1190,7 +1059,6 @@ main {
   overflow: hidden;
   animation: popInCard 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
-
 .bday-modal-card::after {
   content: "";
   position: absolute;
@@ -1203,12 +1071,10 @@ main {
   pointer-events: none;
   animation: fireworksGlow 2.4s ease-in-out infinite alternate;
 }
-
 .bday-modal-card > * {
   position: relative;
   z-index: 1;
 }
-
 .bday-modal-card::before {
   content: "";
   position: absolute;
@@ -1218,7 +1084,6 @@ main {
   height: 6px;
   background: linear-gradient(90deg, #0066ff, #0d9488, #f59e0b);
 }
-
 .bday-icon {
   width: 60px;
   height: 60px;
@@ -1230,7 +1095,6 @@ main {
   font-size: 30px;
   box-shadow: 0 8px 18px rgba(245, 158, 11, 0.22);
 }
-
 .bday-modal-card h3 {
   margin: 0 0 8px;
   font-size: 21px;
@@ -1238,7 +1102,6 @@ main {
   color: #ffffff;
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
 }
-
 .bday-modal-card p {
   margin: 0 0 16px;
   font-size: 13.5px;
@@ -1246,14 +1109,12 @@ main {
   line-height: 1.5;
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85);
 }
-
 .bday-names-list {
   display: flex;
   flex-direction: column;
   gap: 8px;
   margin-bottom: 20px;
 }
-
 .bday-name-pill {
   background: rgba(15, 23, 42, 0.78);
   backdrop-filter: blur(6px);
@@ -1266,7 +1127,6 @@ main {
   border-radius: 14px;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
 }
-
 .bday-ok-btn {
   width: 100%;
   background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
@@ -1281,33 +1141,27 @@ main {
   box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35);
   transition: transform 0.15s ease, filter 0.15s ease;
 }
-
 @keyframes fireworksGlow {
   0% { opacity: 0.25; transform: scale(1); }
   100% { opacity: 0.75; transform: scale(1.06); }
 }
-
 .bday-ok-btn:hover {
   transform: translateY(-1px);
   filter: brightness(1.08);
 }
-
 @keyframes fadeInOverlay {
   from { opacity: 0; }
   to { opacity: 1; }
 }
-
 @keyframes popInCard {
   from { opacity: 0; transform: scale(0.92) translateY(10px); }
   to { opacity: 1; transform: scale(1) translateY(0); }
 }
-
 @media print {
   body { background: white; }
   .weekbar, .search { display: none; }
   .lessons { grid-template-columns: repeat(3, 1fr); }
 }
-
 /* AVISOS AUTOMÁTICOS — ESTÁGIO E DEFESA PESSOAL */
 .class-reminder-overlay {
   position: fixed;
@@ -1411,22 +1265,18 @@ main {
 @media (max-width: 520px) {
   .class-reminder-card { padding: 21px 17px; border-radius: 19px; }
 }
-
-
 /* MATRIZ CURRICULAR & CRONOGRAMA POR MATÉRIA */
 .btn.matriz-btn {
   background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(79, 70, 229, 0.24);
 }
-
 .matriz-summary-bar {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 12px;
   margin-bottom: 18px;
 }
-
 .matriz-stat-card {
   background: var(--glass-strong);
   border: 1.5px solid #ffffff;
@@ -1434,7 +1284,6 @@ main {
   padding: 14px 16px;
   box-shadow: var(--shadow-card);
 }
-
 .matriz-stat-card .ms-label {
   font-size: 10.5px;
   font-weight: 800;
@@ -1443,20 +1292,17 @@ main {
   letter-spacing: 0.04em;
   margin-bottom: 4px;
 }
-
 .matriz-stat-card .ms-val {
   font-size: 20px;
   font-weight: 800;
   color: var(--navy);
 }
-
 .matriz-stat-card .ms-sub {
   font-size: 11.5px;
   font-weight: 600;
   color: var(--ink-soft);
   margin-top: 2px;
 }
-
 .matriz-group-block {
   background: var(--glass-strong);
   border: 2px solid #ffffff;
@@ -1465,7 +1311,6 @@ main {
   margin-bottom: 18px;
   box-shadow: var(--shadow-card);
 }
-
 .matriz-group-header {
   display: flex;
   justify-content: space-between;
@@ -1476,14 +1321,12 @@ main {
   margin-bottom: 14px;
   border-bottom: 1.5px solid #e2e8f0;
 }
-
 .matriz-group-title {
   display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
 }
-
 .matriz-group-code {
   background: var(--navy);
   color: #ffffff;
@@ -1492,14 +1335,12 @@ main {
   padding: 4px 10px;
   border-radius: 9px;
 }
-
 .matriz-group-name {
   margin: 0;
   font-size: 17px;
   font-weight: 800;
   color: var(--navy);
 }
-
 .matriz-group-stats {
   display: flex;
   align-items: center;
@@ -1508,7 +1349,6 @@ main {
   font-size: 12px;
   font-weight: 700;
 }
-
 .mg-pill {
   background: #f1f5f9;
   color: var(--navy);
@@ -1516,25 +1356,21 @@ main {
   border-radius: 10px;
   border: 1px solid #e2e8f0;
 }
-
 .mg-pill.done {
   background: var(--emerald-soft);
   color: #065f46;
   border-color: #a7f3d0;
 }
-
 .mg-pill.rem {
   background: #fef3c7;
   color: #92400e;
   border-color: #fde68a;
 }
-
 .matriz-subjects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 14px;
 }
-
 .matriz-card {
   position: relative;
   background: #ffffff;
@@ -1547,7 +1383,6 @@ main {
   justify-content: space-between;
   gap: 10px;
 }
-
 .matriz-card::before {
   content: "";
   position: absolute;
@@ -1558,17 +1393,14 @@ main {
   background: var(--blue);
   border-radius: 0 5px 5px 0;
 }
-
 .matriz-card.status-done::before { background: var(--emerald); }
 .matriz-card.status-pending::before { background: #94a3b8; }
-
 .mc-top {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 8px;
 }
-
 .mc-sigla {
   background: var(--blue-soft);
   color: var(--blue);
@@ -1578,7 +1410,6 @@ main {
   border-radius: 8px;
   white-space: nowrap;
 }
-
 .mc-status-badge {
   font-size: 11px;
   font-weight: 800;
@@ -1586,11 +1417,9 @@ main {
   border-radius: 8px;
   white-space: nowrap;
 }
-
 .mc-status-badge.done { background: var(--emerald-soft); color: #047857; }
 .mc-status-badge.progress { background: #eef5ff; color: #0066ff; }
 .mc-status-badge.pending { background: #f1f5f9; color: #475569; }
-
 .mc-title {
   margin: 6px 0 4px;
   font-size: 14.5px;
@@ -1598,13 +1427,11 @@ main {
   color: var(--ink);
   line-height: 1.35;
 }
-
 .mc-prof {
   font-size: 12px;
   color: var(--ink-soft);
   font-weight: 600;
 }
-
 .mc-metrics {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1615,7 +1442,6 @@ main {
   padding: 8px 10px;
   text-align: center;
 }
-
 .mc-metric-item span {
   display: block;
   font-size: 10px;
@@ -1623,7 +1449,6 @@ main {
   text-transform: uppercase;
   color: var(--muted);
 }
-
 .mc-metric-item strong {
   display: block;
   font-size: 14px;
@@ -1631,16 +1456,13 @@ main {
   color: var(--navy);
   margin-top: 2px;
 }
-
 .mc-metric-item.done strong { color: #059669; }
 .mc-metric-item.rem strong { color: #d97706; }
-
 .mc-progress-wrap {
   display: flex;
   align-items: center;
   gap: 8px;
 }
-
 .mc-progress-track {
   flex: 1;
   height: 8px;
@@ -1648,13 +1470,11 @@ main {
   border-radius: 999px;
   overflow: hidden;
 }
-
 .mc-progress-fill {
   height: 100%;
   background: linear-gradient(90deg, #0066ff 0%, #10b981 100%);
   border-radius: 999px;
 }
-
 .mc-progress-pct {
   font-size: 11px;
   font-weight: 800;
@@ -1662,7 +1482,6 @@ main {
   min-width: 38px;
   text-align: right;
 }
-
 .mc-schedule-toggle {
   width: 100%;
   background: #f1f5f9;
@@ -1679,11 +1498,9 @@ main {
   align-items: center;
   transition: background 0.15s ease;
 }
-
 .mc-schedule-toggle:hover {
   background: #e2e8f0;
 }
-
 .mc-schedule-list {
   margin-top: 8px;
   max-height: 220px;
@@ -1696,7 +1513,6 @@ main {
   flex-direction: column;
   gap: 5px;
 }
-
 .mc-sched-row {
   display: flex;
   justify-content: space-between;
@@ -1708,35 +1524,29 @@ main {
   background: #ffffff;
   border: 1px solid #e2e8f0;
 }
-
 .mc-sched-row.past {
   background: #f0fdf4;
   border-color: #bbf7d0;
   color: #166534;
 }
-
 .mc-sched-row.future {
   background: #ffffff;
   color: var(--ink);
 }
-
 .mc-sched-badge {
   font-size: 10px;
   font-weight: 800;
   padding: 2px 6px;
   border-radius: 6px;
 }
-
 .mc-sched-row.past .mc-sched-badge { background: #dcfce7; color: #15803d; }
 .mc-sched-row.future .mc-sched-badge { background: #eef5ff; color: #0066ff; }
-
 /* MATERIAL DIDÁTICO (GOOGLE DRIVE SYNC) */
 .btn.material-btn {
   background: linear-gradient(135deg, #059669 0%, #047857 100%);
   color: #ffffff;
   box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
 }
-
 .drive-toolbar {
   display: flex;
   justify-content: space-between;
@@ -1750,7 +1560,6 @@ main {
   margin-bottom: 16px;
   box-shadow: var(--shadow-card);
 }
-
 .drive-breadcrumbs {
   display: flex;
   align-items: center;
@@ -1760,7 +1569,6 @@ main {
   font-weight: 700;
   color: var(--navy);
 }
-
 .drive-crumb {
   background: var(--blue-soft);
   color: var(--blue);
@@ -1772,18 +1580,15 @@ main {
   cursor: pointer;
   transition: all 0.15s ease;
 }
-
 .drive-crumb:hover {
   background: var(--blue);
   color: #ffffff;
 }
-
 .drive-crumb.active {
   background: var(--navy);
   color: #ffffff;
   cursor: default;
 }
-
 .drive-sync-status {
   display: flex;
   align-items: center;
@@ -1792,7 +1597,6 @@ main {
   font-weight: 700;
   color: var(--ink-soft);
 }
-
 .drive-section-label {
   font-size: 12px;
   font-weight: 800;
@@ -1801,14 +1605,12 @@ main {
   color: var(--muted);
   margin: 18px 0 10px;
 }
-
 .drive-folders-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 12px;
   margin-bottom: 18px;
 }
-
 .drive-folder-card {
   display: flex;
   align-items: center;
@@ -1822,23 +1624,19 @@ main {
   transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
   text-align: left;
 }
-
 .drive-folder-card:hover {
   transform: translateY(-2px);
   border-color: #93c5fd;
   box-shadow: 0 12px 24px rgba(15, 35, 60, 0.12);
 }
-
 .drive-folder-icon {
   font-size: 24px;
   flex-shrink: 0;
 }
-
 .drive-folder-info {
   min-width: 0;
   flex: 1;
 }
-
 .drive-folder-name {
   font-size: 14px;
   font-weight: 800;
@@ -1847,20 +1645,17 @@ main {
   overflow: hidden;
   text-overflow: ellipsis;
 }
-
 .drive-folder-meta {
   font-size: 11.5px;
   font-weight: 600;
   color: var(--muted);
   margin-top: 2px;
 }
-
 .drive-files-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
   gap: 14px;
 }
-
 .drive-file-card {
   background: var(--glass-strong);
   border: 1.5px solid #ffffff;
@@ -1873,18 +1668,15 @@ main {
   gap: 12px;
   transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
-
 .drive-file-card:hover {
   transform: translateY(-2px);
   box-shadow: 0 14px 26px rgba(15, 35, 60, 0.12);
 }
-
 .drive-file-top {
   display: flex;
   align-items: flex-start;
   gap: 11px;
 }
-
 .drive-file-icon {
   width: 38px;
   height: 38px;
@@ -1896,7 +1688,6 @@ main {
   font-size: 18px;
   flex-shrink: 0;
 }
-
 .drive-file-name {
   font-size: 13.5px;
   font-weight: 800;
@@ -1905,20 +1696,17 @@ main {
   overflow-wrap: anywhere;
   margin: 0 0 4px;
 }
-
 .drive-file-meta {
   font-size: 11.5px;
   font-weight: 600;
   color: var(--muted);
 }
-
 .drive-file-actions {
   display: flex;
   gap: 8px;
   padding-top: 10px;
   border-top: 1px dashed #e2e8f0;
 }
-
 .drive-action-btn {
   flex: 1;
   display: inline-flex;
@@ -1932,32 +1720,25 @@ main {
   text-decoration: none;
   transition: all 0.15s ease;
 }
-
 .drive-action-btn.view {
   background: #f1f5f9;
   color: var(--navy);
 }
-
 .drive-action-btn.view:hover {
   background: #e2e8f0;
 }
-
 .drive-action-btn.download {
   background: var(--emerald-soft);
   color: #047857;
 }
-
 .drive-action-btn.download:hover {
   background: var(--emerald);
   color: #ffffff;
 }
-
-
-
 /* Tarja automática para provas já aplicadas */
 .prova-card { position: relative; }
 .prova-card.prova-aplicada { border-color: #fecaca; }
-.prova-status-aplicado {
+.prova-status-aplicada {
   position: absolute;
   top: 15px;
   right: -37px;
@@ -1977,9 +1758,8 @@ main {
   pointer-events: none;
 }
 @media (max-width: 520px) {
-  .prova-status-aplicado { top: 14px; right: -39px; }
+  .prova-status-aplicada { top: 14px; right: -39px; }
 }
-
 .provas-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -2024,7 +1804,6 @@ main {
   .prova-card { flex-direction: column; }
   .prova-date { min-width: 0; }
 }
-
 /* Quadro independente de atalhos rápidos logo abaixo da linha do tempo */
 .dashboard-quick-nav {
 .quick-update-badge{
@@ -2038,7 +1817,6 @@ main {
 @media(max-width:768px){
  .quick-update-badge{width:100%;margin-left:0;text-align:right;padding-top:4px;}
 }
-
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2050,7 +1828,6 @@ main {
   border-radius: 16px;
   box-shadow: 0 8px 20px -6px rgba(15, 35, 60, 0.08);
 }
-
 .dashboard-quick-nav .btn {
   padding: 9px 14px;
   font-size: 12.5px;
@@ -2058,7 +1835,6 @@ main {
 </style>
 </head>
 <body>
-
 <script>
 (function limparDadosAutomaticamente() {
   // 1. Limpa todos os Cookies acessíveis via JavaScript
@@ -2067,7 +1843,6 @@ main {
     const nome = eqPos > -1 ? cookie.substr(0, eqPos).trim() : cookie.trim();
     document.cookie = nome + "=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/";
   });
-
   // 2. Limpa LocalStorage e SessionStorage (caso algum alerta use para "não mostrar novamente")
   try {
     localStorage.clear();
@@ -2075,7 +1850,6 @@ main {
   } catch (e) {
     console.warn("Não foi possível limpar o Storage:", e);
   }
-
   // 3. Limpa o Cache Storage (Service Workers / PWA), se existir
   if ('caches' in window) {
     caches.keys().then(function(names) {
@@ -2086,7 +1860,6 @@ main {
   }
 })();
 </script>
-
 <header class="site-header">
   <div class="header-inner">
     <div class="title-with-crest">
@@ -2105,36 +1878,30 @@ main {
       <div class="turma">TURMA 7</div>
     </div>
   </div>
-
   <hr class="header-divider" id="headerDivider">
 </div>
-
     <div class="kpi-grid">
       <div class="kpi-card kpi-emerald">
         <div class="kpi-label">Progresso Geral do CFP</div>
         <div class="kpi-value" id="kpiProgressPct">0,0%</div>
         <div class="kpi-sub" id="kpiProgressSub">0 de 0 encontros concluídos</div>
       </div>
-
       <div class="kpi-card">
         <div class="kpi-label">Aulas Aplicadas (até ontem)</div>
         <div class="kpi-value" id="kpiAppliedClasses">0 aulas</div>
         <div class="kpi-sub" id="kpiAppliedRest">Restam 0 encontros no cronograma</div>
       </div>
-
       <div class="kpi-card kpi-navy">
         <div class="kpi-label">Horas Aplicadas (até ontem)</div>
         <div class="kpi-value" id="kpiAppliedHours">0h</div>
         <div class="kpi-sub" id="kpiAppliedHoursAula">0 horas-aula (45 min) ministradas</div>
       </div>
-
       <div class="kpi-card kpi-amber">
         <div class="kpi-label">Total Registrado no CFP</div>
         <div class="kpi-value" id="kpiTotalRegistered">0 aulas</div>
         <div class="kpi-sub" id="kpiTotalHours">0h relógio · 0 horas-aula</div>
       </div>
     </div>
-
     <div class="timeline-box">
       <div class="timeline-header">
         <span>Linha do Tempo Automática do Curso (atualizada diariamente)</span>
@@ -2150,8 +1917,6 @@ main {
         <span class="milestone-pill" id="msEnd">Encerramento: 12/03/2027</span>
       </div>
     </div>
-
-    <!-- Quadro independente para os botões de acesso rápido -->
     <div class="dashboard-quick-nav">
       <button class="btn estagio-btn" id="openEstagioBtn">📋 Estágio</button>
       <button class="btn aniv-btn" id="openAnivBtn">🎂 Aniversariantes</button>
@@ -2163,9 +1928,7 @@ main {
     </div>
   </section>
 </header>
-
 <main>
-  <!-- VISÃO PRINCIPAL: CRONOGRAMA SEMANAL -->
   <div id="mainView">
     <section class="weekbar">
       <div class="weekbuttons">
@@ -2182,11 +1945,8 @@ main {
         </label>
       </div>
     </section>
-
     <div class="lessons" id="lessons"></div>
   </div>
-
-  <!-- VISÃO DE ESTÁGIOS -->
   <div id="estagioView" class="hidden">
     <div class="estagio-header-bar">
       <div class="estagio-title-box">
@@ -2209,9 +1969,6 @@ main {
     </div>
     <div class="estagio-grid" id="estagioGrid"></div>
   </div>
-
-
-  <!-- VISÃO DE ANIVERSARIANTES -->
   <div id="anivView" class="hidden">
     <div class="estagio-header-bar">
       <div class="estagio-title-box">
@@ -2240,8 +1997,6 @@ main {
     </div>
     <div class="aniv-grid" id="anivGrid"></div>
   </div>
-
-  <!-- VISÃO DE MATRIZ CURRICULAR E CRONOGRAMA POR MATÉRIA -->
   <div id="matrizView" class="hidden">
     <div class="estagio-header-bar">
       <div class="estagio-title-box">
@@ -2250,9 +2005,7 @@ main {
       </div>
       <button class="btn back-btn" id="backFromMatrizBtn">← Voltar ao Cronograma Principal</button>
     </div>
-
     <div class="matriz-summary-bar" id="matrizSummaryBar"></div>
-
     <div class="estagio-filters">
       <select class="estagio-date-select" id="matrizGroupFilter">
         <option value="ALL">Todos os módulos de disciplina</option>
@@ -2265,11 +2018,8 @@ main {
       </select>
       <input class="search" id="matrizSearch" type="search" placeholder="Buscar matéria, sigla ou professor responsável...">
     </div>
-
     <div id="matrizContent"></div>
   </div>
-
-  <!-- VISÃO DE LINKS LAW ENFORCEMENT -->
   <div id="leView" class="hidden">
     <div class="estagio-header-bar">
       <div class="estagio-title-box">
@@ -2278,25 +2028,17 @@ main {
       </div>
       <button class="btn back-btn" id="backFromLeBtn">← Voltar ao Cronograma Principal</button>
     </div>
-
     <div class="le-notice">
       <strong>Requisitos Obrigatórios de Acesso:</strong> Todos os portais listados destinam-se exclusivamente à Polícia Judiciária, Ministério Público e Poder Judiciário. O credenciamento exige <strong>e-mail institucional oficial</strong> (ex.: <code>.gov.br</code>, <code>.mp.br</code>, <code>.jus.br</code>), documento funcional e, para fornecimento de conteúdo ou quebra de sigilo, <strong>ordem judicial válida</strong>.
     </div>
-
     <div class="estagio-filters">
       <select class="estagio-date-select" id="leCategoryFilter">
-        <option value="ALL">Todas as categorias</option>
-        <option value="Big Techs, Mensageria e Redes Sociais">1. Big Techs, Mensageria e Redes Sociais</option>
-        <option value="Mobilidade, Delivery e E-Commerce">2. Mobilidade, Delivery e E-Commerce</option>
-        <option value="Sistema Financeiro e Telefonia (Brasil)">3. Sistema Financeiro e Telefonia (Brasil)</option>
+        <option value="ALL">Todas as categorias</option><option value="Redes Sociais e Mensageria">1. Redes Sociais e Mensageria</option><option value="Big Techs, Nuvem, Jogos e Áudio">2. Big Techs, Nuvem, Jogos e Áudio</option><option value="Mobilidade, Delivery e Marketplaces">3. Mobilidade, Delivery e Marketplaces</option><option value="Criptoativos, Sistema Financeiro e Telecomunicações">4. Criptoativos, Sistema Financeiro e Telecomunicações</option>
       </select>
       <input class="search" id="leSearch" type="search" placeholder="Buscar plataforma, sistema (ex: LERS, SIRA, SISBAJUD, Vivo) ou finalidade...">
     </div>
-
     <div id="leContent"></div>
   </div>
-
-  <!-- VISÃO DE DATAS DAS PROVAS -->
   <section id="provasView" class="hidden">
     <div class="estagio-header-bar">
       <div class="estagio-title-box">
@@ -2305,7 +2047,6 @@ main {
       </div>
       <button type="button" class="btn back-btn" id="backFromProvasBtn">← Voltar ao Cronograma Principal</button>
     </div>
-
     <div class="provas-grid" aria-label="Calendário de provas">
       <article class="prova-card">
         <div class="prova-date"><strong>17/12</strong><span>16h50 - 18h10</span></div>
@@ -2365,7 +2106,6 @@ main {
       </article>
     </div>
   </section>
-
 	<section id="materialView" class="hidden">
   <div class="estagio-header-bar">
     <div class="estagio-title-box">
@@ -2377,7 +2117,6 @@ main {
       <button type="button" class="btn back-btn" id="backFromMaterialBtn">← Voltar ao Cronograma</button>
     </div>
   </div>
-
   <div class="drive-toolbar">
     <div class="drive-breadcrumbs" id="driveBreadcrumbs"></div>
     <div class="drive-sync-status">
@@ -2385,20 +2124,15 @@ main {
       <button type="button" class="btn" id="refreshDriveBtn" style="padding:7px 12px;font-size:12px;">🔄 Atualizar</button>
     </div>
   </div>
-
   <div class="estagio-filters">
     <input type="search" id="driveSearch" class="search" placeholder="Buscar pasta ou arquivo nesta pasta ou em todo o repositório...">
   </div>
-
   <div id="driveContent"></div>
 </section>
-
   <div class="foot">ACADEPOL · Cronograma de Aulas · Turma 7E - PCSP-IP23, Boa Aula Pessoal!!!</div>
 </main>
-
 <script>
 const DATA=[{"date":"2026-09-21","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-21","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-22","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-22","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-22","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-23","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-23","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-24","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-24","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-24","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-25","day":"SEX","time":"9h - 12h","subject":"Direito Administrativo Disciplinar","teacher1":"José De Godoy Pereira Neto","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-09-25","day":"SEX","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-09-26","day":"SAB","time":"9h - 12h","subject":"Telecomunicações Policiais","teacher1":"Janio Konno Junior","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-09-26","day":"SAB","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-09-28","day":"SEG","time":"9h - 12h","subject":"Teoria Geral da Investigação","teacher1":"Alexandre Batalha","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-09-28","day":"SEG","time":"13h30 -16h30","subject":"CVE - Noções de Primeiros Socorros, Respeito ao Meio Ambiente e Convívio Social no Trânsito","teacher1":"Viviane Ferreira Paiva Santos","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-09-29","day":"TER","time":"9h - 12h","subject":"Teoria Geral da Investigação","teacher1":"Alexandre Batalha","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-09-29","day":"TER","time":"13h30 - 16h30","subject":"Teoria Geral da Investigação","teacher1":"Alexandre Batalha","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-09-29","day":"TER","time":"16h50 - 19h50","subject":"Direito Administrativo Disciplinar","teacher1":"José De Godoy Pereira Neto","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-09-30","day":"QUA","time":"9h - 12h","subject":"Exercício de Polícia Judiciária","teacher1":"Márcia Heloísa Mendonça Ruiz","teacher2":"","location":"","notes":"","week":""},{"date":"2026-09-30","day":"QUA","time":"13h30 -16h30","subject":"Exercício de Polícia Judiciária","teacher1":"Márcia Heloísa Mendonça Ruiz","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-01","day":"QUI","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"","location":"SALA DE AULA","notes":"TEORIA GERAL","week":""},{"date":"2026-10-01","day":"QUI","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"","location":"SALA DE AULA","notes":"TEORIA GERAL","week":""},{"date":"2026-10-01","day":"QUI","time":"16h50 - 19h50","subject":"Direito Administrativo Disciplinar","teacher1":"José De Godoy Pereira Neto","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-02","day":"SEX","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"","location":"SALA DE AULA","notes":"TEORIA GERAL","week":""},{"date":"2026-10-02","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"","location":"SALA DE AULA","notes":"TEORIA GERAL","week":""},{"date":"2026-10-03","day":"SAB","time":"9h - 12h","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-03","day":"SAB","time":"13h30 -16h30","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-05","day":"SEG","time":"9h - 12h","subject":"Exercício de Inteligência Policial*","teacher1":"PAULA CRISTINA NUNES DE BARROS SCARANCE FERNANDES","teacher2":"THIAGO CIRINO DE MOURA CHINELLATO","location":"","notes":"ENCONTRO 01","week":""},{"date":"2026-10-05","day":"SEG","time":"13h30 -16h30","subject":"Direito Administrativo Disciplinar","teacher1":"José De Godoy Pereira Neto","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-06","day":"TER","time":"9h - 12h","subject":"Aprendizagem Participativa","teacher1":"Dra. Leolar e Equipe de Aprendizagem Participativa","teacher2":"","location":"SALA 1F","notes":"ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-10-06","day":"TER","time":"13h30 - 16h30","subject":"Teoria Geral da Investigação","teacher1":"Alexandre Batalha","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-06","day":"TER","time":"16h50 - 19h50","subject":"Teoria Geral da Investigação","teacher1":"Alexandre Batalha","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-07","day":"QUA","time":"9h - 12h","subject":"Aprendizagem Participativa","teacher1":"Dra. Leolar e Equipe de Aprendizagem Participativa","teacher2":"","location":"","notes":"ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-10-07","day":"QUA","time":"13h30 -16h30","subject":"Aprendizagem Participativa","teacher1":"Dra. Leolar e Equipe de Aprendizagem Participativa","teacher2":"","location":"","notes":"ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-10-08","day":"QUI","time":"9h - 12h","subject":"Exames Laboratoriais mais Frequentes (Balística)","teacher1":"Leandro Santos Lopes","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-08","day":"QUI","time":"13h30 -16h30","subject":"Exames Laboratoriais mais Frequentes (Toxicologia)","teacher1":"Clarissa Povia Zelinschi de Arruda","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-08","day":"QUI","time":"16h50 - 19h50","subject":"Inteligência Policial","teacher1":"Jorge Carrasco","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-09","day":"SEX","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-09","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-10","day":"SAB","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ÁREA 5","notes":"","week":""},{"date":"2026-10-10","day":"SAB","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ÁREA 5","notes":"","week":""},{"date":"2026-10-12","day":"SEG","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"ENCONTRO 01","week":""},{"date":"2026-10-12","day":"SEG","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-13","day":"TER","time":"9h - 12h","subject":"Exercício de Inteligência Policial*","teacher1":"PAULA CRISTINA NUNES DE BARROS SCARANCE FERNANDES","teacher2":"THIAGO CIRINO DE MOURA CHINELLATO","location":"","notes":"ENCONTRO 02","week":""},{"date":"2026-10-13","day":"TER","time":"13h30 - 16h30","subject":"CVE - Noções de Primeiros Socorros, Respeito ao Meio Ambiente e Convívio Social no Trânsito","teacher1":"Viviane Ferreira Paiva Santos","teacher2":"","location":"SALA DE AULA","notes":"ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-10-13","day":"TER","time":"16h50 - 18h10","subject":"CVE - Noções de Primeiros Socorros, Respeito ao Meio Ambiente e Convívio Social no Trânsito","teacher1":"Viviane Ferreira Paiva Santos","teacher2":"","location":"SALA DE AULA","notes":"PROVA - ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-10-14","day":"QUA","time":"9h - 12h","subject":"Direito Administrativo Disciplinar","teacher1":"José De Godoy Pereira Neto","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-14","day":"QUA","time":"13h30 -16h30","subject":"Direitos Humanos","teacher1":"Camilla Safe Maier Hage","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-15","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-10-15","day":"QUI","time":"13h30 -16h30","subject":"Telecomunicações Policiais","teacher1":"Janio Konno Junior","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-15","day":"QUI","time":"16h50 - 19h50","subject":"Direito Administrativo Disciplinar","teacher1":"José De Godoy Pereira Neto","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-16","day":"SEX","time":"9h - 12h","subject":"Telecomunicações Policiais","teacher1":"Janio Konno Junior","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-16","day":"SEX","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-10-17","day":"SAB","time":"9h - 12h","subject":"CVE - Direção Defensiva","teacher1":"João Alexandre Vendramim","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-17","day":"SAB","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-10-19","day":"SEG","time":"9h - 12h","subject":"CVE - Legislação de Trânsito","teacher1":"Cleber Picirili Filho","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-19","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-20","day":"TER","time":"9h - 12h","subject":"CVE - Legislação de Trânsito","teacher1":"Cleber Picirili Filho","teacher2":"","location":"SALA DE AULA","notes":"ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-10-20","day":"TER","time":"13h30 - 16h30","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-10-20","day":"TER","time":"16h50 - 19h50","subject":"Inteligência Policial","teacher1":"Jorge Carrasco","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-21","day":"QUA","time":"9h - 12h","subject":"História da Polícia Civil e Organização Policial","teacher1":"Paula Castilho De Souza Balbino","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-21","day":"QUA","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-10-22","day":"QUI","time":"9h - 12h","subject":"História da Polícia Civil e Organização Policial","teacher1":"Paula Castilho De Souza Balbino","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-22","day":"QUI","time":"13h30 -16h30","subject":"Telecomunicações Policiais","teacher1":"Janio Konno Junior","teacher2":"","location":"5 B","notes":"","week":""},{"date":"2026-10-22","day":"QUI","time":"16h50 - 19h50","subject":"Inteligência Policial","teacher1":"Jorge Carrasco","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-23","day":"SEX","time":"9h - 12h","subject":"CVE - Direção Defensiva","teacher1":"João Alexandre Vendramim","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-23","day":"SEX","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-10-24","day":"SAB","time":"9h - 12h","subject":"Investigação de Crimes contra a Vida, Dignidade Sexual e Tráfico de Pessoas","teacher1":"Juliana Ricci","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-24","day":"SAB","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-10-26","day":"SEG","time":"9h - 12h","subject":"História da Polícia Civil e Organização Policial","teacher1":"Paula Castilho De Souza Balbino","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-26","day":"SEG","time":"13h30 -16h30","subject":"Investigação de Crimes contra a Vida, Dignidade Sexual e Tráfico de Pessoas","teacher1":"Juliana Ricci","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-27","day":"TER","time":"9h - 12h","subject":"História da Polícia Civil e Organização Policial","teacher1":"Paula Castilho De Souza Balbino","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-27","day":"TER","time":"13h30 - 16h30","subject":"Telecomunicações Policiais","teacher1":"Janio Konno Junior","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-10-27","day":"TER","time":"16h50 - 19h50","subject":"Inteligência Policial","teacher1":"Jorge Carrasco","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-28","day":"QUA","time":"9h - 12h","subject":"CVE - Direção Defensiva","teacher1":"JOAO ALEXANDRE VENDRAMIM","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-10-28","day":"QUA","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA BÁSICO 1","week":""},{"date":"2026-10-29","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-10-29","day":"QUI","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA BÁSICO 2","week":""},{"date":"2026-10-29","day":"QUI","time":"16h50 - 19h50","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ÁREA 3","notes":"MANUSEIO PISTOLA 2","week":""},{"date":"2026-10-30","day":"SEX","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-30","day":"SEX","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-31","day":"SAB","time":"9h - 12h","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-10-31","day":"SAB","time":"13h30 -16h30","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-02","day":"SEG","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-02","day":"SEG","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-03","day":"TER","time":"9h - 12h","subject":"Gerenciamento de Crises","teacher1":"Daniela Silva de Araújo","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-03","day":"TER","time":"13h30 - 16h30","subject":"Investigação de Crimes contra a Vida, Dignidade Sexual e Tráfico de Pessoas","teacher1":"Juliana Ricci","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-03","day":"TER","time":"16h50 - 19h50","subject":"Inteligência Policial","teacher1":"Jorge Carrasco","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-04","day":"QUA","time":"9h - 12h","subject":"Gerenciamento de Crises","teacher1":"Daniela Silva de Araújo","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-04","day":"QUA","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-11-05","day":"QUI","time":"9h - 12h","subject":"PALESTRA AUDITÓRIO ALA J","teacher1":"Gilson Cezaar Pereira da Silveira","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-05","day":"QUI","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA BÁSICO 3","week":""},{"date":"2026-11-05","day":"QUI","time":"16h50 - 19h50","subject":"Inteligência Policial","teacher1":"Jorge Carrasco","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-06","day":"SEX","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAÍDA 7h","notes":"PISTOLA DISTÂNCIA","week":""},{"date":"2026-11-06","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAÍDA 7h","notes":"PISTOLA DISTÂNCIA","week":""},{"date":"2026-11-07","day":"SAB","time":"9h - 12h","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"SALA DE AULA","notes":"TEORIA GERAL","week":""},{"date":"2026-11-07","day":"SAB","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"SALA DE AULA","notes":"TEORIA GERAL","week":""},{"date":"2026-11-09","day":"SEG","time":"9h - 12h","subject":"Depoimento Especial","teacher1":"BENEDITO IGNACIO GIUDICE","teacher2":"Marco Antonio Virginio Munari","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-09","day":"SEG","time":"13h30 -16h30","subject":"Depoimento Especial","teacher1":"BENEDITO IGNACIO GIUDICE","teacher2":"Marco Antonio Virginio Munari","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-09","day":"SEG","time":"16h50 - 19h50","subject":"Gerenciamento de Crises","teacher1":"DANIELA DE ARAUJO SILVA","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-10","day":"TER","time":"9h - 12h","subject":"Feminicídio e Investigação Policial sob a Perspectiva de Gênero","teacher1":"Soraya Libardi Galesi","teacher2":"Beatriz Bravo","location":"SALA DE AULA","notes":"AULA 01","week":""},{"date":"2026-11-10","day":"TER","time":"13h30 - 16h30","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-11-10","day":"TER","time":"16h50 - 19h50","subject":"Socorros de Urgência","teacher1":"Ana Elizabete Salvi Da Carvalheira","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-11","day":"QUA","time":"9h - 12h","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-11","day":"QUA","time":"13h30 -16h30","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-12","day":"QUI","time":"10h-11h30","subject":"CVE - Legislação de Trânsito","teacher1":"Cleber Picirili Filho","teacher2":"","location":"SALA DE AULA","notes":"PROVA - ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-11-12","day":"QUI","time":"13h30 -16h30","subject":"Ética Policial","teacher1":"Carlos Eduardo Eiras","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-12","day":"QUI","time":"16h50 - 19h50","subject":"Ética Policial","teacher1":"Carlos Eduardo Eiras","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-13","day":"SEX","time":"9h - 12h","subject":"Gerenciamento de Crises","teacher1":"Daniela Silva de Araújo","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-13","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ÁREA 3","notes":"MANUSEIO PISTOLA 3","week":""},{"date":"2026-11-13","day":"SEX","time":"16h50 - 19h50","subject":"Entrega de armas","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-14","day":"SAB","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA VELOCIDADE 1","week":""},{"date":"2026-11-14","day":"SAB","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA VELOCIDADE 2","week":""},{"date":"2026-11-16","day":"SEG","time":"9h - 12h","subject":"Direitos Humanos","teacher1":"Camilla Safe Maier Hage","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-16","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-17","day":"TER","time":"9h - 12h","subject":"Investigação de Crimes Eletrônicos","teacher1":"Thiago Chinellato","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-17","day":"TER","time":"13h30 - 16h30","subject":"Investigação de Crimes Eletrônicos","teacher1":"Thiago Chinellato","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-17","day":"TER","time":"16h50 - 19h50","subject":"Direito Administrativo Disciplinar","teacher1":"José De Godoy Pereira Neto","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-18","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-18","day":"QUA","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-11-18","day":"QUA","time":"16h50","subject":"PALESTRA AUDITÓRIO ALA J","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-19","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-11-19","day":"QUI","time":"13h30 -16h30","subject":"Direitos Humanos","teacher1":"Camilla Safe Maier Hage","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-19","day":"QUI","time":"16h50 - 19h50","subject":"Direitos Humanos","teacher1":"Camilla Safe Maier Hage","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-20","day":"SEX","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-20","day":"SEX","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-21","day":"SAB","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-21","day":"SAB","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-23","day":"SEG","time":"9h - 12h","subject":"Direitos Humanos","teacher1":"Camilla Safe Maier Hage","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-11-23","day":"SEG","time":"13h30 -16h30","subject":"Direitos Humanos","teacher1":"Camilla Safe Maier Hage","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-24","day":"TER","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-11-24","day":"TER","time":"13h30 - 16h30","subject":"Atendimento a Vítimas de Violência Doméstica e Crimes contra a Diversidade Sexual*","teacher1":"Júlio Gustavo Vieira Guebert e equipe","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-24","day":"TER","time":"16h50 - 19h50","subject":"Exercício de Polícia Judiciária","teacher1":"Márcia Heloísa mendonça Ruiz","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-25","day":"QUA","time":"9h - 12h","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-25","day":"QUA","time":"13h30 -16h30","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-11-26","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-11-26","day":"QUI","time":"13h30 -16h30","subject":"Atendimento a Vítimas de Violência Doméstica e Crimes contra a Diversidade Sexual*","teacher1":"Júlio Gustavo Vieira Guebert e equipe","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-26","day":"QUI","time":"16h50 - 19h50","subject":"Laboratório de Apreensão de Dispositivos Eletrônicos","teacher1":"Hericson Dos Santos","teacher2":"","location":"3 B","notes":"","week":""},{"date":"2026-11-27","day":"SEX","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA VELOCIDADE 3","week":""},{"date":"2026-11-27","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ÁREA 3","notes":"MANUSEIO PISTOLA 4","week":""},{"date":"2026-11-28","day":"SAB","time":"9h - 12h","subject":"Atendimento a Vítimas de Violência Doméstica e Crimes contra a Diversidade Sexual*","teacher1":"Júlio Gustavo Vieira Guebert e equipe","teacher2":"","location":"SALA DE AULA","notes":"EXERCÍCIO PRÁTICO","week":""},{"date":"2026-11-28","day":"SAB","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA MOV E BAIXA LUMINOSIDADE","week":""},{"date":"2026-11-30","day":"SEG","time":"9h - 12h","subject":"Depoimento Especial","teacher1":"BENEDITO IGNACIO GIUDICE","teacher2":"Marco Antonio Virginio Munari","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-30","day":"SEG","time":"13h30 -16h30","subject":"Depoimento Especial","teacher1":"BENEDITO IGNACIO GIUDICE","teacher2":"Marco Antonio Virginio Munari","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-11-30","day":"SEG","time":"16h50 - 19h50","subject":"Gerenciamento de Crises","teacher1":"DANIELA DE ARAUJO SILVA","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-01","day":"TER","time":"9h - 12h","subject":"Papiloscopia","teacher1":"Denis Almeida Chiuratto","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-01","day":"TER","time":"13h30 - 16h30","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"A 2","notes":"","week":""},{"date":"2026-12-01","day":"TER","time":"16h50 - 19h50","subject":"Gerenciamento de Crises","teacher1":"DANIELA DE ARAUJO SILVA","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-02","day":"QUA","time":"9h - 12h","subject":"Conceitos Gerais de Criminalística","teacher1":"Ana Carolina Ribeiro Salles","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-02","day":"QUA","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-12-03","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-12-03","day":"QUI","time":"13h30 -16h30","subject":"CVE - Relacionamento Interpessoal","teacher1":"Juliana Liguori Imbernon","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-03","day":"QUI","time":"16h50 - 19h50","subject":"Exercício de Polícia Judiciária","teacher1":"Márcia Heloísa mendonça Ruiz","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-04","day":"SEX","time":"9h - 12h","subject":"CVE - Relacionamento Interpessoal","teacher1":"Juliana Liguori Imbernon","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-04","day":"SEX","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"ÁREA 1","notes":"DISCIPLINA DE ARMA DE FOGO E POSTURA DE COMBATE","week":""},{"date":"2026-12-05","day":"SAB","time":"9h - 12h","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"ÁREA 1","notes":"ABORDAGEM PESSOAL E POSIÇÃO DE BUSCA","week":""},{"date":"2026-12-05","day":"SAB","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"ÁREA 1","notes":"ALGEMAÇÃO","week":""},{"date":"2026-12-07","day":"SEG","time":"9h - 12h","subject":"Exercício de Polícia Judiciária","teacher1":"Márcia Heloísa Mendonça Ruiz","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-07","day":"SEG","time":"13h30 -16h30","subject":"Exercício de Polícia Judiciária","teacher1":"Márcia Heloísa Mendonça Ruiz","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-08","day":"TER","time":"9h - 12h","subject":"Entrevista Investigativa","teacher1":"Anderson Pires Giampaoli","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-08","day":"TER","time":"13h30 - 16h30","subject":"Entrevista Investigativa","teacher1":"Anderson Pires Giampaoli","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-08","day":"TER","time":"16h50 - 19h50","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-12-09","day":"QUA","time":"9h - 12h","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-09","day":"QUA","time":"13h30 -16h30","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-10","day":"QUI","time":"9h - 12h","subject":"Reconhecimento de Pessoas","teacher1":"Anderson Pires Giampaoli","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-10","day":"QUI","time":"13h30 -16h30","subject":"Reconhecimento de Pessoas","teacher1":"Anderson Pires Giampaoli","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-10","day":"QUI","time":"16h50 - 19h50","subject":"Socorros de Urgência","teacher1":"Ana Elizabete Salvi Da Carvalheira","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-11","day":"SEX","time":"9h - 12h","subject":"Feminicídio e Investigação Policial sob a Perspectiva de Gênero","teacher1":"Rodrigo Borges Petrilli","teacher2":"","location":"SALA DE AULA","notes":"AULA 02","week":""},{"date":"2026-12-11","day":"SEX","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-12-12","day":"SAB","time":"9h - 12h","subject":"Exercício de Gerenciamento de Crises","teacher1":"Dra. Aurora e Equipe de Gerenciamento de Crises","teacher2":"","location":"","notes":"Encontro 1","week":""},{"date":"2026-12-12","day":"SAB","time":"13h30 -16h30","subject":"Exercício de Gerenciamento de Crises","teacher1":"Dra. Aurora e Equipe de Gerenciamento de Crises","teacher2":"","location":"","notes":"Encontro 1","week":""},{"date":"2026-12-14","day":"SEG","time":"9h - 12h","subject":"Conceitos Gerais de Criminalística","teacher1":"Ana Carolina Ribeiro Salles","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-14","day":"SEG","time":"13h30 -16h30","subject":"Conceitos Gerais de Criminalística","teacher1":"Ana Carolina Ribeiro Salles","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-15","day":"TER","time":"9h - 12h","subject":"Entrevista Investigativa","teacher1":"Anderson Pires Giampaoli","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-15","day":"TER","time":"13h30 - 16h30","subject":"Papiloscopia","teacher1":"Denis Almeida Chiuratto","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-15","day":"TER","time":"16h50 - 19h50","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-12-16","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-16","day":"QUA","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2026-12-17","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-12-17","day":"QUI","time":"13h30 -16h30","subject":"CVE - Relacionamento Interpessoal","teacher1":"Juliana Liguori Imbernon","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-17","day":"QUI","time":"16h50 - 18h10","subject":"CVE - Relacionamento Interpessoal","teacher1":"Juliana Liguori Imbernon","teacher2":"","location":"sala de aula","notes":"PROVA","week":""},{"date":"2026-12-18","day":"SEX","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"Élcio Mário Corrêa De Mello Júnior","teacher2":"Kátia Regina Fialho da Costa","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-12-18","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ESTANDE DE TIROS","notes":"PISTOLA MOV E BAIXA LUMINOSIDADE","week":""},{"date":"2026-12-19","day":"SAB","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAÍDA 7h","notes":"PISTOLA VERBALIZAÇÃO","week":""},{"date":"2026-12-19","day":"SAB","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAÍDA 7h","notes":"PISTOLA VERBALIZAÇÃO","week":""},{"date":"2026-12-21","day":"SEG","time":"9h - 12h","subject":"Papiloscopia","teacher1":"Denis Almeida Chiuratto","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-21","day":"SEG","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Meio Ambiente","teacher1":"Paulo Alberto Pereira","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-22","day":"TER","time":"9h - 12h","subject":"Investigação de Crimes Eletrônicos","teacher1":"Thiago Chinellato","teacher2":"","location":"5 B","notes":"","week":""},{"date":"2026-12-22","day":"TER","time":"13h30 - 16h30","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2026-12-22","day":"TER","time":"16h50 - 19h50","subject":"Socorros de Urgência","teacher1":"Ana Elizabete Salvi Da Carvalheira","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-23","day":"QUA","time":"9h - 12h","subject":"Noções de Exames em Documentos","teacher1":"Ailton Pereira","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-23","day":"QUA","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Meio Ambiente","teacher1":"Paulo Alberto Pereira","teacher2":"","location":"SALA DE AULA","notes":"ALUNO EM REPOSIÇÃO - NÃO REMARCAR","week":""},{"date":"2026-12-24","day":"QUI","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-24","day":"QUI","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-24","day":"QUI","time":"16h50 - 19h50","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-25","day":"SEX","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-25","day":"SEX","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-26","day":"SAB","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-26","day":"SAB","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-28","day":"SEG","time":"9h - 12h","subject":"Noções de Exames em Documentos","teacher1":"Ailton Pereira","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-28","day":"SEG","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Meio Ambiente","teacher1":"Paulo Alberto Pereira","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2026-12-29","day":"TER","time":"9h - 12h","subject":"Gestão de Atendimento ao Público e Compliance","teacher1":"David Pimentel Barbosa De Siena","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-29","day":"TER","time":"13h30 - 16h30","subject":"Gestão de Atendimento ao Público e Compliance","teacher1":"David Pimentel Barbosa De Siena","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-29","day":"TER","time":"16h50 - 19h50","subject":"Gestão de Atendimento ao Público e Compliance","teacher1":"David Pimentel Barbosa De Siena","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-30","day":"QUA","time":"9h - 12h","subject":"Noções de Exames em Documentos","teacher1":"Ailton Pereira","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2026-12-30","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-31","day":"QUI","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-31","day":"QUI","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2026-12-31","day":"QUI","time":"16h50 - 19h50","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-01","day":"SEX","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-01","day":"SEX","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-02","day":"SAB","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-02","day":"SAB","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-04","day":"SEG","time":"9h - 12h","subject":"Comunicação Institucional e Documentação Oficial na Polícia Civil","teacher1":"Amanda Tavares Borges","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-04","day":"SEG","time":"13h30 -16h30","subject":"Noções de Identificação Veicular","teacher1":"FABIO RUGGERI","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-05","day":"TER","time":"9h - 12h","subject":"Comunicação Institucional e Documentação Oficial na Polícia Civil","teacher1":"Amanda Tavares Borges","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-05","day":"TER","time":"13h30 - 16h30","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2027-01-05","day":"TER","time":"16h50 - 19h50","subject":"Noções de Identificação Veicular","teacher1":"FABIO RUGGERI","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-06","day":"QUA","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAÍDA 7h","notes":"PISTOLA PROVA","week":""},{"date":"2027-01-06","day":"QUA","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAÍDA 7h","notes":"PISTOLA PROVA","week":""},{"date":"2027-01-07","day":"QUI","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ÁREA 3","notes":"MANUSEIO CALIBRE 12","week":""},{"date":"2027-01-07","day":"QUI","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"ÁREA 3","notes":"MANUSEIO CALIBRE 12","week":""},{"date":"2027-01-07","day":"QUI","time":"16h50 - 19h50","subject":"Noções de Identificação Veicular","teacher1":"FABIO RUGGERI","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-08","day":"SEX","time":"9h - 11h20","subject":"CVE - Direção Defensiva","teacher1":"João Alexandre Vendramim","teacher2":"","location":"SALA DE AULA","notes":"PROVA","week":""},{"date":"2027-01-08","day":"SEX","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"ROTINA COM PRESO","week":""},{"date":"2027-01-09","day":"SAB","time":"9h - 12h","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"ESTACIONAMENTO","notes":"ABORDAGEM A VEÍCULOS","week":""},{"date":"2027-01-09","day":"SAB","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"DESLOCAMENTO E ENTRADAS TÁTICAS","week":""},{"date":"2027-01-11","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-11","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-11","day":"SEG","time":"9h - 15h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-12","day":"TER","time":"9h - 12h","subject":"Inquérito Policial","teacher1":"Emerson Ghirardelli Coelho","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-12","day":"TER","time":"13h30 -16h30","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"A 2","notes":"","week":""},{"date":"2027-01-12","day":"TER","time":"16h50 - 19h50","subject":"Investigação de Crimes contra o Patrimônio","teacher1":"MARCO ANTONIO BERNARDO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-13","day":"QUA","time":"9h - 12h","subject":"Inquérito Policial","teacher1":"Emerson Ghirardelli Coelho","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-13","day":"QUA","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2027-01-14","day":"QUI","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAIDA 7h","notes":"CALIBRE 12 - EX PRÁTICO E AVALIAÇÃO","week":""},{"date":"2027-01-14","day":"QUI","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos","teacher2":"Juliano Boteon","location":"MOGI - SAIDA 7h","notes":"CALIBRE 12 - EX PRÁTICO E AVALIAÇÃO","week":""},{"date":"2027-01-15","day":"SEX","time":"9h - 12h","subject":"Investigação de Crimes Eletrônicos","teacher1":"Thiago Chinellato","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-15","day":"SEX","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"ENTRADAS TÁTICAS","week":""},{"date":"2027-01-16","day":"SAB","time":"9h - 12h","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"ENTRADAS TÁTICAS","week":""},{"date":"2027-01-16","day":"SAB","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"ENTRADAS TÁTICAS","week":""},{"date":"2027-01-18","day":"SEG","time":"9h - 12h","subject":"Comunicação Institucional e Documentação Oficial na Polícia Civil","teacher1":"Amanda Tavares Borges","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-18","day":"SEG","time":"13h30 -16h30","subject":"Comunicação Institucional e Documentação Oficial na Polícia Civil","teacher1":"Amanda Tavares Borges","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-19","day":"TER","time":"9h - 12h","subject":"Comunicação Institucional e Documentação Oficial na Polícia Civil","teacher1":"Amanda Tavares Borges","teacher2":"","location":"5 B","notes":"","week":""},{"date":"2027-01-19","day":"TER","time":"13h30 - 16h30","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2027-01-19","day":"TER","time":"16h50 - 19h50","subject":"Investigação de Crimes Eletrônicos","teacher1":"Thiago Chinellato","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-20","day":"QUA","time":"9h - 12h","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-20","day":"QUA","time":"13h30 -16h30","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-21","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"A 2","notes":"","week":""},{"date":"2027-01-21","day":"QUI","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Patrimônio","teacher1":"MARCO ANTONIO BERNARDO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-21","day":"QUI","time":"16h50 - 19h50","subject":"Inquérito Policial","teacher1":"Emerson Ghirardelli Coelho","teacher2":"","location":"7 B","notes":"","week":""},{"date":"2027-01-22","day":"SEX","time":"9h - 12h","subject":"Inquérito Policial","teacher1":"Emerson Ghirardelli Coelho","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-22","day":"SEX","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2027-01-23","day":"SAB","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-23","day":"SAB","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-25","day":"SEG","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-25","day":"SEG","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-26","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-26","day":"TER","time":"13h30 - 16h30","subject":"Inquérito Policial","teacher1":"Emerson Ghirardelli Coelho","teacher2":"","location":"7 B","notes":"","week":""},{"date":"2027-01-26","day":"TER","time":"16h50 - 19h50","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"A 2","notes":"","week":""},{"date":"2027-01-27","day":"QUA","time":"9h - 12h","subject":"Inquérito Policial","teacher1":"Emerson Ghirardelli Coelho","teacher2":"","location":"7 B","notes":"","week":""},{"date":"2027-01-27","day":"QUA","time":"13h30 -16h30","subject":"Informática Policial","teacher1":"Raphael Zanon Da Silva","teacher2":"","location":"5B","notes":"","week":""},{"date":"2027-01-28","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-01-28","day":"QUI","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Patrimônio","teacher1":"MARCO ANTONIO BERNARDO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-28","day":"QUI","time":"16h50 - 19h50","subject":"Investigação de Crimes Eletrônicos","teacher1":"Thiago Chinellato","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-01-29","day":"SEX","time":"9h - 12h","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"ENTRADAS TÁTICAS","week":""},{"date":"2027-01-29","day":"SEX","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"ENTRADAS TÁTICAS","week":""},{"date":"2027-01-30","day":"SAB","time":"9h - 12h","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"PROVA","week":""},{"date":"2027-01-30","day":"SAB","time":"13h30 -16h30","subject":"Conduta Policial e Técnicas de Abordagem","teacher1":"Paulo Montelli","teacher2":"Jair Caracini","location":"CQB - CASA DE COMBATE","notes":"PROVA","week":""},{"date":"2027-02-01","day":"SEG","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-01","day":"SEG","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-01","day":"SEG","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-02","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-02","day":"TER","time":"13h30 -16h30","subject":"Investigação de Crimes da Lei Antidrogas, Organizações Criminosas e Lavagem de Dinheiro","teacher1":"FELIPE MARINO OROSCO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-02","day":"TER","time":"16h50 - 19h50","subject":"Investigação de Crimes da Lei Antidrogas, Organizações Criminosas e Lavagem de Dinheiro","teacher1":"FELIPE MARINO OROSCO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-03","day":"QUA","time":"9h - 12h","subject":"Feminicídio e Investigação Policial sob a Perspectiva de Gênero","teacher1":"Luciana Campos Nascimento","teacher2":"LUIS GUILHERME MELLO DE MORAES","location":"SALA DE AULA","notes":"AULA 03","week":""},{"date":"2027-02-03","day":"QUA","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Patrimônio","teacher1":"MARCO ANTONIO BERNARDO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-04","day":"QUI","time":"9h - 12h","subject":"Recognição Visuográfica de Local de Crime","teacher1":"Márcia Heloísa Mendonça Ruiz","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2027-02-04","day":"QUI","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Patrimônio","teacher1":"MARCO ANTONIO BERNARDO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-04","day":"QUI","time":"16h50 - 19h50","subject":"Exames Laboratoriais mais Frequentes (DNA)","teacher1":"Priscila Martins Pereira","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-05","day":"SEX","time":"9h - 12h","subject":"Socorros de Urgência","teacher1":"Ana Elizabete Salvi Da Carvalheira","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2027-02-05","day":"SEX","time":"13h30 -16h30","subject":"Investigação de Crimes contra o Patrimônio","teacher1":"MARCO ANTONIO BERNARDO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-06","day":"SAB","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-06","day":"SAB","time":"9h - 15h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-08","day":"SEG","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-08","day":"SEG","time":"13h30 -16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-09","day":"TER","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-09","day":"TER","time":"13h30 - 16h30","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-09","day":"TER","time":"16h50 - 19h50","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-10","day":"QUA","time":"9h - 12h","subject":"Feriado/ Ponto Facultativo","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-10","day":"QUA","time":"13h30 -16h30","subject":"Medicina Legal","teacher1":"Sérgio José Zeri Nunes","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-11","day":"QUI","time":"9h - 12h","subject":"Papiloscopia","teacher1":"Denis Almeida Chiuratto","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-11","day":"QUI","time":"13h30 -16h30","subject":"Investigação de Crimes da Lei Antidrogas, Organizações Criminosas e Lavagem de Dinheiro","teacher1":"FELIPE MARINO OROSCO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-11","day":"QUI","time":"16h50 - 19h50","subject":"Investigação de Crimes da Lei Antidrogas, Organizações Criminosas e Lavagem de Dinheiro","teacher1":"FELIPE MARINO OROSCO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-12","day":"SEX","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"CQB - CASA DE COMBATE","notes":"CLÍNICA 1","week":""},{"date":"2027-02-12","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"ESTACIONAMENTO","notes":"CLÍNICA 2","week":""},{"date":"2027-02-13","day":"SAB","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"ESPAÇO TÁTICO - ALA P","notes":"CLÍNICA 3","week":""},{"date":"2027-02-13","day":"SAB","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"ESPAÇO TÁTICO - ALA P","notes":"CSR - EXPERIMENTAÇÃO","week":""},{"date":"2027-02-15","day":"SEG","time":"9h - 12h","subject":"Sistema de Justiça Criminal sob a Ótica de Gênero e Orientação Sexual","teacher1":"Laiza Fernanda Rigatto","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-15","day":"SEG","time":"13h30 -16h30","subject":"Investigação de Crimes Eletrônicos","teacher1":"Thiago Chinellato","teacher2":"","location":"3 B","notes":"","week":""},{"date":"2027-02-16","day":"TER","time":"9h - 12h","subject":"Investigação de Crimes da Lei Antidrogas, Organizações Criminosas e Lavagem de Dinheiro","teacher1":"FELIPE MARINO OROSCO","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-16","day":"TER","time":"13h30 - 16h30","subject":"Sistema de Justiça Criminal sob a Ótica de Gênero e Orientação Sexual","teacher1":"Laiza Fernanda Rigatto","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-16","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"MARIANA EM REPOSIÇÃO","week":""},{"date":"2027-02-17","day":"QUA","time":"9h - 12h","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-17","day":"QUA","time":"13h30 -16h30","subject":"Estágio","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-18","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-18","day":"QUI","time":"13h30 -16h30","subject":"Papiloscopia","teacher1":"Denis Almeida Chiuratto","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-18","day":"QUI","time":"16h50 - 19h50","subject":"Teoria Geral da Investigação","teacher1":"Alexandre Batalha","teacher2":"","location":"sala de aula","notes":"","week":""},{"date":"2027-02-19","day":"SEX","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"SALA DE AULA","notes":"AULA TEÓRICA","week":""},{"date":"2027-02-19","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"ESPAÇO TÁTICO - ALA P","notes":"APLICAÇÃO","week":""},{"date":"2027-02-20","day":"SAB","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"CQB - CASA DE COMBATE","notes":"APLICAÇÃO","week":""},{"date":"2027-02-20","day":"SAB","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"CQB - CASA DE COMBATE","notes":"APLICAÇÃO","week":""},{"date":"2027-02-22","day":"SEG","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-22","day":"SEG","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-22","day":"SEG","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-23","day":"TER","time":"9h - 12h","subject":"Medicina Legal","teacher1":"Sérgio José Zeri Nunes","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-23","day":"TER","time":"13h30 - 16h30","subject":"Papiloscopia","teacher1":"Denis Almeida Chiuratto","teacher2":"","location":"LABORATÓRIO DE PAPILOSCOPIA","notes":"","week":""},{"date":"2027-02-23","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-24","day":"QUA","time":"9h - 12h","subject":"Medicina Legal","teacher1":"Sérgio José Zeri Nunes","teacher2":"","location":"SALA DE AULA","notes":"","week":""},{"date":"2027-02-24","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-25","day":"QUI","time":"9h - 12h","subject":"Defesa Pessoal Policial e Condicionamento Físico","teacher1":"ELCIO MARIO CORREA DE MELLO JUNIOR","teacher2":"KATIA REGINA FIALHO DA COSTA","location":"SALA DEFESA PESSOAL","notes":"","week":""},{"date":"2027-02-25","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"MARIANA EM REPOSIÇÃO","week":""},{"date":"2027-02-25","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-02-26","day":"SEX","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"CQB - CASA DE COMBATE","notes":"APLICAÇÃO","week":""},{"date":"2027-02-26","day":"SEX","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"CQB - CASA DE COMBATE","notes":"APLICAÇÃO","week":""},{"date":"2027-02-27","day":"SAB","time":"9h - 12h","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"CQB - CASA DE COMBATE","notes":"APLICAÇÃO","week":""},{"date":"2027-02-27","day":"SAB","time":"13h30 -16h30","subject":"Armamento, Tiro e Táticas de Confronto Armado","teacher1":"Fabrício Ramos e Juliano Boteon","teacher2":"Jair Caracini e Paulo Montelli","location":"SALA DE AULA","notes":"FECHAMENTO","week":""},{"date":"2027-03-01","day":"SEG","time":"9h - 12h","subject":"PALESTRA AUDITÓRIO ALA J","teacher1":"Gilson Cezaar Pereira da Silveira","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-01","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-02","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-02","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-02","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-03","day":"QUA","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-03","day":"QUA","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-03","day":"QUA","time":"9h - 15h","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-04","day":"QUI","time":"9h-15","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-04","day":"QUI","time":"9h-15","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-04","day":"QUI","time":"9h-15","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-05","day":"SEX","time":"9h-15","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-05","day":"SEX","time":"9h-15","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-05","day":"SEX","time":"9h-15","subject":"Avaliação","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-06","day":"SAB","time":"9h - 12h","subject":"Exercício de Gerenciamento de Crises","teacher1":"Dra. Aurora e Equipe de Gerenciamento de Crises","teacher2":"","location":"","notes":"Encontro 2","week":""},{"date":"2027-03-06","day":"SAB","time":"13h30 -16h30","subject":"Exercício de Gerenciamento de Crises","teacher1":"Dra. Aurora e Equipe de Gerenciamento de Crises","teacher2":"","location":"","notes":"Encontro 2","week":""},{"date":"2027-03-08","day":"SEG","time":"9h - 12h","subject":"Teste de Armas","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-08","day":"SEG","time":"14h - 17h","subject":"Teste de Armas","teacher1":"FABRICIO RAMOS SILVA","teacher2":"Juliano Giampaulo Boteon","location":"","notes":"","week":""},{"date":"2027-03-09","day":"TER","time":"9h - 12h","subject":"Palestra","teacher1":"","teacher2":"","location":"Auditório J","notes":"","week":""},{"date":"2027-03-09","day":"TER","time":"13h30 - 16h30","subject":"Palestra","teacher1":"","teacher2":"","location":"Auditório J","notes":"","week":""},{"date":"2027-03-10","day":"QUA","time":"9h - 12h","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-10","day":"QUA","time":"13h30 -16h30","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-11","day":"QUI","time":"9h - 12h","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-11","day":"QUI","time":"13h30 -16h30","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-11","day":"QUI","time":"16h50 - 19h50","subject":"Não agendar aula","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-12","day":"SEX","time":"9h - 12h","subject":"Escolha de Vagas","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-12","day":"SEX","time":"13h30 -16h30","subject":"Término do Curso","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-12","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-13","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-13","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-15","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-15","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-16","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-16","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-16","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-17","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-17","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-18","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-18","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-18","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-19","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-19","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-20","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-20","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-22","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-22","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-23","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-23","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-23","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-24","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-24","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-25","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-25","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-25","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-26","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-26","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-27","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-27","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-29","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-29","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-30","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-30","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-30","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-31","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-03-31","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-01","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-01","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-01","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-02","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-02","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-03","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-03","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-05","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-05","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-06","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-06","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-06","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-07","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-07","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-08","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-08","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-08","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-09","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-09","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-10","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-10","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-12","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-12","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-13","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-13","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-13","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-14","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-14","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-15","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-15","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-15","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-16","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-16","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-17","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-17","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-19","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-19","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-20","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-20","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-20","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-21","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-21","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-22","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-22","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-22","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-23","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-23","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-24","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-24","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-26","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-26","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-27","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-27","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-27","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-28","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-28","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-29","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-29","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-29","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-30","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-04-30","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-01","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-01","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-03","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-03","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-04","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-04","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-04","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-05","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-05","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-06","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-06","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-06","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-07","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-07","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-08","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-08","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-10","day":"SEG","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-10","day":"SEG","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-11","day":"TER","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-11","day":"TER","time":"13h30 - 16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-11","day":"TER","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-12","day":"QUA","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-12","day":"QUA","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-13","day":"QUI","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-13","day":"QUI","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-13","day":"QUI","time":"16h50 - 19h50","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-14","day":"SEX","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-14","day":"SEX","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-15","day":"SAB","time":"9h - 12h","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""},{"date":"2027-05-15","day":"SAB","time":"13h30 -16h30","subject":"","teacher1":"","teacher2":"","location":"","notes":"","week":""}];
-
 const ESTAGIO_DATA = [
   {
     "date": "2026-11-11",
@@ -2821,7 +2555,6 @@ const ESTAGIO_DATA = [
     "prof4": "Dr. Almagro"
   }
 ];
-
 const MONTHS_PT = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 const MONTHS_FULL_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
 const WEEK_DAYS = [
@@ -2833,42 +2566,34 @@ const WEEK_DAYS = [
   { key: "SEX", label: "Sexta" },
   { key: "SAB", label: "Sábado" }
 ];
-
 function parseISO(iso) {
   const [y, m, d] = iso.split("-").map(Number);
   return new Date(y, m - 1, d);
 }
-
 function toISO(date) {
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
 }
-
 function formatBR(iso) {
   const [y, m, d] = iso.split("-");
   return `${d}/${m}/${y}`;
 }
-
 function formatBRDash(iso) {
   const [y, m, d] = iso.split("-");
   return `${d}-${m}-${y}`;
 }
-
 function addDays(date, days) {
   const d = new Date(date);
   d.setDate(d.getDate() + days);
   return d;
 }
-
 function startOfWeekSunday(date) {
   const d = new Date(date.getFullYear(), date.getMonth(), date.getDate());
   d.setDate(d.getDate() - d.getDay());
   return d;
 }
-
 function formatShortDate(date) {
   return `${String(date.getDate()).padStart(2, "0")} de ${MONTHS_PT[date.getMonth()]}`;
 }
-
 function escapeHtml(text) {
   return String(text || "").replace(/[&<>"']/g, (ch) => ({
     "&": "&amp;",
@@ -2878,7 +2603,6 @@ function escapeHtml(text) {
     "'": "&#39;"
   }[ch]));
 }
-
 function parseDurationHours(timeStr) {
   if (!timeStr) return 3;
   const nums = timeStr.match(/\d+(?:h\d+)?/g);
@@ -2894,16 +2618,13 @@ function parseDurationHours(timeStr) {
   const diff = end - start;
   return diff > 0 ? diff : 3;
 }
-
 function isMeetingConcluded(item, nowDate = new Date()) {
   if (!item || !item.date) return false;
   const parts = item.date.split("-").map(Number);
   if (parts.length !== 3) return false;
-
   const [year, month, day] = parts;
   let endHour = 23;
   let endMin = 59;
-
   if (item.time) {
     const nums = item.time.match(/\d+(?:h\d+)?/g);
     if (nums && nums.length >= 2) {
@@ -2912,41 +2633,33 @@ function isMeetingConcluded(item, nowDate = new Date()) {
       endMin = endTok[1] ? (parseInt(endTok[1], 10) || 0) : 0;
     }
   }
-
   // Conclusão somente após 05 minutos do término da aula no dia correspondente
   const endDateTime = new Date(year, month - 1, day, endHour, endMin + 5, 0, 0);
   return nowDate >= endDateTime;
 }
-
 function isRealClass(item) {
   const s = (item.subject || "").trim().toLowerCase();
   if (!s) return false;
   if (s === "não agendar aula" || s === "feriado/ ponto facultativo" || s === "término do curso") return false;
   return true;
 }
-
 function updateExecutiveDashboard() {
   const now = new Date();
   const todayLocal = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const yesterdayLocal = addDays(todayLocal, -1);
-
   const todayISO = toISO(todayLocal);
   const yesterdayISO = toISO(yesterdayLocal);
-
   const liveTodayText = document.getElementById("liveTodayText");
   if (liveTodayText) {
     liveTodayText.textContent = `Hoje: ${String(todayLocal.getDate()).padStart(2, "0")} de ${MONTHS_FULL_PT[todayLocal.getMonth()]} de ${todayLocal.getFullYear()}`;
   }
-
   const dashCutoffBadge = document.getElementById("dashCutoffBadge");
   if (dashCutoffBadge) {
     const hh = String(now.getHours()).padStart(2, "0");
     const mm = String(now.getMinutes()).padStart(2, "0");
     dashCutoffBadge.textContent = `Atualizado em: ${formatBR(todayISO)} às ${hh}:${mm}`;
   }
-
   const realClasses = DATA.filter(isRealClass);
-
   // Deduplica avaliações de dia inteiro (09h-15h)
   const seenEval = new Set();
   const dedupClasses = [];
@@ -2958,17 +2671,14 @@ function updateExecutiveDashboard() {
     }
     dedupClasses.push(item);
   }
-
   const totalPeriods = dedupClasses.length;
   let totalClockHours = 0;
   let appliedPeriods = 0;
   let appliedClockHours = 0;
   let nextClassItem = null;
-
   for (const item of dedupClasses) {
     const dur = parseDurationHours(item.time);
     totalClockHours += dur;
-
     if (isMeetingConcluded(item, now)) {
       appliedPeriods += 1;
       appliedClockHours += dur;
@@ -2976,55 +2686,41 @@ function updateExecutiveDashboard() {
       nextClassItem = item;
     }
   }
-
   const pct = totalPeriods > 0 ? Math.min(100, Math.max(0, (appliedPeriods / totalPeriods) * 100)) : 0;
   const pctFormatted = pct.toFixed(1).replace(".", ",") + "%";
   const remainingPeriods = Math.max(0, totalPeriods - appliedPeriods);
-
   const appliedHoursAula = Math.round(appliedClockHours / 0.75);
   const totalHoursAula = Math.round(totalClockHours / 0.75);
-
   const fmtHours = (h) => Number.isInteger(h) ? `${h}h` : `${h.toFixed(1).replace(".", ",")}h`;
-
   document.getElementById("kpiProgressPct").textContent = pctFormatted;
   document.getElementById("kpiProgressSub").textContent = `${appliedPeriods} de ${totalPeriods} encontros concluídos`;
-
   document.getElementById("kpiAppliedClasses").textContent = `${appliedPeriods} encontros`;
   document.getElementById("kpiAppliedRest").textContent = `Restam ${remainingPeriods} encontros no cronograma`;
-
   document.getElementById("kpiAppliedHours").textContent = fmtHours(appliedClockHours);
   document.getElementById("kpiAppliedHoursAula").textContent = `${appliedHoursAula} horas-aula (45 min) ministradas`;
-
   document.getElementById("kpiTotalRegistered").textContent = `${totalPeriods} encontros`;
   document.getElementById("kpiTotalHours").textContent = `${fmtHours(totalClockHours)} relógio · ${totalHoursAula} horas-aula`;
-
   document.getElementById("timelineProgressFill").style.width = `${pct.toFixed(2)}%`;
   document.getElementById("timelineStatusText").innerHTML = `<strong>${pctFormatted}</strong> do cronograma concluído até o momento (${formatBR(todayISO)})`;
   document.getElementById("msYesterday").textContent = `Encontros concluídos até agora: ${appliedPeriods} encontros`;
-
   if (nextClassItem) {
     document.getElementById("msNextClass").textContent = `Próxima atividade (${formatBR(nextClassItem.date)}): ${nextClassItem.subject}`;
   } else {
     document.getElementById("msNextClass").textContent = `Cronograma concluído`;
   }
 }
-
 const minDate = parseISO(DATA[0].date);
 const maxDate = parseISO(DATA[DATA.length - 1].date);
-
 const today = new Date();
 const defaultDate = (today >= minDate && today <= maxDate) ? today : parseISO("2026-09-25");
-
 let selectedDate = new Date(defaultDate.getFullYear(), defaultDate.getMonth(), defaultDate.getDate());
 let currentWeekStart = startOfWeekSunday(selectedDate);
 let selectedEstagioGroup = "ALL";
-
 const chooseDateInput = document.getElementById("chooseDate");
 const searchInput = document.getElementById("q");
 const lessonsContainer = document.getElementById("lessons");
 const mainView = document.getElementById("mainView");
 const estagioView = document.getElementById("estagioView");
-
 function normalizeSubjectKey(subj) {
   return (subj || "")
     .replace(/\*/g, "")
@@ -3032,50 +2728,41 @@ function normalizeSubjectKey(subj) {
     .trim()
     .toLowerCase();
 }
-
 function getTimeSortValue(timeStr) {
   const match = (timeStr || "").match(/(\d{1,2})h(\d{2})?/);
   if (!match) return 0;
   return parseInt(match[1], 10) * 60 + parseInt(match[2] || "0", 10);
 }
-
 const SUBJECT_MEETINGS_MAP = (() => {
   const map = new Map();
   const validItems = DATA.filter(item => {
     const s = (item.subject || "").trim().toLowerCase();
     return s && s !== "não agendar aula" && s !== "feriado/ ponto facultativo";
   });
-
   validItems.sort((a, b) => {
     if (a.date !== b.date) return a.date.localeCompare(b.date);
     return getTimeSortValue(a.time) - getTimeSortValue(b.time);
   });
-
   validItems.forEach(item => {
     const key = normalizeSubjectKey(item.subject);
     if (!map.has(key)) map.set(key, []);
     map.get(key).push(item);
   });
-
   return map;
 })();
-
 function getMeetingStats(lessonItem, referenceISO) {
   const key = normalizeSubjectKey(lessonItem.subject);
   const list = SUBJECT_MEETINGS_MAP.get(key) || [];
   const total = list.length;
   if (total === 0) return null;
-
   const index = list.findIndex(
     x => x.date === lessonItem.date && x.time === lessonItem.time
   );
   const currentNumber = index >= 0 ? index + 1 : 1;
-
   const now = new Date();
   const concluded = list.filter(x => isMeetingConcluded(x, now)).length;
   const restantes = Math.max(0, total - concluded);
   const pct = Math.round((concluded / total) * 100);
-
   return {
     currentNumber,
     concluidos: concluded,
@@ -3084,7 +2771,6 @@ function getMeetingStats(lessonItem, referenceISO) {
     pct
   };
 }
-
 function getLessonProgressBadgeHtml(item) {
   if (!item || !item.subject || typeof DATA === "undefined") {
     return "";
@@ -3092,7 +2778,6 @@ function getLessonProgressBadgeHtml(item) {
   const refISO = typeof reminderTodayISO === "function" ? reminderTodayISO() : toISO(new Date());
   const stats = getMeetingStats(item, refISO);
   if (!stats) return "";
-
   return `
     <div class="lesson-progress" title="Encontro ${stats.currentNumber} de ${stats.total} na grade (${stats.concluidos} concluído(s), ${stats.restantes} restante(s))">
       <div class="lp-row">
@@ -3107,11 +2792,21 @@ function getLessonProgressBadgeHtml(item) {
     </div>
   `;
 }
-
+function getAulaSequencialHtml(item){
+  const stats=getMeetingStats(item);
+  if(!stats)return "";
+  // Ajuste pontual da sequência informada pela turma em 19/12/2026.
+  let numero=stats.currentNumber;
+  if(item.date==="2026-12-19" && normalizeSubjectKey(item.subject)===normalizeSubjectKey("Armamento, Tiro e Táticas de Confronto Armado")){
+    const hora=getTimeSortValue(item.time);
+    if(hora===540)numero=21;
+    else if(hora===810)numero=22;
+  }
+  return `<span class="lesson-aula-num" aria-label="Aula sequencial número ${numero}">Aula: ${numero}</span>`;
+}
 function renderLessons() {
   const query = searchInput.value.trim().toLowerCase();
   chooseDateInput.value = toISO(selectedDate);
-
   const weekDates = WEEK_DAYS.map((dayObj, index) => {
     const dateObj = addDays(currentWeekStart, index);
     return {
@@ -3121,9 +2816,7 @@ function renderLessons() {
       shortDate: formatShortDate(dateObj)
     };
   });
-
   const weekMap = new Map(weekDates.map(d => [d.iso, []]));
-
   DATA.forEach(item => {
     if (!item.subject) return;
     if (query) {
@@ -3137,14 +2830,11 @@ function renderLessons() {
       weekMap.get(item.date).push(item);
     }
   });
-
   const selectedISO = toISO(selectedDate);
-
   // Domingo continua sendo o marco inicial da semana, mas não é exibido como coluna na agenda.
   const visibleWeekDates = weekDates.filter(dayObj => dayObj.key !== "DOM");
   const columnsHtml = visibleWeekDates.map(dayObj => {
     const dayItems = query ? (weekMap.get(dayObj.key) || []) : (weekMap.get(dayObj.iso) || []);
-
     // Mescla cards repetidos de "Avaliação" no mesmo dia e horário
     const mergedItems = [];
     const seenEvaluations = new Set();
@@ -3156,16 +2846,14 @@ function renderLessons() {
       }
       mergedItems.push(item);
     }
-
     const isActiveDay = !query && dayObj.iso === selectedISO;
-
     const cardsHtml = mergedItems.length
       ? mergedItems.map(item => {
           const isEstagio = item.subject.trim().toLowerCase() === "estágio";
           const teachers = [item.teacher1, item.teacher2].filter(Boolean).join(" / ");
           return `
             <article class="lesson ${isEstagio ? "is-estagio" : ""}" ${isEstagio ? `onclick="openEstagioView('${item.date}', '${item.time}')"` : ""}>
-              <div class="time">${query ? `${escapeHtml(formatBRDash(item.date))} · ` : ""}${escapeHtml(item.time || "Horário não informado")}</div>
+              <div class="lesson-aula-header"><div class="time">${query ? `${escapeHtml(formatBRDash(item.date))} · ` : ""}${escapeHtml(item.time || "Horário não informado")}</div>${getAulaSequencialHtml(item)}</div>
               <h2 class="lessonname">${escapeHtml(item.subject)}</h2>
               ${getLessonProgressBadgeHtml(item)}
               <div class="meta">
@@ -3178,7 +2866,6 @@ function renderLessons() {
           `;
         }).join("")
       : `<div class="empty"><strong>Sem aulas</strong>Nenhuma aula cadastrada.</div>`;
-
     return `
       <section class="day-column">
         <div class="day-heading ${isActiveDay ? "active" : ""}">
@@ -3189,17 +2876,14 @@ function renderLessons() {
       </section>
     `;
   }).join("");
-
   lessonsContainer.innerHTML = columnsHtml;
 }
-
 function setDashboardVisible(visible) {
   const divider = document.getElementById("headerDivider");
   const dashboard = document.getElementById("executiveDashboard");
   if (divider) divider.classList.toggle("hidden", !visible);
   if (dashboard) dashboard.classList.toggle("hidden", !visible);
 }
-
 function openEstagioView(filterDate = "ALL", filterTime = "ALL") {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
@@ -3208,22 +2892,17 @@ function openEstagioView(filterDate = "ALL", filterTime = "ALL") {
   mainView.classList.add("hidden");
   if (typeof anivView !== "undefined" && anivView) anivView.classList.add("hidden");
   estagioView.classList.remove("hidden");
-
   const dateSelect = document.getElementById("estagioDateFilter");
   const timeSelect = document.getElementById("estagioTimeFilter");
-
   const uniqueDates = [...new Set(ESTAGIO_DATA.map(e => e.date))];
   dateSelect.innerHTML = `<option value="ALL">Todas as datas de estágio</option>` +
     uniqueDates.map(d => `<option value="${d}">${formatBR(d)} (Quarta-feira)</option>`).join("");
-
   dateSelect.value = uniqueDates.includes(filterDate) ? filterDate : "ALL";
   timeSelect.value = ["9h - 12h", "13h30 - 16h30"].includes(filterTime) ? filterTime : "ALL";
-
   renderGroupRects();
   renderEstagioCards();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
-
 function closeEstagioView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
@@ -3232,18 +2911,15 @@ function closeEstagioView() {
   if (typeof anivView !== "undefined" && anivView) anivView.classList.add("hidden");
   mainView.classList.remove("hidden");
 }
-
 function renderGroupRects() {
   const groups = ["ALL", "IP7-A", "IP7-B", "IP7-C", "IP7-D", "IP7-E", "IP7-F"];
   const container = document.getElementById("groupRects");
-
   container.innerHTML = groups.map(grp => {
     const isAll = grp === "ALL";
     const count = isAll
       ? ESTAGIO_DATA.length
       : ESTAGIO_DATA.filter(e => e.group === grp || e.group === "Turma completa").length;
     const isActive = selectedEstagioGroup === grp;
-
     return `
       <button type="button" class="group-rect ${isActive ? "active" : ""}" onclick="selectEstagioGroup('${grp}')">
         <span class="gr-tag">${isAll ? "Visão Geral" : "Subgrupo IP7"}</span>
@@ -3253,19 +2929,16 @@ function renderGroupRects() {
     `;
   }).join("");
 }
-
 function selectEstagioGroup(grp) {
   selectedEstagioGroup = grp;
   renderGroupRects();
   renderEstagioCards();
 }
-
 function renderEstagioCards() {
   const dateFilter = document.getElementById("estagioDateFilter").value;
   const timeFilter = document.getElementById("estagioTimeFilter").value;
   const q = document.getElementById("estagioSearch").value.trim().toLowerCase();
   const grid = document.getElementById("estagioGrid");
-
   const filtered = ESTAGIO_DATA.filter(item => {
     if (selectedEstagioGroup !== "ALL") {
       if (item.group !== selectedEstagioGroup && item.group !== "Turma completa") return false;
@@ -3278,12 +2951,10 @@ function renderEstagioCards() {
     }
     return true;
   });
-
   if (!filtered.length) {
     grid.innerHTML = `<div class="empty" style="grid-column: 1 / -1;"><strong>Nenhum estágio encontrado</strong>Tente alterar os filtros de grupo, data ou termo de busca.</div>`;
     return;
   }
-
   grid.innerHTML = filtered.map(item => {
     const isFull = item.group === "Turma completa";
     const teachers = [item.prof1, item.prof2, item.prof3, item.prof4].filter(Boolean).join(" / ") || "A definir";
@@ -3306,19 +2977,16 @@ function renderEstagioCards() {
     `;
   }).join("");
 }
-
 document.getElementById("prevWeek").addEventListener("click", () => {
   currentWeekStart = addDays(currentWeekStart, -7);
   selectedDate = new Date(currentWeekStart);
   renderLessons();
 });
-
 document.getElementById("nextWeek").addEventListener("click", () => {
   currentWeekStart = addDays(currentWeekStart, 7);
   selectedDate = new Date(currentWeekStart);
   renderLessons();
 });
-
 document.getElementById("thisWeek").addEventListener("click", () => {
   const now = new Date();
   selectedDate = (now >= minDate && now <= maxDate)
@@ -3328,7 +2996,6 @@ document.getElementById("thisWeek").addEventListener("click", () => {
   searchInput.value = "";
   renderLessons();
 });
-
 chooseDateInput.addEventListener("change", (e) => {
   if (!e.target.value) return;
   selectedDate = parseISO(e.target.value);
@@ -3336,26 +3003,21 @@ chooseDateInput.addEventListener("change", (e) => {
   searchInput.value = "";
   renderLessons();
 });
-
 searchInput.addEventListener("input", renderLessons);
 document.getElementById("openEstagioBtn").addEventListener("click", () => openEstagioView("ALL", "ALL"));
 document.getElementById("backToMainBtn").addEventListener("click", closeEstagioView);
 document.getElementById("estagioDateFilter").addEventListener("change", renderEstagioCards);
 document.getElementById("estagioTimeFilter").addEventListener("change", renderEstagioCards);
 document.getElementById("estagioSearch").addEventListener("input", renderEstagioCards);
-
 function populateSearchSuggestions() {
   const datalist = document.getElementById("disciplinasList");
   if (!datalist) return;
-
   const ignoredSubjects = new Set([
     "não agendar aula",
     "feriado/ ponto facultativo",
     "término do curso"
   ]);
-
   const suggestions = new Set();
-
   DATA.forEach(item => {
     const subj = (item.subject || "").trim();
     if (subj && !ignoredSubjects.has(subj.toLowerCase())) {
@@ -3365,17 +3027,14 @@ function populateSearchSuggestions() {
     if (item.teacher2 && item.teacher2.trim()) suggestions.add(item.teacher2.trim());
     if (item.location && item.location.trim()) suggestions.add(item.location.trim());
   });
-
   const sorted = [...suggestions].sort((a, b) => a.localeCompare(b, "pt-BR"));
   datalist.innerHTML = sorted
     .map(val => `<option value="${escapeHtml(val)}"></option>`)
     .join("");
 }
-
 populateSearchSuggestions();
 updateExecutiveDashboard();
 renderLessons();
-
 // ==========================================
 // ANIVERSARIANTES DA TURMA 7 & POP-UP DIÁRIO
 // ==========================================
@@ -3403,22 +3062,18 @@ const ANIVERSARIANTES_DATA = [
   { name: "Michel Sales", date: "23/11" },
   { name: "Mauricio", date: "18/12" }
 ];
-
 const ANIV_MONTH_NAMES = {
   "01": "Janeiro", "02": "Fevereiro", "03": "Março", "04": "Abril",
   "05": "Maio", "06": "Junho", "07": "Julho", "08": "Agosto",
   "09": "Setembro", "10": "Outubro", "11": "Novembro", "12": "Dezembro"
 };
-
 const anivView = document.getElementById("anivView");
-
 function getTodayDDMM() {
   const now = new Date();
   const dd = String(now.getDate()).padStart(2, "0");
   const mm = String(now.getMonth() + 1).padStart(2, "0");
   return `${dd}/${mm}`;
 }
-
 function openAnivView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
@@ -3430,7 +3085,6 @@ function openAnivView() {
   renderAniversariantes();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
-
 function closeAnivView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof matrizView !== "undefined" && matrizView) matrizView.classList.add("hidden");
@@ -3439,20 +3093,17 @@ function closeAnivView() {
   estagioView.classList.add("hidden");
   mainView.classList.remove("hidden");
 }
-
 function renderAniversariantes() {
   const monthFilter = document.getElementById("anivMonthFilter").value;
   const q = document.getElementById("anivSearch").value.trim().toLowerCase();
   const grid = document.getElementById("anivGrid");
   const todayDDMM = getTodayDDMM();
   const currentMonth = todayDDMM.split("/")[1];
-
   const sorted = [...ANIVERSARIANTES_DATA].sort((a, b) => {
     const [da, ma] = a.date.split("/").map(Number);
     const [db, mb] = b.date.split("/").map(Number);
     return ma !== mb ? ma - mb : da - db;
   });
-
   const filtered = sorted.filter(item => {
     const [, mm] = item.date.split("/");
     if (monthFilter !== "ALL" && mm !== monthFilter) return false;
@@ -3463,18 +3114,15 @@ function renderAniversariantes() {
     }
     return true;
   });
-
   if (!filtered.length) {
     grid.innerHTML = `<div class="empty" style="grid-column: 1 / -1;"><strong>Nenhum aniversariante encontrado</strong>Tente outro mês ou termo de busca.</div>`;
     return;
   }
-
   grid.innerHTML = filtered.map(item => {
     const [dd, mm] = item.date.split("/");
     const isToday = item.date === todayDDMM;
     const isCurrentMonth = mm === currentMonth;
     const monthName = ANIV_MONTH_NAMES[mm] || "";
-
     return `
       <article class="aniv-card ${isToday ? "is-today" : (isCurrentMonth ? "is-month" : "")}">
         <div class="aniv-info">
@@ -3487,20 +3135,16 @@ function renderAniversariantes() {
     `;
   }).join("");
 }
-
 function showBirthdayPopupIfAny() {
   const todayDDMM = getTodayDDMM();
   const todaysBirthdays = ANIVERSARIANTES_DATA.filter(item => item.date === todayDDMM);
   if (!todaysBirthdays.length) return;
-
   const overlay = document.createElement("div");
   overlay.className = "bday-modal-overlay";
   overlay.setAttribute("role", "dialog");
   overlay.setAttribute("aria-modal", "true");
-
   const isPlural = todaysBirthdays.length > 1;
   const namesHtml = todaysBirthdays.map(b => `<div class="bday-name-pill">🎈 ${escapeHtml(b.name)} (${b.date})</div>`).join("");
-
   overlay.innerHTML = `
     <div class="bday-modal-card">
       <div class="bday-icon">🎂</div>
@@ -3512,25 +3156,19 @@ function showBirthdayPopupIfAny() {
       <button type="button" class="bday-ok-btn" id="closeBdayModalBtn">OK, Parabéns! 🎉</button>
     </div>
   `;
-
   document.body.appendChild(overlay);
-
   const closeModal = () => {
     overlay.remove();
   };
-
   document.getElementById("closeBdayModalBtn").addEventListener("click", closeModal);
   overlay.addEventListener("click", (e) => {
     if (e.target === overlay) closeModal();
   });
 }
-
 document.getElementById("openAnivBtn").addEventListener("click", openAnivView);
 document.getElementById("backFromAnivBtn").addEventListener("click", closeAnivView);
 document.getElementById("anivMonthFilter").addEventListener("change", renderAniversariantes);
 document.getElementById("anivSearch").addEventListener("input", renderAniversariantes);
-
-
 // ==========================================
 // AVISOS AUTOMÁTICOS DO DIA ANTERIOR
 // Exibe os avisos quando houver estágio ou Defesa Pessoal no dia seguinte.
@@ -3547,7 +3185,6 @@ function reminderAddDays(isoDate, amount) {
     String(date.getDate()).padStart(2, "0")
   ].join("-");
 }
-
 function reminderTodayISO() {
   const now = new Date();
   return [
@@ -3556,20 +3193,17 @@ function reminderTodayISO() {
     String(now.getDate()).padStart(2, "0")
   ].join("-");
 }
-
 function reminderWeekday(isoDate) {
   const [year, month, day] = isoDate.split("-").map(Number);
   return new Intl.DateTimeFormat("pt-BR", { weekday: "long" })
     .format(new Date(year, month - 1, day, 12));
 }
-
 function showUpcomingClassReminders() {
   const todayISO = reminderTodayISO();
   const tomorrowISO = reminderAddDays(todayISO, 1);
   const todayLabel = `${reminderWeekday(todayISO)}, ${formatBR(todayISO)}`;
   const tomorrowLabel = `${reminderWeekday(tomorrowISO)}, ${formatBR(tomorrowISO)}`;
   const reminders = [];
-
   // Aviso de estágio: usa a grade de estágios com grupos, horários,
   // locais e professores já cadastrados no próprio HTML.
   const stageTomorrow = ESTAGIO_DATA.filter(item => item.date === tomorrowISO);
@@ -3579,7 +3213,6 @@ function showUpcomingClassReminders() {
       if (!byTime[item.time]) byTime[item.time] = [];
       byTime[item.time].push(item);
     });
-
     const stageDetails = Object.entries(byTime).map(([time, items]) => `
       <section class="class-reminder-time-block">
         <h3>⏰ ${escapeHtml(time)}</h3>
@@ -3599,7 +3232,6 @@ function showUpcomingClassReminders() {
         </ul>
       </section>
     `).join("");
-
     reminders.push({
       key: `turma7-aviso-estagio-${tomorrowISO}`,
       title: "⚠️ AVISO IMPORTANTE – ESTÁGIO PRESENCIAL ⚠️",
@@ -3613,14 +3245,12 @@ function showUpcomingClassReminders() {
       `
     });
   }
-
   // Aviso de Defesa Pessoal: identifica a aula do dia seguinte diretamente
   // na programação principal, evitando datas ou horários inventados.
   const defenseTomorrow = DATA.filter(item =>
     item.date === tomorrowISO &&
     (item.subject || "").toLowerCase().includes("defesa pessoal policial e condicionamento físico")
   );
-
   if (defenseTomorrow.length) {
     const uniqueClasses = [];
     const seen = new Set();
@@ -3631,14 +3261,12 @@ function showUpcomingClassReminders() {
         uniqueClasses.push(item);
       }
     });
-
     const classInfo = uniqueClasses.map(item => `
       <section class="class-reminder-time-block">
         <h3>⏰ ${escapeHtml(item.time || "Horário conforme a agenda")}</h3>
         ${item.location ? `<p>📍 <strong>Local:</strong> ${escapeHtml(item.location)}</p>` : ""}
       </section>
     `).join("");
-
     reminders.push({
       key: `turma7-aviso-defesa-pessoal-${tomorrowISO}`,
       title: "🥋 Defesa Pessoal Policial e Condicionamento Físico",
@@ -3651,15 +3279,12 @@ function showUpcomingClassReminders() {
       `
     });
   }
-
   // Aviso de Armamento, Tiro e Táticas de Confronto Armado:
   // verifica tanto o dia de hoje (todayISO) quanto o dia seguinte (tomorrowISO).
   const isArmamentoClass = item =>
     (item.subject || "").toLowerCase().includes("armamento, tiro e táticas de confronto armado");
-
   const armamentoToday = DATA.filter(item => item.date === todayISO && isArmamentoClass(item));
   const armamentoTomorrow = DATA.filter(item => item.date === tomorrowISO && isArmamentoClass(item));
-
   if (armamentoToday.length || armamentoTomorrow.length) {
     const buildArmamentoBlocks = (items, dayTag) => {
       const unique = [];
@@ -3671,7 +3296,6 @@ function showUpcomingClassReminders() {
           unique.push(item);
         }
       });
-
       return unique.map(item => `
         <section class="class-reminder-time-block">
           <h3>📅 ${escapeHtml(dayTag)} — ⏰ ${escapeHtml(item.time || "Horário conforme a agenda")}</h3>
@@ -3679,7 +3303,6 @@ function showUpcomingClassReminders() {
         </section>
       `).join("");
     };
-
     let dateBadgeText = "";
     let periodText = "";
     if (armamentoToday.length && armamentoTomorrow.length) {
@@ -3692,12 +3315,10 @@ function showUpcomingClassReminders() {
       dateBadgeText = `📅 Amanhã: ${tomorrowLabel}`;
       periodText = "amanhã";
     }
-
     const scheduleBlocks = [
       ...(armamentoToday.length ? [buildArmamentoBlocks(armamentoToday, `Hoje (${formatBR(todayISO)})`)] : []),
       ...(armamentoTomorrow.length ? [buildArmamentoBlocks(armamentoTomorrow, `Amanhã (${formatBR(tomorrowISO)})`)] : [])
     ].join("");
-
     reminders.push({
       key: `turma7-aviso-armamento-${todayISO}-${armamentoToday.length ? "H" : ""}${armamentoTomorrow.length ? "A" : ""}`,
       title: "🚨 ATENÇÃO: AVISO DE INSTRUÇÃO 🚨",
@@ -3722,7 +3343,6 @@ function showUpcomingClassReminders() {
       `
     });
   }
-
   // Evita repetir o mesmo aviso a cada atualização da página no mesmo dia.
   const pending = reminders.filter(item => {
     try {
@@ -3731,17 +3351,14 @@ function showUpcomingClassReminders() {
       return true;
     }
   });
-
   function showNextReminder() {
     if (!pending.length) return;
-
     const reminder = pending.shift();
     try {
       localStorage.setItem(reminder.key, "1");
     } catch (error) {
       // Se o navegador bloquear armazenamento, o aviso continua funcionando.
     }
-
     const overlay = document.createElement("div");
     overlay.className = "class-reminder-overlay";
     overlay.setAttribute("role", "dialog");
@@ -3753,9 +3370,7 @@ function showUpcomingClassReminders() {
         <button type="button" class="class-reminder-ok">OK</button>
       </div>
     `;
-
     document.body.appendChild(overlay);
-
     let closed = false;
     const close = () => {
       if (closed) return;
@@ -3763,7 +3378,6 @@ function showUpcomingClassReminders() {
       overlay.remove();
       showNextReminder();
     };
-
     overlay.querySelector(".class-reminder-ok").addEventListener("click", close);
     overlay.addEventListener("click", event => {
       if (event.target === overlay) close();
@@ -3776,13 +3390,10 @@ function showUpcomingClassReminders() {
     };
     document.addEventListener("keydown", onEscape);
   }
-
   showNextReminder();
 }
-
 showUpcomingClassReminders();
 showBirthdayPopupIfAny();
-
 // ==========================================
 // MATRIZ CURRICULAR & CRONOGRAMA POR MATÉRIA
 // Baseado na Matriz Curricular IP 1/2023 (1 período = 4h/a)
@@ -3857,9 +3468,7 @@ const MATRIZ_CURRICULAR_DATA = [
   { groupId: "23", groupName: "23. Palestras Institucionais & Estágio Supervisionado", code: "P.5", sigla: "RS", name: "Palestra: Portarias DGP 19/23 e 26/23 - Redes Sociais", ch: 4, periods: 1, prof: "Marcelo de Lima Lessa", matchKeys: ["portarias dgp", "redes sociais"] },
   { groupId: "23", groupName: "23. Palestras Institucionais & Estágio Supervisionado", code: "EST", sigla: "ESTÁGIO", name: "Estágios (durante a formação técnico-profissional)*", ch: 40, periods: 10, prof: "Delegacias e Órgãos Policiais", matchKeys: ["estágio"] }
 ];
-
 const matrizView = document.getElementById("matrizView");
-
 function openMatrizView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   if (typeof materialView !== "undefined" && materialView) materialView.classList.add("hidden");
@@ -3868,7 +3477,6 @@ function openMatrizView() {
   if (estagioView) estagioView.classList.add("hidden");
   if (typeof anivView !== "undefined" && anivView) anivView.classList.add("hidden");
   matrizView.classList.remove("hidden");
-
   const groupSelect = document.getElementById("matrizGroupFilter");
   if (groupSelect.options.length <= 1) {
     const groupsMap = new Map();
@@ -3882,18 +3490,15 @@ function openMatrizView() {
       groupSelect.appendChild(opt);
     });
   }
-
   renderMatrizView();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
-
 function closeMatrizView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   setDashboardVisible(true);
   matrizView.classList.add("hidden");
   mainView.classList.remove("hidden");
 }
-
 function matchSubjectClasses(subjEntry) {
   return DATA.filter(item => {
     if (!item.subject || !item.time) return false;
@@ -3902,35 +3507,28 @@ function matchSubjectClasses(subjEntry) {
     return subjEntry.matchKeys.some(k => s.includes(k));
   }).sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time));
 }
-
 function renderMatrizView() {
   const todayISO = reminderTodayISO();
   const groupFilter = document.getElementById("matrizGroupFilter").value;
   const statusFilter = document.getElementById("matrizStatusFilter").value;
   const q = document.getElementById("matrizSearch").value.trim().toLowerCase();
-
   let totalMatrizPeriods = 0;
   let totalDonePeriods = 0;
   let totalRemainingPeriods = 0;
-
   const now = new Date();
   const computed = MATRIZ_CURRICULAR_DATA.map(subj => {
     const classes = matchSubjectClasses(subj);
     const doneClasses = classes.filter(c => isMeetingConcluded(c, now));
-
     const concluded = doneClasses.length;
     const totalTarget = subj.periods;
     const missing = Math.max(0, totalTarget - concluded);
     const pct = totalTarget > 0 ? Math.min(100, (concluded / totalTarget) * 100) : 0;
-
     let status = "IN_PROGRESS";
     if (concluded >= totalTarget) status = "DONE";
     else if (concluded === 0) status = "PENDING";
-
     totalMatrizPeriods += totalTarget;
     totalDonePeriods += Math.min(concluded, totalTarget);
     totalRemainingPeriods += missing;
-
     return {
       ...subj,
       classes,
@@ -3940,7 +3538,6 @@ function renderMatrizView() {
       status
     };
   });
-
   const overallPct = totalMatrizPeriods > 0 ? ((totalDonePeriods / totalMatrizPeriods) * 100).toFixed(1).replace(".", ",") : "0,0";
   document.getElementById("matrizSummaryBar").innerHTML = `
     <div class="matriz-stat-card">
@@ -3959,7 +3556,6 @@ function renderMatrizView() {
       <div class="ms-sub">${totalRemainingPeriods * 4}h/a restantes</div>
     </div>
   `;
-
   const filtered = computed.filter(item => {
     if (groupFilter !== "ALL" && item.groupId !== groupFilter) return false;
     if (statusFilter !== "ALL" && item.status !== statusFilter) return false;
@@ -3969,13 +3565,11 @@ function renderMatrizView() {
     }
     return true;
   });
-
   const container = document.getElementById("matrizContent");
   if (!filtered.length) {
     container.innerHTML = `<div class="empty"><strong>Nenhuma disciplina encontrada</strong>Ajuste os filtros de módulo, status ou busca.</div>`;
     return;
   }
-
   const grouped = new Map();
   filtered.forEach(item => {
     if (!grouped.has(item.groupId)) {
@@ -3983,19 +3577,16 @@ function renderMatrizView() {
     }
     grouped.get(item.groupId).items.push(item);
   });
-
   let htmlOut = "";
   grouped.forEach((grp, gId) => {
     const grpTotal = grp.items.reduce((s, i) => s + i.periods, 0);
     const grpDone = grp.items.reduce((s, i) => s + Math.min(i.concluded, i.periods), 0);
     const grpMissing = grp.items.reduce((s, i) => s + i.missing, 0);
-
     const cardsHtml = grp.items.map((item, idx) => {
       const statusClass = item.status === "DONE" ? "status-done" : (item.status === "PENDING" ? "status-pending" : "");
       const badgeClass = item.status === "DONE" ? "done" : (item.status === "PENDING" ? "pending" : "progress");
       const badgeLabel = item.status === "DONE" ? "✅ Concluída" : (item.status === "PENDING" ? "⏳ A iniciar" : "📘 Em andamento");
       const listId = `sched-${gId}-${idx}`;
-
       const schedRows = item.classes.length
         ? item.classes.map((c, cIdx) => {
             const isPast = isMeetingConcluded(c, now);
@@ -4011,7 +3602,6 @@ function renderMatrizView() {
             `;
           }).join("")
         : `<div style="font-size:11.5px;color:#64748b;padding:6px;text-align:center;">Aulas ainda não lançadas no cronograma semanal (ex.: palestras/bloco futuro).</div>`;
-
       return `
         <article class="matriz-card ${statusClass}">
           <div>
@@ -4022,7 +3612,6 @@ function renderMatrizView() {
             <h4 class="mc-title">${escapeHtml(item.name)}</h4>
             <div class="mc-prof">👨‍🏫 <strong>Resp. Matriz:</strong> ${escapeHtml(item.prof)}</div>
           </div>
-
           <div class="mc-metrics">
             <div class="mc-metric-item">
               <span>Total Matriz</span>
@@ -4037,14 +3626,12 @@ function renderMatrizView() {
               <strong>${item.missing} enc.</strong>
             </div>
           </div>
-
           <div class="mc-progress-wrap">
             <div class="mc-progress-track">
               <div class="mc-progress-fill" style="width:${item.pct.toFixed(1)}%;"></div>
             </div>
             <span class="mc-progress-pct">${item.pct.toFixed(0)}%</span>
           </div>
-
           <div>
             <button type="button" class="mc-schedule-toggle" onclick="document.getElementById('${listId}').classList.toggle('hidden')">
               <span>📅 Cronograma da matéria (${item.classes.length} encontro(s) agendado(s))</span>
@@ -4057,7 +3644,6 @@ function renderMatrizView() {
         </article>
       `;
     }).join("");
-
     htmlOut += `
       <section class="matriz-group-block">
         <div class="matriz-group-header">
@@ -4077,16 +3663,13 @@ function renderMatrizView() {
       </section>
     `;
   });
-
   container.innerHTML = htmlOut;
 }
-
 document.getElementById("openMatrizBtn").addEventListener("click", openMatrizView);
 document.getElementById("backFromMatrizBtn").addEventListener("click", closeMatrizView);
 document.getElementById("matrizGroupFilter").addEventListener("change", renderMatrizView);
 document.getElementById("matrizStatusFilter").addEventListener("change", renderMatrizView);
 document.getElementById("matrizSearch").addEventListener("input", renderMatrizView);
-
 setInterval(() => {
   updateExecutiveDashboard();
   renderLessons();
@@ -4094,182 +3677,365 @@ setInterval(() => {
     renderMatrizView();
   }
 }, 60000);
-
-
 const LAW_ENFORCEMENT_DATA = [
-  // 1. Big Techs, Mensageria e Redes Sociais
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "Meta (Facebook / Instagram)",
-    system: "Law Enforcement Online Request / Official Requests",
-    urls: [
-      { label: "Facebook Records", url: "https://www.facebook.com/records" },
-      { label: "Meta Official Requests", url: "https://officialrequests.meta.com/xreports/login/" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "Meta (Facebook / Instagram)",
+    "system": "Records / Official Requests",
+    "urls": [
+      {
+        "label": "Facebook Records",
+        "url": "https://www.facebook.com/records/login/"
+      },
+      {
+        "label": "Meta Official Requests",
+        "url": "https://officialrequests.meta.com/xreports/login/"
+      }
     ],
-    notes: "Preservação, dados cadastrais, registros de acesso e remoção/revisão de contas."
+    "notes": "Preservação, registros, remoção de conteúdo e contas invadidas."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "WhatsApp",
-    system: "WhatsApp Law Enforcement Portal",
-    urls: [
-      { label: "Acessar Portal WhatsApp", url: "https://www.whatsapp.com/records/login" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "WhatsApp",
+    "system": "WhatsApp Records",
+    "urls": [
+      {
+        "label": "WhatsApp Records",
+        "url": "https://www.whatsapp.com/records/login/"
+      }
     ],
-    notes: "Dados cadastrais, logs de conexão, preservação e pedidos emergenciais de risco de vida."
+    "notes": "Preservação emergencial, dados cadastrais e ordens judiciais."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "Google (YouTube, Gmail, Android)",
-    system: "LERS (Law Enforcement Request System)",
-    urls: [
-      { label: "Acessar Google LERS", url: "https://lers.google.com/" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "TikTok",
+    "system": "LERT",
+    "urls": [
+      {
+        "label": "TikTok LE Guidelines",
+        "url": "https://www.tiktok.com/safety/en/tools-and-guides/tiktok-law-enforcement-guidelines"
+      }
     ],
-    notes: "Centraliza ofícios, ordens judiciais, localização (geofence/conta) e download de respostas."
+    "notes": "Diretrizes e acesso ao portal para autoridades."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "Apple (iCloud, App Store)",
-    system: "Apple Law Enforcement Portal (LEP)",
-    urls: [
-      { label: "Acessar Apple LEP", url: "https://lep.apple.com/" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "X (Twitter)",
+    "system": "Legal Requests",
+    "urls": [
+      {
+        "label": "X Legal Requests",
+        "url": "https://legalrequests.x.com/"
+      }
     ],
-    notes: "Dados de ID Apple, backups iCloud e registros de dispositivos."
+    "notes": "Solicitações legais e emergenciais."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "Microsoft (Outlook, Teams, Xbox)",
-    system: "Microsoft Law Enforcement Portal",
-    urls: [
-      { label: "Acessar Microsoft Portal", url: "https://v2.leportal.microsoft.com/" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "Discord",
+    "system": "Kodex",
+    "urls": [
+      {
+        "label": "Discord Kodex",
+        "url": "https://app.kodex.us/discord/signin"
+      }
     ],
-    notes: "Requer conta Microsoft vinculada ao e-mail institucional para protocolo e download."
+    "notes": "Portal gerenciado pela rede Kodex."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "TikTok / TikTok Shop",
-    system: "TikTok Law Enforcement Request Form",
-    urls: [
-      { label: "Formulário Oficial TikTok", url: "https://www.tiktok.com/legal/report/lawenforcementrequest" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "Snapchat",
+    "system": "Law Enforcement Guide",
+    "urls": [
+      {
+        "label": "Snapchat Guide",
+        "url": "https://help.snapchat.com/hc/en-us/articles/7012342368148-Snapchat-Law-Enforcement-Guide"
+      }
     ],
-    notes: "Formulário oficial com seleção de país/agência e diretrizes em tiktok.com/legal/law-enforcement."
+    "notes": "Guia e portal para autoridades."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "X (antigo Twitter)",
-    system: "X Law Enforcement Request Portal",
-    urls: [
-      { label: "Acessar Portal X", url: "https://help.x.com/pt/forms/law-enforcement" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "Pinterest",
+    "system": "Law Enforcement Guidelines",
+    "urls": [
+      {
+        "label": "Pinterest LE",
+        "url": "https://help.pinterest.com/en/article/law-enforcement-guidelines"
+      }
     ],
-    notes: "Pedidos de preservação, dados cadastrais/IP e remoção emergencial de conteúdo ilegal."
+    "notes": "Preservação e fornecimento de dados."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "Snapchat",
-    system: "Snap Law Enforcement Site (LESS)",
-    urls: [
-      { label: "Acessar Snap LESS", url: "https://less.snapchat.com/" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "Kwai",
+    "system": "Canal Institucional",
+    "urls": [
+      {
+        "label": "lert@kwai.com",
+        "url": "mailto:lert@kwai.com"
+      }
     ],
-    notes: "Portal dedicado para preservação e cumprimento de ordens legais."
+    "notes": "Canal dedicado para ofícios e emergências."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "Discord / Coinbase / Outras",
-    system: "Kodex Global Network",
-    urls: [
-      { label: "Acessar Kodex Global", url: "https://www.kodexglobal.com/verified-requester" }
+    "category": "Redes Sociais e Mensageria",
+    "platform": "Telegram",
+    "system": "Canal de Contato",
+    "urls": [
+      {
+        "label": "abuse@telegram.org",
+        "url": "mailto:abuse@telegram.org"
+      }
     ],
-    notes: "Hub único utilizado por Discord, exchanges de criptoativos e fintechs para verificação policial."
+    "notes": "Sem portal web aberto; contato institucional."
   },
   {
-    category: "Big Techs, Mensageria e Redes Sociais",
-    platform: "Telegram",
-    system: "Atendimento via E-mail / Representação Legal",
-    urls: [
-      { label: "Diretrizes de Privacidade Telegram", url: "https://telegram.org/privacy" }
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "Google",
+    "system": "LERS",
+    "urls": [
+      {
+        "label": "Google LERS",
+        "url": "https://lers.google.com/signup_v2/landing"
+      }
     ],
-    notes: "Não possui portal LERS self-service. Ordens judiciais exigem envio formal conforme diretrizes de privacidade (fornece IP e telefone em crimes graves/termos de uso)."
-  },
-
-  // 2. Mobilidade, Delivery e E-Commerce
-  {
-    category: "Mobilidade, Delivery e E-Commerce",
-    platform: "iFood",
-    system: "SIRA (Sistema iFood de Resposta às Autoridades)",
-    urls: [
-      { label: "Acessar SIRA iFood", url: "https://sira.ifood.com.br/" }
-    ],
-    notes: "Dados de contas de clientes, entregadores, restaurantes e histórico de pedidos."
+    "notes": "Pedidos institucionais e ordens judiciais."
   },
   {
-    category: "Mobilidade, Delivery e E-Commerce",
-    platform: "99 (99Pop / 99Food)",
-    system: "LERT DIDI Global (Brasil)",
-    urls: [
-      { label: "Acessar Portal 99 / DiDi", url: "https://lert.didiglobal.com/BR/login" }
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "Microsoft",
+    "system": "Law Enforcement Portal",
+    "urls": [
+      {
+        "label": "Microsoft LE Portal",
+        "url": "https://v2.leportal.microsoft.com/"
+      }
     ],
-    notes: "Dados de passageiros, motoristas, trajetos e ocorrências em corridas."
+    "notes": "Outlook, Xbox e Skype."
   },
   {
-    category: "Mobilidade, Delivery e E-Commerce",
-    platform: "Uber",
-    system: "Public Safety Response Portal (LERT)",
-    urls: [
-      { label: "Acessar Portal Uber LERT", url: "https://lert.uber.com/s/?language=pt_BR" }
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "Apple",
+    "system": "Law Enforcement",
+    "urls": [
+      {
+        "label": "Emergência Apple",
+        "url": "https://www.apple.com/legal/privacy/leemergencyrequest.pdf"
+      }
     ],
-    notes: "Suporte a investigações, pedidos emergenciais 24/7 e cumprimento de decisões judiciais."
+    "notes": "lawenforcement@apple.com | exigent@apple.com"
   },
   {
-    category: "Mobilidade, Delivery e E-Commerce",
-    platform: "Mercado Livre / Mercado Pago",
-    system: "Brand Protection / Canal Jurídico",
-    urls: [
-      { label: "Acessar Brand Protection", url: "https://brandprotection.mercadolivre.com.br/" }
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "Amazon",
+    "system": "LER",
+    "urls": [
+      {
+        "label": "Amazon LER",
+        "url": "https://ler.amazon.com/"
+      }
     ],
-    notes: "Para propriedade intelectual usa-se o BPP; quebras de sigilo bancário/cadastral tramitam via ofício judicial ao jurídico da plataforma ou SISBAJUD (Mercado Pago)."
-  },
-
-  // 3. Sistema Financeiro e Telefonia (Brasil)
-  {
-    category: "Sistema Financeiro e Telefonia (Brasil)",
-    platform: "Bancos e Fintechs (Geral)",
-    system: "SISBAJUD / CCS (CNJ e Banco Central)",
-    urls: [
-      { label: "Acessar SISBAJUD (CNJ)", url: "https://www.cnj.jus.br/sistemas/sisbajud/" }
-    ],
-    notes: "Instituições financeiras no Brasil não operam portais web abertos à polícia. Vínculos bancários (CCS), bloqueios e afastamento de sigilo ocorrem via SISBAJUD (Poder Judiciário) ou SIMBA (MP/Polícia)."
+    "notes": "Law Enforcement Request Tracker."
   },
   {
-    category: "Sistema Financeiro e Telefonia (Brasil)",
-    platform: "Vivo (Telefônica Brasil)",
-    system: "Portal Jud Vivo",
-    urls: [
-      { label: "Acessar Portal Jud Vivo", url: "https://portaljud.vivo.com.br/" }
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "Roblox",
+    "system": "Law Enforcement FAQ",
+    "urls": [
+      {
+        "label": "Roblox LE",
+        "url": "https://en.help.roblox.com/hc/en-us/articles/11219680442260-Help-Center-FAQs-for-Law-Enforcement"
+      }
     ],
-    notes: "Acesso a dados cadastrais e cumprimento de ordens judiciais (cadastro habilitado via convênio com Tribunais/órgãos)."
+    "notes": "Diretrizes para autoridades."
   },
   {
-    category: "Sistema Financeiro e Telefonia (Brasil)",
-    platform: "TIM Brasil",
-    system: "Suntech InfoGuard TIM",
-    urls: [
-      { label: "Acessar InfoGuard TIM", url: "https://infoguard.timbrasil.com.br/" }
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "SoundCloud",
+    "system": "Kodex",
+    "urls": [
+      {
+        "label": "SoundCloud Kodex",
+        "url": "https://app.kodexglobal.com/soundcloud/signin"
+      }
     ],
-    notes: "Sistema eletrônico de recebimento e resposta de ofícios judiciais e policiais."
+    "notes": "Requisições via Kodex."
   },
   {
-    category: "Sistema Financeiro e Telefonia (Brasil)",
-    platform: "Claro Brasil",
-    system: "Vigia NG / Canal Extraprocessual TJ",
-    urls: [
-      { label: "Acessar Vigia NG Claro", url: "https://vigia.claro.com.br/" },
-      { label: "Canal Extraprocessual TJ", url: "https://atendchat.claro.com.br/extraprocessual/" }
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "Twilio",
+    "system": "Kodex",
+    "urls": [
+      {
+        "label": "Twilio Kodex",
+        "url": "https://app.kodex.us/twilio/signin"
+      }
     ],
-    notes: "Plataforma Vigia NG para interceptação e quebra de sigilo; atendimento dedicado a Tribunais."
+    "notes": "Telefonia em nuvem e SMS."
+  },
+  {
+    "category": "Big Techs, Nuvem, Jogos e Áudio",
+    "platform": "Yahoo",
+    "system": "Emergency Request",
+    "urls": [
+      {
+        "label": "Yahoo Form",
+        "url": "https://s.yimg.com/dh/ap/tyc/pdf/Yahoo_Emergency_Disclosure_Request_Form.pdf"
+      }
+    ],
+    "notes": "Formulário oficial para emergências."
+  },
+  {
+    "category": "Mobilidade, Delivery e Marketplaces",
+    "platform": "Uber",
+    "system": "LERT",
+    "urls": [
+      {
+        "label": "Uber LERT",
+        "url": "https://lert.uber.com/s/?language=pt_BR"
+      }
+    ],
+    "notes": "Portal 24x7 para autoridades."
+  },
+  {
+    "category": "Mobilidade, Delivery e Marketplaces",
+    "platform": "99",
+    "system": "Portal das Autoridades",
+    "urls": [
+      {
+        "label": "99 Autoridades",
+        "url": "https://99app.com/portal-das-autoridades/"
+      }
+    ],
+    "notes": "Ofícios e ordens judiciais."
+  },
+  {
+    "category": "Mobilidade, Delivery e Marketplaces",
+    "platform": "iFood",
+    "system": "SIRA",
+    "urls": [
+      {
+        "label": "iFood SIRA",
+        "url": "https://sira.ifood.com.br/"
+      }
+    ],
+    "notes": "Sistema Integrado de Requisições."
+  },
+  {
+    "category": "Mobilidade, Delivery e Marketplaces",
+    "platform": "Mercado Livre / Mercado Pago",
+    "system": "Portal de Autoridades",
+    "urls": [
+      {
+        "label": "Portal Autoridades",
+        "url": "https://www.mercadolivre.com.br/l/autoridades"
+      }
+    ],
+    "notes": "Atendimento a autoridades policiais e judiciais."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "Binance",
+    "system": "Kodex / LE",
+    "urls": [
+      {
+        "label": "Binance Kodex",
+        "url": "https://app.kodexglobal.com/binance/signup"
+      },
+      {
+        "label": "Binance LE",
+        "url": "https://www.binance.com/pt-BR/support/law-enforcement"
+      }
+    ],
+    "notes": "Solicitações para exchange."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "Rede Kodex",
+    "system": "Hub Global",
+    "urls": [
+      {
+        "label": "Kodex Global",
+        "url": "https://app.kodexglobal.com/"
+      }
+    ],
+    "notes": "Hub unificado para plataformas integradas."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "Nubank",
+    "system": "Relacionamento com Autoridades",
+    "urls": [
+      {
+        "label": "Nubank Transparência",
+        "url": "https://nubank.com.br/transparencia/praja"
+      }
+    ],
+    "notes": "Canal institucional."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "Bancos (Brasil)",
+    "system": "SISBAJUD",
+    "urls": [
+      {
+        "label": "SISBAJUD",
+        "url": "https://www.cnj.jus.br/sistemas/sisbajud/"
+      }
+    ],
+    "notes": "Ordens judiciais e inteligência financeira."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "Vivo",
+    "system": "PortalJud",
+    "urls": [
+      {
+        "label": "PortalJud Vivo",
+        "url": "https://portaljud.vivo.com.br/"
+      }
+    ],
+    "notes": "PortalJud e ordens.sigilo.br@telefonica.com."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "Claro",
+    "system": "Vigia NG",
+    "urls": [
+      {
+        "label": "Vigia NG",
+        "url": "https://vigia.claro.com.br/"
+      }
+    ],
+    "notes": "Interceptação e quebra de sigilo judicial."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "TIM",
+    "system": "InfoGuard",
+    "urls": [
+      {
+        "label": "TIM InfoGuard",
+        "url": "https://infoguard.timbrasil.com.br/"
+      }
+    ],
+    "notes": "Demandas judiciais e policiais."
+  },
+  {
+    "category": "Criptoativos, Sistema Financeiro e Telecomunicações",
+    "platform": "ABR Telecom",
+    "system": "Consulta Numérica",
+    "urls": [
+      {
+        "label": "ABR Telecom",
+        "url": "https://consultanumero.abrtelecom.com.br/"
+      }
+    ],
+    "notes": "Consulta de portabilidade."
   }
 ];
-
 const leView = document.getElementById("leView");
-
 function openLeView() {
   setDashboardVisible(false);
   mainView.classList.add("hidden");
@@ -4281,18 +4047,15 @@ function openLeView() {
   renderLawEnforcement();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
-
 function closeLeView() {
   setDashboardVisible(true);
   leView.classList.add("hidden");
   mainView.classList.remove("hidden");
 }
-
 function renderLawEnforcement() {
   const catFilter = document.getElementById("leCategoryFilter").value;
   const q = document.getElementById("leSearch").value.trim().toLowerCase();
   const container = document.getElementById("leContent");
-
   const filtered = LAW_ENFORCEMENT_DATA.filter(item => {
     if (catFilter !== "ALL" && item.category !== catFilter) return false;
     if (q) {
@@ -4301,12 +4064,10 @@ function renderLawEnforcement() {
     }
     return true;
   });
-
   if (!filtered.length) {
     container.innerHTML = `<div class="empty"><strong>Nenhum portal encontrado</strong>Tente ajustar os filtros ou limpar o campo de busca.</div>`;
     return;
   }
-
   const categories = [...new Set(filtered.map(i => i.category))];
   container.innerHTML = categories.map((cat) => {
     const items = filtered.filter(i => i.category === cat);
@@ -4330,28 +4091,23 @@ function renderLawEnforcement() {
         </div>
       </div>
     `).join("");
-
     return `
       <h3 class="le-category-title">${cat}</h3>
       <div class="le-grid">${cardsHtml}</div>
     `;
   }).join("");
 }
-
 document.getElementById("openLeBtn").addEventListener("click", openLeView);
 document.getElementById("backFromLeBtn").addEventListener("click", closeLeView);
 document.getElementById("leCategoryFilter").addEventListener("change", renderLawEnforcement);
 document.getElementById("leSearch").addEventListener("input", renderLawEnforcement);
-
 // === CONFIGURAÇÃO DE SINCRONIZAÇÃO GOOGLE DRIVE ===
 const DRIVE_FOLDER_ID = "1hS7a7d04kZ6esgwmRYUqkwiKq4WsGf1-";
 // Cole aqui a URL gerada no Google Apps Script (Passo 1) para sincronização completa de subpastas:
 const DRIVE_APPS_SCRIPT_URL = ""; 
-
 const materialView = document.getElementById("materialView");
 let driveRootTree = null;
 let drivePathStack = [];
-
 function openMaterialView() {
   setDashboardVisible(false);
   mainView.classList.add("hidden");
@@ -4361,33 +4117,27 @@ function openMaterialView() {
   if (typeof leView !== "undefined" && leView) leView.classList.add("hidden");
   materialView.classList.remove("hidden");
   window.scrollTo({ top: 0, behavior: "smooth" });
-
   if (!driveRootTree) {
     fetchDriveStructure();
   } else {
     renderDriveView();
   }
 }
-
 function closeMaterialView() {
   setDashboardVisible(true);
   materialView.classList.add("hidden");
   mainView.classList.remove("hidden");
 }
-
 async function fetchDriveStructure(forceRefresh = false) {
   const container = document.getElementById("driveContent");
   const syncLabel = document.getElementById("driveSyncLabel");
-
   if (!DRIVE_APPS_SCRIPT_URL) {
     syncLabel.textContent = "Modo Espelho Direto (Google Drive)";
     renderDriveFallbackEmbed();
     return;
   }
-
   syncLabel.textContent = "⏳ Sincronizando...";
   container.innerHTML = `<div class="empty"><strong>Sincronizando com o Google Drive...</strong>Carregando estrutura atualizada de pastas e arquivos da turma.</div>`;
-
   try {
     const url = forceRefresh ? `${DRIVE_APPS_SCRIPT_URL}?t=${Date.now()}` : DRIVE_APPS_SCRIPT_URL;
     const response = await fetch(url);
@@ -4403,7 +4153,6 @@ async function fetchDriveStructure(forceRefresh = false) {
     renderDriveFallbackEmbed();
   }
 }
-
 function renderDriveFallbackEmbed() {
   const container = document.getElementById("driveContent");
   container.innerHTML = `
@@ -4416,7 +4165,6 @@ function renderDriveFallbackEmbed() {
     </div>
   `;
 }
-
 function getFileIcon(mimeType, fileName) {
   const ext = (fileName.split(".").pop() || "").toLowerCase();
   if (mimeType.includes("pdf") || ext === "pdf") return "📕";
@@ -4428,7 +4176,6 @@ function getFileIcon(mimeType, fileName) {
   if (["zip", "rar", "7z"].includes(ext)) return "🗜️";
   return "📄";
 }
-
 function searchTreeRecursive(node, query, results = { folders: [], files: [] }) {
   node.folders.forEach(f => {
     if (f.name.toLowerCase().includes(query)) results.folders.push(f);
@@ -4439,14 +4186,12 @@ function searchTreeRecursive(node, query, results = { folders: [], files: [] }) 
   });
   return results;
 }
-
 function renderDriveView() {
   if (!driveRootTree) return;
   const currentFolder = drivePathStack[drivePathStack.length - 1];
   const query = document.getElementById("driveSearch").value.trim().toLowerCase();
   const breadContainer = document.getElementById("driveBreadcrumbs");
   const container = document.getElementById("driveContent");
-
   // Renderizar Breadcrumbs (Caminho das Pastas)
   breadContainer.innerHTML = drivePathStack.map((folder, index) => {
     const isLast = index === drivePathStack.length - 1;
@@ -4458,7 +4203,6 @@ function renderDriveView() {
       </button>
     `;
   }).join("");
-
   breadContainer.querySelectorAll(".drive-crumb:not(.active)").forEach(btn => {
     btn.addEventListener("click", () => {
       const idx = parseInt(btn.getAttribute("data-crumb-idx"), 10);
@@ -4467,24 +4211,19 @@ function renderDriveView() {
       renderDriveView();
     });
   });
-
   // Filtragem por busca global ou pasta atual
   let displayFolders = currentFolder.folders || [];
   let displayFiles = currentFolder.files || [];
-
   if (query) {
     const found = searchTreeRecursive(driveRootTree, query);
     displayFolders = found.folders;
     displayFiles = found.files;
   }
-
   if (!displayFolders.length && !displayFiles.length) {
     container.innerHTML = `<div class="empty"><strong>Pasta vazia ou nenhum arquivo encontrado</strong>Nenhum material correspondente foi localizado.</div>`;
     return;
   }
-
   let html = "";
-
   if (displayFolders.length) {
     html += `<div class="drive-section-label">Pastas (${displayFolders.length})</div>`;
     html += `<div class="drive-folders-grid">` + displayFolders.map((f, i) => `
@@ -4497,7 +4236,6 @@ function renderDriveView() {
       </button>
     `).join("") + `</div>`;
   }
-
   if (displayFiles.length) {
     html += `<div class="drive-section-label">Arquivos (${displayFiles.length})</div>`;
     html += `<div class="drive-files-grid">` + displayFiles.map(file => `
@@ -4516,9 +4254,7 @@ function renderDriveView() {
       </div>
     `).join("") + `</div>`;
   }
-
   container.innerHTML = html;
-
   container.querySelectorAll(".drive-folder-card").forEach(card => {
     card.addEventListener("click", () => {
       const idx = parseInt(card.getAttribute("data-folder-idx"), 10);
@@ -4533,39 +4269,30 @@ function renderDriveView() {
     });
   });
 }
-
-
 function atualizarStatusProvas() {
   const cards = document.querySelectorAll("#provasView .prova-card");
   if (!cards.length) return;
-
   const agora = new Date();
   const hoje = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
-
   cards.forEach((card) => {
     const dateEl = card.querySelector(".prova-date strong");
     if (!dateEl) return;
-
     const match = dateEl.textContent.trim().match(/^(\d{1,2})\/(\d{1,2})(?:\/(\d{4}))?$/);
     if (!match) return;
-
     const dia = Number(match[1]);
     const mes = Number(match[2]) - 1;
     let ano = match[3] ? Number(match[3]) : agora.getFullYear();
-
     // A agenda atravessa dezembro e o início do ano seguinte.
     // Datas de janeiro a novembro, vistas em dezembro, pertencem ao próximo ano.
     if (!match[3] && agora.getMonth() === 11 && mes < 11) ano += 1;
-
     const dataProva = new Date(ano, mes, dia);
     const aplicada = hoje > dataProva;
     card.classList.toggle("prova-aplicada", aplicada);
-
-    let tarja = card.querySelector(".prova-status-aplicado");
+    let tarja = card.querySelector(".prova-status-aplicada");
     if (aplicada && !tarja) {
       tarja = document.createElement("span");
-      tarja.className = "prova-status-aplicado";
-      tarja.textContent = "Aplicado";
+      tarja.className = "prova-status-aplicada";
+      tarja.textContent = "Aplicada";
       tarja.setAttribute("aria-label", "Prova aplicada");
       card.appendChild(tarja);
     } else if (!aplicada && tarja) {
@@ -4573,9 +4300,7 @@ function atualizarStatusProvas() {
     }
   });
 }
-
 const provasView = document.getElementById("provasView");
-
 function openProvasView() {
   setDashboardVisible(false);
   mainView.classList.add("hidden");
@@ -4588,22 +4313,18 @@ function openProvasView() {
   atualizarStatusProvas();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
-
 function closeProvasView() {
   setDashboardVisible(true);
   provasView.classList.add("hidden");
   mainView.classList.remove("hidden");
 }
-
 atualizarStatusProvas();
 document.getElementById("openProvasBtn").addEventListener("click", openProvasView);
 document.getElementById("backFromProvasBtn").addEventListener("click", closeProvasView);
-
 document.getElementById("openMaterialBtn").addEventListener("click", openMaterialView);
 document.getElementById("backFromMaterialBtn").addEventListener("click", closeMaterialView);
 document.getElementById("refreshDriveBtn").addEventListener("click", () => fetchDriveStructure(true));
 document.getElementById("driveSearch").addEventListener("input", renderDriveView);
-
 </script>
 <style>
   .cpf-modal-backdrop {
@@ -4667,7 +4388,6 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
     justify-content: flex-end;
   }
 </style>
-
 <div id="cpfAuthModal" class="cpf-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cpfModalTitle">
   <div class="cpf-modal-card">
     <h3 id="cpfModalTitle">🔒 Acesso Restrito — Material Didático</h3>
@@ -4680,7 +4400,6 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
     </div>
   </div>
 </div>
-
 <script>
 (function () {
   const ALLOWED_CPF_HASHES = new Set([
@@ -4738,7 +4457,6 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
     "7ecb5a7e70a713459b44113fd8cd9067ad0740f08e950714dbfe9b7124fa3137",
     "99a2c3342747fb677e6ade6957b6f96645f95e83c25508f43d57b7f5c71c17b9"
   ]);
-
   const SESSION_KEY = "turma7_material_cpf_ok";
   const openBtn = document.getElementById("openMaterialBtn");
   const modal = document.getElementById("cpfAuthModal");
@@ -4746,11 +4464,9 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
   const errorEl = document.getElementById("cpfAuthError");
   const cancelBtn = document.getElementById("cpfCancelBtn");
   const confirmBtn = document.getElementById("cpfConfirmBtn");
-
   function onlyDigits(val) {
     return (val || "").replace(/\D+/g, "");
   }
-
   async function sha256Hex(str) {
     const data = new TextEncoder().encode(str);
     const digest = await crypto.subtle.digest("SHA-256", data);
@@ -4758,13 +4474,11 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
       .map(b => b.toString(16).padStart(2, "0"))
       .join("");
   }
-
   function closeModal() {
     modal.classList.add("hidden");
     errorEl.textContent = "";
     input.value = "";
   }
-
   function openCpfModal() {
     if (sessionStorage.getItem(SESSION_KEY) === "1") {
       openMaterialView();
@@ -4775,7 +4489,6 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
     modal.classList.remove("hidden");
     setTimeout(() => input.focus(), 50);
   }
-
   async function verifyCpf() {
     const digits = onlyDigits(input.value);
     if (!digits) {
@@ -4793,7 +4506,6 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
       input.focus();
     }
   }
-
   if (openBtn) {
     openBtn.addEventListener("click", (e) => {
       e.preventDefault();
@@ -4801,7 +4513,6 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
       openCpfModal();
     }, true);
   }
-
   cancelBtn.addEventListener("click", closeModal);
   confirmBtn.addEventListener("click", verifyCpf);
   input.addEventListener("keydown", (e) => {
