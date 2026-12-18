@@ -16,6 +16,20 @@ jobs:
           python-version: '3.12'
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - run: pip install playwright==1.58.0 && python -m playwright install --with-deps chromium
+      - name: Testar conectividade com SIGA
+        run: |
+          echo "Verificando DNS..."
+          getent hosts acadepol.policiacivil.sp.gov.br || true
+
+          echo "Verificando conexão HTTPS..."
+          curl -I -L \
+            --connect-timeout 15 \
+            --max-time 30 \
+            -sS \
+            -o /dev/null \
+            -w "HTTP: %{http_code}\nIP: %{remote_ip}\nTempo: %{time_total}s\n" \
+            https://acadepol.policiacivil.sp.gov.br/siga/
+
       - name: Consultar SIGA e extrair notas
         env:
           SIGA_CPF: ${{ secrets.SIGA_CPF }}
