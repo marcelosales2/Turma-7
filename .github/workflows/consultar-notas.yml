@@ -19,7 +19,7 @@ jobs:
       - name: Testar conectividade com SIGA
         run: |
           echo "Verificando DNS..."
-          getent hosts acadepol.policiacivil.sp.gov.br || true
+          getent hosts acadepol.policiacivil.sp.gov.br/siga/ || true
 
           echo "Verificando conexão HTTPS..."
           curl -I -L \
