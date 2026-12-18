@@ -1,0 +1,28 @@
+name: Consultar Ata de Notas SIGA
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 10,22 * * *' # 07h e 19h em Brasilia (UTC-3)
+permissions:
+  contents: read
+jobs:
+  consultar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: pip install playwright==1.58.0 && python -m playwright install --with-deps chromium
+      - name: Consultar SIGA e extrair notas
+        env:
+          SIGA_CPF: ${{ secrets.SIGA_CPF }}
+          SIGA_SENHA: ${{ secrets.SIGA_SENHA }}
+        run: python scripts/sync.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ata-notas-restrita
+          path: private-output/ata_notas.json
+          retention-days: 1
