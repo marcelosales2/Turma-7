@@ -16,7 +16,33 @@ def download_pdf(cpf, password, path):
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(accept_downloads=True, locale='pt-BR')
         page = context.new_page()
-        page.goto(URL, wait_until='domcontentloaded', timeout=60000)
+        print("Iniciando acesso ao SIGA...", flush=True)
+
+try:
+    response = page.goto(
+        URL,
+        wait_until="commit",
+        timeout=90000
+    )
+
+    print(
+        f"Resposta inicial do servidor: "
+        f"{response.status if response else 'não disponível'}",
+        flush=True
+    )
+
+    page.wait_for_load_state(
+        "domcontentloaded",
+        timeout=30000
+    )
+
+except Exception as erro:
+    print(
+        f"Falha no carregamento do SIGA: "
+        f"{type(erro).__name__}: {erro}",
+        flush=True
+    )
+    raise
         page.get_by_text('CPF:', exact=False).wait_for(timeout=30000)
         # SIGA may change its form markup. Use visible fields, not brittle CSS classes.
         cpf_input = page.locator('input').filter(visible=True).first
