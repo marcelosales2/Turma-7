@@ -1,0 +1,31 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Material Didático | Turma 7</title><style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#17334d;background:#f2f6fa}*{box-sizing:border-box}body{margin:0}header{background:#133c5e;color:#fff;padding:18px max(16px,calc((100vw - 1100px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header a{color:white}main{max-width:1100px;margin:28px auto;padding:0 16px}.card{background:white;border-radius:14px;padding:24px;box-shadow:0 4px 18px #183d5b18}.auth{max-width:470px;margin:auto}label{display:block;margin:12px 0 5px;font-weight:600}input{width:100%;padding:12px;border:1px solid #aabac8;border-radius:8px;font:inherit}button{border:0;background:#165c8b;color:white;border-radius:8px;padding:12px 16px;font:inherit;cursor:pointer;margin-top:14px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e5a640;outline-offset:2px}.muted{color:#526779}.error{color:#a01e25}.success{color:#16643b}.hidden{display:none!important}iframe{width:100%;height:650px;border:1px solid #cad5df;border-radius:10px;background:white}@media(max-width:600px){iframe{height:72vh}}
+</style></head><body><header><strong>📁 Material Didático | Turma 7</strong><a href="index.html">← Voltar ao Cronograma</a></header><main><p id="status" role="status" aria-live="polite">Verificando acesso...</p>
+<section id="authBox" class="card auth hidden"><h2>Entrar na área de materiais</h2><p class="muted">Use o mesmo e-mail e senha da Ata de Notas.</p><form id="loginForm"><label for="email">E-mail</label><input id="email" type="email" autocomplete="username" required><label for="password">Senha</label><input id="password" type="password" autocomplete="current-password" required><button id="loginBtn" type="submit">Entrar</button></form><button id="forgotBtn" type="button">Esqueci minha senha</button><p id="loginMessage" aria-live="polite"></p></section>
+<section id="setPasswordBox" class="card auth hidden"><h2>Definir nova senha</h2><form id="setPasswordForm"><label for="newPassword">Nova senha</label><input id="newPassword" type="password" minlength="8" required><label for="confirmPassword">Confirmar senha</label><input id="confirmPassword" type="password" minlength="8" required><button type="submit">Salvar senha</button></form><p id="passwordMessage" aria-live="polite"></p></section>
+<section id="materialBox" class="card hidden"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h2>Materiais da Turma 7</h2><button id="logoutBtn" type="button">Sair</button></div><p class="muted">Os arquivos são disponibilizados pelo Google Drive. As permissões de compartilhamento do Drive continuam aplicáveis.</p><iframe id="driveFrame" title="Pasta de material didático" referrerpolicy="no-referrer"></iframe></section></main>
+<script type="module">
+import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+const sb=createClient('https://xabkpisndugddltssfio.supabase.co','sb_publishable_1HtJmzIcXxpquaOTHQC_sQ_BpqWCzD0',{auth:{detectSessionInUrl:true,persistSession:true,autoRefreshToken:true}});
+const $=id=>document.getElementById(id);
+const folder='1hS7a7d04kZ6esgwmRYUqkwiKq4WsGf1-';
+const inviteFlow=/^(invite|recovery)$/.test(new URLSearchParams(location.hash.slice(1)).get('type')||'');
+function show(id){for(const name of ['authBox','setPasswordBox','materialBox'])$(name).classList.toggle('hidden',name!==id)}
+function msg(id,text,bad=false){$(id).textContent=text;$(id).className=bad?'error':'success'}
+async function load(){
+ $('status').textContent='Verificando autorização...';
+ const {data:{user},error:e}=await sb.auth.getUser();
+ if(e||!user){show('authBox');$('status').textContent='Entre com seu e-mail e senha.';return}
+ const {data:allowed,error:pe}=await sb.rpc('usuario_autorizado');
+ if(pe)throw new Error('Não foi possível verificar autorização: '+pe.message);
+ if(allowed!==true){show('authBox');$('status').textContent='Conta não autorizada. Solicite liberação ao administrador.';return}
+ show('materialBox');$('status').textContent='Acesso autorizado.';
+ if(!$('driveFrame').hasAttribute('src'))$('driveFrame').src='https://drive.google.com/embeddedfolderview?id='+encodeURIComponent(folder)+'#grid';
+}
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();$('loginBtn').disabled=true;msg('loginMessage','Autenticando...');try{const {error}=await sb.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});if(error)throw error;await load()}catch(err){msg('loginMessage',err.message,true)}finally{$('loginBtn').disabled=false}});
+$('forgotBtn').addEventListener('click',async()=>{const email=$('email').value.trim();if(!email){msg('loginMessage','Informe seu e-mail primeiro.',true);return}const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});msg('loginMessage',error?error.message:'Se o e-mail estiver cadastrado, você receberá instruções.',!!error)});
+$('setPasswordForm').addEventListener('submit',async e=>{e.preventDefault();if($('newPassword').value!==$('confirmPassword').value){msg('passwordMessage','As senhas não coincidem.',true);return}const {error}=await sb.auth.updateUser({password:$('newPassword').value});if(error){msg('passwordMessage',error.message,true);return}history.replaceState(null,'',location.pathname);await load()});
+$('logoutBtn').addEventListener('click',async()=>{await sb.auth.signOut();$('driveFrame').removeAttribute('src');show('authBox');$('status').textContent='Sessão encerrada.'});
+sb.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY'){show('setPasswordBox');$('status').textContent='Defina sua nova senha.'}});
+(async()=>{try{const {data:{session},error}=await sb.auth.getSession();if(error)throw error;if(inviteFlow&&session){show('setPasswordBox');$('status').textContent='Defina sua senha.'}else await load()}catch(e){show('authBox');$('status').textContent='Não foi possível iniciar a consulta.';msg('loginMessage',e.message,true)}})();
+</script></body></html>
