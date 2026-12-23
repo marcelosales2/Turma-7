@@ -1900,7 +1900,7 @@ main {
       <div class="kpi-card kpi-navy">
         <div class="kpi-label">Horas Aplicadas (até ontem)</div>
         <div class="kpi-value" id="kpiAppliedHours">0h</div>
-        <div class="kpi-sub" id="kpiAppliedHoursAula">0 horas-aula (45 min) ministradas</div>
+        <div class="kpi-sub" id="kpiAppliedHoursAula">0 horas-aula (40 min) curriculares ministradas</div>
       </div>
       <div class="kpi-card kpi-amber">
         <div class="kpi-label">Total Registrado no CFP</div>
@@ -2651,6 +2651,46 @@ function isRealClass(item) {
   if (s === "não agendar aula" || s === "feriado/ ponto facultativo" || s === "término do curso") return false;
   return true;
 }
+
+// Matriz curricular ACADEPOL IP 1/2023 (2026): 962 disciplinas + 20 palestras + 40 estagios.
+// Uma hora-aula = 40 minutos; um periodo = 4 horas-aula.
+const CFP_TOTAL_HA = 1022;
+const CFP_DISCIPLINAS_HA = 962;
+const CFP_PALESTRAS_HA = 20;
+const CFP_ESTAGIOS_HA = 40;
+const CFP_HA_POR_PERIODO = 4;
+const CFP_CARGAS = {"Armamento, Tiro e Táticas de Confronto Armado": 164, "Atendimento a Vítimas de Violência Doméstica e Crimes contra a Diversidade Sexual*": 12, "Defesa Pessoal Policial e Condicionamento Físico": 80, "Conduta Policial e Técnicas de Abordagem": 60, "CVE - Legislação de Trânsito": 10, "CVE - Direção Defensiva": 15, "CVE - Noções de Primeiros Socorros, Respeito ao Meio Ambiente e Convívio Social no Trânsito": 10, "CVE - Relacionamento Interpessoal": 15, "Conceitos Gerais de Criminalística": 12, "Exames Laboratoriais mais Frequentes (Toxicologia)": 4, "Exames Laboratoriais mais Frequentes (DNA)": 4, "Exames Laboratoriais mais Frequentes (Balística)": 4, "Noções de Exames em Documentos": 12, "Noções de Identificação Veicular": 12, "Medicina Legal": 12, "Direito Administrativo Disciplinar": 28, "Aprendizagem Participativa": 12, "Direitos Humanos": 24, "Sistema de Justiça Criminal sob a Ótica de Gênero e Orientação Sexual": 8, "Exercício de Polícia Judiciária": 24, "Gerenciamento de Crises": 24, "Exercício de Gerenciamento de Crises": 16, "Gestão de Atendimento ao Público e Compliance": 12, "Ética Policial": 8, "História da Polícia Civil e Organização Policial": 16, "Informática Policial": 60, "Inquérito Policial": 24, "Inteligência Policial": 24, "Exercício de Inteligência Policial*": 8, "Feminicídio e Investigação Policial sob a Perspectiva de Gênero": 12, "Recognição Visuográfica de Local de Crime": 4, "Teoria Geral da Investigação": 28, "Investigação de Crimes contra a Vida, Dignidade Sexual e Tráfico de Pessoas": 12, "Investigação de Crimes contra o Patrimônio": 12, "Investigação de Crimes da Lei Antidrogas, Organizações Criminosas e Lavagem de Dinheiro": 20, "Investigação de Crimes Eletrônicos": 28, "Laboratório de Apreensão de Dispositivos Eletrônicos": 4, "Investigação de Crimes contra o Meio Ambiente": 12, "Papiloscopia": 24, "Entrevista Investigativa": 12, "Reconhecimento de Pessoas": 8, "Depoimento Especial": 16, "Comunicação Institucional e Documentação Oficial na Polícia Civil": 20, "Socorros de Urgência": 16, "Telecomunicações Policiais": 20};
+const CFP_PALESTRA_GENERICA = new Set(["Palestra", "PALESTRA AUDITÓRIO ALA J"]);
+function calcularProgressoCurricular(now) {
+  const porDisciplina = new Map();
+  let estagios = 0, palestrasGenericas = 0, pendentes = 0;
+  const pendentesNomes = new Set();
+  for (const item of DATA) {
+    const nome = (item.subject || "").trim();
+    if (!nome) continue;
+    if (Object.prototype.hasOwnProperty.call(CFP_CARGAS, nome)) {
+      if (!porDisciplina.has(nome)) porDisciplina.set(nome, 0);
+      if (isMeetingConcluded(item, now)) porDisciplina.set(nome, porDisciplina.get(nome) + 1);
+    } else if (nome === "Estágio") {
+      if (isMeetingConcluded(item, now)) estagios++;
+    } else if (CFP_PALESTRA_GENERICA.has(nome)) {
+      // Titulo generico: sem identificacao de qual das 5 palestras oficiais.
+      // Nao creditar automaticamente sem confirmar correspondencia com a matriz.
+      if (isMeetingConcluded(item, now)) palestrasGenericas++;
+    } else if (!["Feriado/ Ponto Facultativo", "Avaliação", "Não agendar aula", "Teste de Armas", "Entrega de armas", "Escolha de Vagas", "Término do Curso"].includes(nome)) {
+      pendentes++; pendentesNomes.add(nome);
+    }
+  }
+  let aulasDisciplinas = 0;
+  for (const [nome, quantidade] of porDisciplina) {
+    aulasDisciplinas += Math.min(CFP_CARGAS[nome], quantidade * CFP_HA_POR_PERIODO);
+  }
+  const aulasEstagio = Math.min(CFP_ESTAGIOS_HA, estagios * CFP_HA_POR_PERIODO);
+  const aulasPalestras = 0; // Aguardando identificacao nominal das palestras na agenda.
+  const aplicadas = Math.min(CFP_TOTAL_HA, aulasDisciplinas + aulasEstagio + aulasPalestras);
+  return {aplicadas, aulasDisciplinas, aulasEstagio, aulasPalestras, palestrasGenericas, pendentes, pendentesNomes:[...pendentesNomes], percentual:100*aplicadas/CFP_TOTAL_HA};
+}
+
 function updateExecutiveDashboard() {
   const now = new Date();
   const todayLocal = new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -2694,23 +2734,24 @@ function updateExecutiveDashboard() {
       nextClassItem = item;
     }
   }
-  const pct = totalPeriods > 0 ? Math.min(100, Math.max(0, (appliedPeriods / totalPeriods) * 100)) : 0;
+  const curricular = calcularProgressoCurricular(now);
+  const pct = curricular.percentual;
   const pctFormatted = pct.toFixed(1).replace(".", ",") + "%";
   const remainingPeriods = Math.max(0, totalPeriods - appliedPeriods);
-  const appliedHoursAula = Math.round(appliedClockHours / 0.75);
-  const totalHoursAula = Math.round(totalClockHours / 0.75);
   const fmtHours = (h) => Number.isInteger(h) ? `${h}h` : `${h.toFixed(1).replace(".", ",")}h`;
+  const curricularClockHours = curricular.aplicadas * (40 / 60);
+  const totalCurricularClockHours = CFP_TOTAL_HA * (40 / 60);
   document.getElementById("kpiProgressPct").textContent = pctFormatted;
-  document.getElementById("kpiProgressSub").textContent = `${appliedPeriods} de ${totalPeriods} encontros concluídos`;
+  document.getElementById("kpiProgressSub").textContent = `${curricular.aplicadas} de ${CFP_TOTAL_HA} horas-aula curriculares concluídas`;
   document.getElementById("kpiAppliedClasses").textContent = `${appliedPeriods} encontros`;
-  document.getElementById("kpiAppliedRest").textContent = `Restam ${remainingPeriods} encontros no cronograma`;
-  document.getElementById("kpiAppliedHours").textContent = fmtHours(appliedClockHours);
-  document.getElementById("kpiAppliedHoursAula").textContent = `${appliedHoursAula} horas-aula (45 min) ministradas`;
+  document.getElementById("kpiAppliedRest").textContent = `Restam ${remainingPeriods} encontros na agenda`;
+  document.getElementById("kpiAppliedHours").textContent = fmtHours(curricularClockHours);
+  document.getElementById("kpiAppliedHoursAula").textContent = `${curricular.aplicadas} horas-aula (40 min) curriculares ministradas`;
   document.getElementById("kpiTotalRegistered").textContent = `${totalPeriods} encontros`;
-  document.getElementById("kpiTotalHours").textContent = `${fmtHours(totalClockHours)} relógio · ${totalHoursAula} horas-aula`;
+  document.getElementById("kpiTotalHours").textContent = `${fmtHours(totalCurricularClockHours)} relógio · ${CFP_TOTAL_HA} horas-aula na matriz`;
   document.getElementById("timelineProgressFill").style.width = `${pct.toFixed(2)}%`;
-  document.getElementById("timelineStatusText").innerHTML = `<strong>${pctFormatted}</strong> do cronograma concluído até o momento (${formatBR(todayISO)})`;
-  document.getElementById("msYesterday").textContent = `Encontros concluídos até agora: ${appliedPeriods} encontros`;
+  document.getElementById("timelineStatusText").innerHTML = `<strong>${pctFormatted}</strong> da carga curricular concluída até o momento (${formatBR(todayISO)})`;
+  document.getElementById("msYesterday").textContent = `Carga cumprida: ${curricular.aplicadas}/${CFP_TOTAL_HA} h/a · ${appliedPeriods} encontros realizados na agenda`;
   if (nextClassItem) {
     document.getElementById("msNextClass").textContent = `Próxima atividade (${formatBR(nextClassItem.date)}): ${nextClassItem.subject}`;
   } else {
