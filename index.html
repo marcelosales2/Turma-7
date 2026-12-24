@@ -4434,5 +4434,30 @@ document.getElementById("driveSearch").addEventListener("input", renderDriveView
   }).catch(()=>{});
 })();
 </script>
+
+<!-- TURMA7_AVISO_AGENDA_V1 -->
+<style>
+#avisoAgenda[hidden]{display:none!important}#avisoAgenda{position:fixed;inset:0;z-index:100001;background:rgba(9,25,45,.72);display:flex;align-items:center;justify-content:center;padding:18px}#avisoAgenda .agenda-card{background:white;color:#18304a;max-width:560px;width:100%;border-radius:16px;padding:26px;box-shadow:0 15px 55px #0005;max-height:85vh;overflow:auto}#avisoAgenda button{border:0;border-radius:9px;padding:11px 16px;cursor:pointer;margin:8px 8px 0 0}#avisoAgenda .agenda-primary{background:#1464a5;color:white}#avisoAgenda li{margin-bottom:9px}
+</style>
+<div id="avisoAgenda" hidden role="presentation"><section class="agenda-card" role="dialog" aria-modal="true" aria-labelledby="agendaTitulo"><h2 id="agendaTitulo">📅 Cronograma atualizado!</h2><p>Foram publicadas alterações na agenda da Turma 7:</p><ul id="agendaItens"></ul><button type="button" id="agendaVer" class="agenda-primary">Ver cronograma</button><button type="button" id="agendaDepois">Ver depois</button></section></div>
+<script>
+(function(){
+ const box=document.getElementById('avisoAgenda'), list=document.getElementById('agendaItens');
+ let notice=null, prior=null;
+ const close=()=>{box.hidden=true;document.body.style.overflow='';if(notice){try{localStorage.setItem('turma7_agenda_visto_'+notice.id,'1')}catch(e){}}if(prior&&prior.isConnected)prior.focus()};
+ document.getElementById('agendaDepois').addEventListener('click',close);
+ document.getElementById('agendaVer').addEventListener('click',()=>{close();window.scrollTo({top:0,behavior:'smooth'})});
+ document.addEventListener('keydown',e=>{if(!box.hidden&&e.key==='Escape')close()});
+ fetch('avisos_cronograma.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('sem aviso');return r.json()}).then(a=>{
+   if(!a||!a.id||!Array.isArray(a.alteracoes)||!a.alteracoes.length)return;
+   const when=Date.parse(a.publicado_em||'');if(!Number.isFinite(when)||Date.now()-when>14*86400000||Date.now()<when)return;
+   try{if(localStorage.getItem('turma7_agenda_visto_'+a.id)==='1')return}catch(e){}
+   notice=a;list.replaceChildren();a.alteracoes.slice(0,15).forEach(item=>{const li=document.createElement('li');li.textContent=item;list.appendChild(li)});
+   if(a.alteracoes.length>15){const li=document.createElement('li');li.textContent='E mais '+(a.alteracoes.length-15)+' alterações. Consulte o cronograma.';list.appendChild(li)}
+   prior=document.activeElement;setTimeout(()=>{if(document.getElementById('avisoNotas')?.hidden===false)return;box.hidden=false;document.body.style.overflow='hidden';document.getElementById('agendaDepois').focus()},1200);
+ }).catch(()=>{});
+})();
+</script>
+<!-- FIM_TURMA7_AVISO_AGENDA_V1 -->
 </body>
 </html>
