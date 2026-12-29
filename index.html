@@ -2763,7 +2763,7 @@ function updateExecutiveDashboard() {
 const minDate = parseISO(DATA[0].date);
 const maxDate = parseISO(DATA[DATA.length - 1].date);
 const today = new Date();
-const defaultDate = (today >= minDate && today <= maxDate) ? today : parseISO("2026-09-25");
+const defaultDate = today < minDate ? minDate : today > maxDate ? maxDate : today;
 let selectedDate = new Date(defaultDate.getFullYear(), defaultDate.getMonth(), defaultDate.getDate());
 let currentWeekStart = startOfWeekSunday(selectedDate);
 let selectedEstagioGroup = "ALL";
