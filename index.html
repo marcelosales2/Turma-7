@@ -1839,6 +1839,7 @@ main {
 <style>
 .nota-popup-overlay[hidden]{display:none!important}.nota-popup-overlay{position:fixed;inset:0;z-index:99999;background:rgba(9,25,45,.70);display:flex;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(5px)}.nota-popup{position:relative;width:min(100%,490px);max-height:calc(100dvh - 36px);overflow:auto;background:linear-gradient(155deg,#fff 68%,#eaf7f5);color:#18364e;border-radius:24px;border:1px solid #c9e1dc;padding:34px 28px 28px;text-align:center;box-shadow:0 30px 75px rgba(0,0,0,.32);animation:notaPopupIn .3s ease-out}.nota-popup:before{content:"";position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#0066ff,#0d9488,#f59e0b)}.nota-popup-icon{font-size:48px;margin:3px auto 12px}.nota-popup-tag{font-size:.72rem;font-weight:800;letter-spacing:.12em;color:#087668}.nota-popup h2{font-size:clamp(1.5rem,5vw,2rem);margin:10px 0 12px;color:#143c61;line-height:1.2}.nota-popup p{line-height:1.55;margin:0 0 12px}.nota-popup-date{font-size:.87rem;color:#597184}.nota-popup-actions{display:flex;flex-direction:column;gap:10px;margin-top:24px}.nota-popup-primary,.nota-popup-secondary{display:block;box-sizing:border-box;width:100%;padding:13px 16px;border-radius:12px;font:inherit;font-weight:750;text-decoration:none;cursor:pointer;text-align:center}.nota-popup-primary{background:linear-gradient(135deg,#0d9488,#047857);color:white!important}.nota-popup-secondary{border:1px solid #c9d7e2;background:#f5f8fb;color:#34516a}.nota-popup-close{position:absolute;right:14px;top:13px;border:0;background:#eef4f8;color:#274962;border-radius:50%;width:34px;height:34px;font-size:24px;line-height:1;cursor:pointer}.nota-popup :focus-visible{outline:3px solid #f59e0b;outline-offset:3px}@keyframes notaPopupIn{from{opacity:0;transform:translateY(22px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}@media(prefers-reduced-motion:reduce){.nota-popup{animation:none}}
 </style>
+<style>/* Oculta apenas o selo de atualização, preservando o cálculo interno. */ #dashCutoffBadge{display:none!important}</style>
 </head>
 <body>
 <script>
@@ -1931,6 +1932,7 @@ main {
       <a class="btn material-btn" id="openMaterialBtn" href="material-didatico.html" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;">📁 Material</a>
       <button type="button" class="btn material-btn" id="openProvasBtn">🗓️ Datas das Provas</button>
       <a class="btn material-btn" href="ata-notas.html" id="openAtaBtn" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;">📋 Ata de Notas</a>
+      <a class="btn material-btn" href="acond-fisico.html" id="openCondFisicoBtn" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;background:#1673a5;">🏃 Cond. Físico</a>
       <div id="dashCutoffBadge" class="quick-update-badge">Atualizado em: 11/12/2026 às 07:58</div>
     </div>
   </section>
